@@ -1,0 +1,1109 @@
+{
+  "date": "2026-12-05",
+  "rss": {
+    "pitchfork_reviews": {
+      "label": "Pitchfork 리뷰",
+      "track": "T2-발견",
+      "count": 8,
+      "items": [
+        {
+          "title": "wor$t man in america",
+          "url": "https://pitchfork.com/reviews/albums/slayyyter-worst-man-in-america/",
+          "published": "2026-12-04",
+          "summary": "The companion to WOR$T GIRL IN AMERICA ups the ante on everything that made Slayyyter’s breakout year so compelling. It is softer and more sentimental than its predecessor but every bit as thrilling."
+        },
+        {
+          "title": "sentinel EP",
+          "url": "https://pitchfork.com/reviews/albums/serpentwithfeet-sentinel-ep/",
+          "published": "2026-12-04",
+          "summary": "After two albums of joyous R&B, the singer and producer returns to more experimental terrain on an EP dedicated to the lovers who watch over us."
+        },
+        {
+          "title": "Push",
+          "url": "https://pitchfork.com/reviews/albums/eterna-push/",
+          "published": "2026-12-04",
+          "summary": "On his third album of lonesome, languid rock songs, Guillem Peeters sinks into a mode of extreme introversion, probing feelings of dissociation and disconnection."
+        },
+        {
+          "title": "Girls and Boys",
+          "url": "https://pitchfork.com/reviews/albums/2nd-grade-girls-and-boys/",
+          "published": "2026-12-04",
+          "summary": "The Philadelphia power-pop band sticks to its strengths on a conceptual, 20-song album that scales back the quirk without losing the charm."
+        },
+        {
+          "title": "Star’s Revenge II",
+          "url": "https://pitchfork.com/reviews/albums/stars-revenge-stars-revenge-ii/",
+          "published": "2026-12-03",
+          "summary": "The band led by Geese guitarist Emily Green and Sunflower Bean drummer Olive Faber cuts loose with no-frills rock music on its pleasantly familiar second album."
+        },
+        {
+          "title": "All Ages",
+          "url": "https://pitchfork.com/reviews/albums/lorenzo-senni-all-ages/",
+          "published": "2026-12-03",
+          "summary": "Departing from the clinically deconstructed trance he’s best known for, the Italian electronic musician embraces the spirit of emo on an album paying tribute to his hardcore and skateboarding roots."
+        },
+        {
+          "title": "Lights On",
+          "url": "https://pitchfork.com/reviews/albums/harmony-index-lights-on/",
+          "published": "2026-12-03",
+          "summary": "The L.A. artist keeps her misty, hungover club music exciting with tight pop songcraft and surprising detours."
+        },
+        {
+          "title": "universal will",
+          "url": "https://pitchfork.com/reviews/albums/katie-dey-universal-will/",
+          "published": "2026-12-03",
+          "summary": "On her seventh album, the Australian songwriter and producer expresses angst about soul-rotting algorithms and digital surveillance in a set of ambitious, guitar-heavy compositions."
+        }
+      ]
+    },
+    "pitchfork_news": {
+      "label": "Pitchfork 뉴스",
+      "track": "T1",
+      "count": 17,
+      "items": [
+        {
+          "title": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
+          "url": "https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/",
+          "published": "2026-12-04",
+          "summary": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album"
+        },
+        {
+          "title": "Watch Carly Rae Jepsen Attempt to Play GTA VI",
+          "url": "https://pitchfork.com/story/watch-carly-rae-jepsen-attempt-to-play-gta-vi/",
+          "published": "2026-12-04",
+          "summary": "“I only killed one person!”"
+        },
+        {
+          "title": "What Happened at Pitchfork’s Zine Launch With Tinashe",
+          "url": "https://pitchfork.com/story/what-happened-at-pitchforks-zine-launch-with-tinashe/",
+          "published": "2026-12-04",
+          "summary": "At Rough Trade Below, our newly crowned Artist of the Year brought us under the hood of Popstar with writer Kiana Mickles"
+        },
+        {
+          "title": "Damon Albarn Shares Two Songs From the Artificial Soundtrack",
+          "url": "https://pitchfork.com/story/damon-albarn-shares-two-songs-from-the-artificial-soundtrack/",
+          "published": "2026-12-04",
+          "summary": "The full project for Luca Guadagnino’s next film is out in January"
+        },
+        {
+          "title": "The Distillers Unveil First Album in 24 Years",
+          "url": "https://pitchfork.com/story/the-distillers-unveil-first-album-in-24-years/",
+          "published": "2026-12-04",
+          "summary": "Joining 2026’s roster of unexpected comebacks, Brody Dalle’s punk band will release Prey on February 12"
+        },
+        {
+          "title": "Watch Malibu and Oklou’s New Short Film",
+          "url": "https://pitchfork.com/story/watch-malibu-and-oklous-new-short-film/",
+          "published": "2026-12-04",
+          "summary": "Set to a pair of tracks from Malibu’s recent Vanities expansion"
+        },
+        {
+          "title": "7 New Albums You Should Listen to Now: Slayyyter, Rockie Rode, and More",
+          "url": "https://pitchfork.com/story/7-new-albums-you-should-listen-to-now-slayyyter-rockie-rode-and-more/",
+          "published": "2026-12-04",
+          "summary": "Stream new releases from Slayyyter, Rockie Rode, Don Toliver, and more"
+        },
+        {
+          "title": "Kruder & Dorfmeister Return With First-Ever Album of New Music",
+          "url": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
+          "published": "2026-12-04",
+          "summary": "Listen to the Austrian dance titans’ “Play With Me”"
+        },
+        {
+          "title": "Lana Del Rey Presents “Calico Christmas”",
+          "url": "https://pitchfork.com/story/lana-del-rey-presents-calico-christmas/",
+          "published": "2026-12-04",
+          "summary": "“This is the most festive way of celebrating our albums being finished!”"
+        },
+        {
+          "title": "Listen to Two New Burial Songs",
+          "url": "https://pitchfork.com/story/listen-to-two-new-burial-songs/",
+          "published": "2026-12-04",
+          "summary": "His latest two-tracker “Shy Occult/Laters” is out now"
+        },
+        {
+          "title": "Michelle Zauner Announces 2027 Book Tour for New Memoir",
+          "url": "https://pitchfork.com/story/michelle-zauner-announces-2027-book-tour-for-new-memoir/",
+          "published": "2026-12-03",
+          "summary": "Thank You for Your Suffering follows the Japanese Breakfast auteur’s 2021 bestseller, Crying in H Mart"
+        },
+        {
+          "title": "Watch @ Perform Five Songs in an Old Mine",
+          "url": "https://pitchfork.com/story/watch-perform-five-songs-in-an-old-mine/",
+          "published": "2026-12-03",
+          "summary": "Victoria Rose and Stone Filipczak went underground to record live versions of “Autosmile,” “Bird,” and more"
+        },
+        {
+          "title": "Ella Langley Announces 2027 Arena Tour",
+          "url": "https://pitchfork.com/story/ella-langley-announces-2027-arena-tour/",
+          "published": "2026-12-03",
+          "summary": "The country traditionalist has dozens of new dates in North America, the UK, and Ireland"
+        },
+        {
+          "title": "Justice Drop Two More GTA VI Songs",
+          "url": "https://pitchfork.com/story/justice-drop-two-more-gta-vi-songs/",
+          "published": "2026-12-03",
+          "summary": "The French duo’s full score for the video game arrives next week"
+        },
+        {
+          "title": "Helado Negro and Sō Percussion Unite for New Album and Tour",
+          "url": "https://pitchfork.com/story/helado-negro-and-s-percussion-unite-for-new-album-and-tour/",
+          "published": "2026-12-03",
+          "summary": "“Mind Moves On” leads the singer-songwriter and chamber collective’s Paper Sky"
+        },
+        {
+          "title": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
+          "url": "https://pitchfork.com/story/waxahatchee-and-kevin-morby-head-south-on-95-on-new-song/",
+          "published": "2026-12-03",
+          "summary": "The new parents debuted the track on Caleb Hearon’s HBO special Model Comedian"
+        },
+        {
+          "title": "Mastodon Cover Black Sabbath’s “Supernaut”",
+          "url": "https://pitchfork.com/story/mastodon-cover-black-sabbaths-supernaut/",
+          "published": "2026-12-03",
+          "summary": "In honor of the late Ozzy Osbourne’s birthday"
+        }
+      ]
+    },
+    "bandcamp_daily": {
+      "label": "Bandcamp Daily",
+      "track": "T2-발견",
+      "count": 5,
+      "items": [
+        {
+          "title": "On “All Ages,” Lorenzo Senni Relives His Punk-Rock Past",
+          "url": "https://daily.bandcamp.com/features/lorenzo-senni-persona-interview",
+          "published": "2026-12-04",
+          "summary": "Inspired by the punk and hardcore of his youth, the \"pointilistic trance\" architect is rebelling against his own framework. Read full story on the Bandcamp Daily ."
+        },
+        {
+          "title": "Morphine, “Cocoon”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review",
+          "published": "2026-12-04",
+          "summary": "Recorded in the late ’90s and later shelved, this \"lost\" album is a long-awaited denouement in the Boston band's career. Read full story on the Bandcamp Daily ."
+        },
+        {
+          "title": "Tour Tips From Armand Hammer",
+          "url": "https://daily.bandcamp.com/features/tour-tips-from-armand-hammer",
+          "published": "2026-12-04",
+          "summary": "The rap duo share their strategies for surviving life on the road. Read full story on the Bandcamp Daily ."
+        },
+        {
+          "title": "The Noisy New Era of Chilango Rock",
+          "url": "https://daily.bandcamp.com/scene-report/mexico-city-rock-scene-report",
+          "published": "2026-12-03",
+          "summary": "From suburban emo to politically charged art-punk, Mexico City’s rock underground is thriving in the face of mounting adversity. Read full story on the Bandcamp Daily ."
+        },
+        {
+          "title": "Damon Locks & D-Composed, “Dawning”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review",
+          "published": "2026-12-03",
+          "summary": "Damon Locks and D-Composed dismantle the traditional relationship between strings and samples, building something exhilarating in its place. Read full story on the Bandcamp Daily ."
+        }
+      ]
+    },
+    "stereogum": {
+      "label": "Stereogum",
+      "track": "T2-발견",
+      "count": 25,
+      "items": [
+        {
+          "title": "Osees & Dynasty Handbag – “Loose” (The Stooges Cover)",
+          "url": "https://stereogum.com/2526161/osees-dynasty-handbag-loose-the-stooges-cover/music/",
+          "published": "2026-12-04",
+          "summary": "The post Osees & Dynasty Handbag – “Loose” (The Stooges Cover) appeared first on Stereogum ."
+        },
+        {
+          "title": "Everything But The Girl – “Scala”",
+          "url": "https://stereogum.com/2526236/everything-but-the-girl-scala/music/",
+          "published": "2026-12-04",
+          "summary": "The post Everything But The Girl – “Scala” appeared first on Stereogum ."
+        },
+        {
+          "title": "femtanyl – “The Wall”",
+          "url": "https://stereogum.com/2526233/femtanyl-the-wall/music/",
+          "published": "2026-12-04",
+          "summary": "The post femtanyl – “The Wall” appeared first on Stereogum ."
+        },
+        {
+          "title": "M. Ward – “Soldier’s Beach”",
+          "url": "https://stereogum.com/2526162/m-ward-soldiers-beach/music/",
+          "published": "2026-12-04",
+          "summary": "The post M. Ward – “Soldier’s Beach” appeared first on Stereogum ."
+        },
+        {
+          "title": "Stef Chura, Kate Teague, mui zyu, & More Cover Holiday Songs On Hit The North Pole (Vol. 3) Comp Benefiting Palestine Children’s Relief Fund",
+          "url": "https://stereogum.com/2526169/stef-chura-kate-teague-mui-zyu-more-cover-holiday-songs-on-hit-the-north-pole-vol-3-comp-benefitting-palestine-childrens-relief-fund/music/",
+          "published": "2026-12-04",
+          "summary": "The post Stef Chura, Kate Teague, mui zyu, & More Cover Holiday Songs On <em>Hit The North Pole (Vol. 3)</em> Comp Benefiting Palestine Children’s Relief Fund appeared first on Stereogum ."
+        },
+        {
+          "title": "The 5 Best Songs Of The Week",
+          "url": "https://stereogum.com/2525424/the-5-best-songs-of-the-week-654/lists/the-5-best-songs-of-the-week/",
+          "published": "2026-12-04",
+          "summary": "The post The 5 Best Songs Of The Week appeared first on Stereogum ."
+        },
+        {
+          "title": "Maxo & FearDorian Announce New Mixtape 10 YEARS: Hear “BIG TOOTIE”",
+          "url": "https://stereogum.com/2526160/maxo-feardorian-announce-new-mixtape-10-years-hear-big-tootie/music/",
+          "published": "2026-12-04",
+          "summary": "The post Maxo & FearDorian Announce New Mixtape <em>10 YEARS</em>: Hear “BIG TOOTIE” appeared first on Stereogum ."
+        },
+        {
+          "title": "fakemink – “What Now ?”",
+          "url": "https://stereogum.com/2526047/fakemink-what-now/music/",
+          "published": "2026-12-04",
+          "summary": "The post fakemink – “What Now ?” appeared first on Stereogum ."
+        },
+        {
+          "title": "Styrofoam Winos’ Trevor Nikrant Announces New Album Surprise Choir: Hear Three Songs",
+          "url": "https://stereogum.com/2526059/styrofoam-winos-trevor-nikrant-announces-new-album-surprise-choir-hear-three-songs/music/",
+          "published": "2026-12-04",
+          "summary": "The post Styrofoam Winos’ Trevor Nikrant Announces New Album <em>Surprise Choir</em>: Hear Three Songs appeared first on Stereogum ."
+        },
+        {
+          "title": "DJ Sabrina The Teenage DJ – “Worthy: Your Vicious Omen”",
+          "url": "https://stereogum.com/2526148/dj-sabrina-the-teenage-dj-worthy-your-vicious-omen/music/",
+          "published": "2026-12-04",
+          "summary": "The post DJ Sabrina The Teenage DJ – “Worthy: Your Vicious Omen” appeared first on Stereogum ."
+        },
+        {
+          "title": "Nyxy Nyx – “So So Long Ago” & “the field where nothing grows”",
+          "url": "https://stereogum.com/2526117/nyxy-nyx-so-so-long-ago-the-field-where-nothing-grows/music/",
+          "published": "2026-12-04",
+          "summary": "The post Nyxy Nyx – “So So Long Ago” & “the field where nothing grows” appeared first on Stereogum ."
+        },
+        {
+          "title": "Delaney Bailey – “Can You Hear It”",
+          "url": "https://stereogum.com/2526099/delaney-bailey-can-you-hear-it/music/",
+          "published": "2026-12-04",
+          "summary": "The post Delaney Bailey – “Can You Hear It” appeared first on Stereogum ."
+        },
+        {
+          "title": "95-Year-Old William Shatner Is Taking His Metal Band On Tour",
+          "url": "https://stereogum.com/2526088/95-year-old-william-shatner-is-taking-his-metal-band-on-tour/news/",
+          "published": "2026-12-04",
+          "summary": "The post 95-Year-Old William Shatner Is Taking His Metal Band On Tour appeared first on Stereogum ."
+        },
+        {
+          "title": "Buffering: Phoebe Bridgers At The O2",
+          "url": "https://stereogum.com/2525853/buffering-phoebe-bridgers-at-the-o2/reviews/concert-review/",
+          "published": "2026-12-04",
+          "summary": "The post Buffering: Phoebe Bridgers At The O2 appeared first on Stereogum ."
+        },
+        {
+          "title": "Damon Albarn Announces Artificial Soundtrack, Shares New Songs",
+          "url": "https://stereogum.com/2526068/damon-albarn-announces-artificial-soundtrack-shares-new-songs/music/",
+          "published": "2026-12-04",
+          "summary": "The post Damon Albarn Announces <em>Artificial</em> Soundtrack, Shares New Songs appeared first on Stereogum ."
+        },
+        {
+          "title": "New Benefit Comp For TAGABOW’s Doug Dulgarian Features 60 Tracks From Rising DIY Indie, Shoegaze, & Slowcore Artists",
+          "url": "https://stereogum.com/2525987/new-benefit-comp-for-tagabows-doug-dulgarian-features-60-tracks-from-rising-diy-indie-shoegaze-slowcore-artists/music/",
+          "published": "2026-12-04",
+          "summary": "The post New Benefit Comp For TAGABOW’s Doug Dulgarian Features 60 Tracks From Rising DIY Indie, Shoegaze, & Slowcore Artists appeared first on Stereogum ."
+        },
+        {
+          "title": "Marissa Nadler Shares Cinderella Cover And Two Originals For Bandcamp Friday",
+          "url": "https://stereogum.com/2526057/marissa-nadler-shares-cinderella-cover-and-two-originals-for-bandcamp-friday/music/",
+          "published": "2026-12-04",
+          "summary": "The post Marissa Nadler Shares <em>Cinderella</em> Cover And Two Originals For Bandcamp Friday appeared first on Stereogum ."
+        },
+        {
+          "title": "Don Toliver Releases New Album Nitrous Feat. Tame Impala, FKA twigs, SZA, Kanye West, More",
+          "url": "https://stereogum.com/2526007/don-toliver-releases-new-album-nitrous-feat-tame-impala-fka-twigs-sza-kanye-west-more/music/",
+          "published": "2026-12-04",
+          "summary": "The post Don Toliver Releases New Album <em>Nitrous</em> Feat. Tame Impala, FKA twigs, SZA, Kanye West, More appeared first on Stereogum ."
+        },
+        {
+          "title": "Maximum Sound, A New “Immersive” Music Festival, Has Godspeed You! Black Emperor, Merzbow’s US Return, Sunn O)))’s Stephen O’Malley, & More",
+          "url": "https://stereogum.com/2520237/maximum-sound-a-new-immersive-music-festival-has-godspeed-you-black-emperor-merzbows-us-return-sunn-os-stephen-omalley-more/news/",
+          "published": "2026-12-04",
+          "summary": "The post Maximum Sound, A New “Immersive” Music Festival, Has Godspeed You! Black Emperor, Merzbow’s US Return, Sunn O)))’s Stephen O’Malley, & More appeared first on Stereogum ."
+        },
+        {
+          "title": "Sienna Spiro Covers Skeeter Davis’ “The End Of The World” For Avengers: Doomsday",
+          "url": "https://stereogum.com/2525994/sienna-spiro-covers-skeeter-davis-the-end-of-the-world-for-avengers-doomsday/music/",
+          "published": "2026-12-04",
+          "summary": "The post Sienna Spiro Covers Skeeter Davis’ “The End Of The World” For <em>Avengers: Doomsday</em> appeared first on Stereogum ."
+        },
+        {
+          "title": "Burial – “Shy Occult” & “Laters”",
+          "url": "https://stereogum.com/2525568/burial-shy-occult-laters/music/",
+          "published": "2026-12-04",
+          "summary": "The post Burial – “Shy Occult” & “Laters” appeared first on Stereogum ."
+        },
+        {
+          "title": "Kruder & Dorfmeister Announce Inside, First Newly Recorded Album Since The ’90s",
+          "url": "https://stereogum.com/2525975/kruder-dorfmeister-announce-inside-first-newly-recorded-album-since-the-90s/music/",
+          "published": "2026-12-04",
+          "summary": "The post Kruder & Dorfmeister Announce <em>Inside</em>, First Newly Recorded Album Since The ’90s appeared first on Stereogum ."
+        },
+        {
+          "title": "Daniele Luppi – “ASH (A Secular Heartbreak)” (Feat. Clairo)",
+          "url": "https://stereogum.com/2525864/daniele-luppi-ash-a-secular-heartbreak-feat-clairo/music/",
+          "published": "2026-12-04",
+          "summary": "The post Daniele Luppi – “ASH (A Secular Heartbreak)” (Feat. Clairo) appeared first on Stereogum ."
+        },
+        {
+          "title": "Huggy Bear Unearth Earliest Recordings For New Archival Album Wholesome Motherfuckers",
+          "url": "https://stereogum.com/2525910/huggy-bear-unearth-earliest-recordings-for-new-archival-album-wholesome-motherfuckers/music/",
+          "published": "2026-12-04",
+          "summary": "The post Huggy Bear Unearth Earliest Recordings For New Archival Album <em>Wholesome Motherfuckers</em> appeared first on Stereogum ."
+        },
+        {
+          "title": "The Gummy Awards: Vote For Your Favorite Music Of 2026",
+          "url": "https://stereogum.com/2525059/the-gummy-awards-vote-for-your-favorite-music-of-2026/lists/gummy-awards/",
+          "published": "2026-12-04",
+          "summary": "The post The Gummy Awards: Vote For Your Favorite Music Of 2026 appeared first on Stereogum ."
+        }
+      ]
+    },
+    "consequence": {
+      "label": "Consequence",
+      "track": "T1",
+      "count": 15,
+      "items": [
+        {
+          "title": "YouTube Demonetizes AI-Generated Music",
+          "url": "https://consequence.net/2026/12/youtube-demonetizes-ai-generated-music/",
+          "published": "2026-12-05",
+          "summary": "YouTube Music is cracking down on AI-generated music, excluding fully AI-generated tracks from subscription payouts and algorithmic recommendations. YouTube Demonetizes AI-Generated Music Alex Young"
+        },
+        {
+          "title": "Carly Rae Jepsen Finally Played Her GTA 6 “Run Away With Me” Scene: Watch",
+          "url": "https://consequence.net/2026/12/carly-rae-jepsen-plays-gta-6-scene-run-away-with-me/",
+          "published": "2026-12-04",
+          "summary": "The singer finally experienced the joyous scene for herself after it went viral. Carly Rae Jepsen Finally Played Her GTA 6 “Run Away With Me” Scene: Watch Eddie Fu"
+        },
+        {
+          "title": "Christoph Schneider Plays Through 13 Rammstein Songs for Drumeo: Watch",
+          "url": "https://consequence.net/2026/12/rammstein-christoph-schneider-drumeo/",
+          "published": "2026-12-04",
+          "summary": "The drummer shares early stories of the band between performances. Christoph Schneider Plays Through 13 Rammstein Songs for Drumeo: Watch Langdon Hickman"
+        },
+        {
+          "title": "Stream On This Week: Some Sex and Revenge, Plus a Jane Austen Double-Header",
+          "url": "https://consequence.net/2026/12/stream-on-i-want-your-sex-jane-austen/",
+          "published": "2026-12-04",
+          "summary": "Here's what to stream the weekend of December 4th. Stream On This Week: Some Sex and Revenge, Plus a Jane Austen Double-Header Liz Shannon Miller"
+        },
+        {
+          "title": "AirPods 5 Drop Below $100 in First Major Discount",
+          "url": "https://consequence.net/2026/12/airpods-5-amazon-holiday-deal/",
+          "published": "2026-12-04",
+          "summary": "The base AirPods are discounted $30 off their $129 retail price. AirPods 5 Drop Below $100 in First Major Discount Eddie Fu"
+        },
+        {
+          "title": "William Shatner & The *uckers Announce 2027 Tour",
+          "url": "https://consequence.net/2026/12/william-shatner-the-uckers-2027-tour/",
+          "published": "2026-12-04",
+          "summary": "The 95-year-old Star Trek icon is bringing his metal band to the Northeast, Midwest, and Florida. William Shatner & The *uckers Announce 2027 Tour Spencer Kaufman"
+        },
+        {
+          "title": "Major Holiday AirPods Deals Are Live on Amazon",
+          "url": "https://consequence.net/2026/12/best-holiday-airpods-deals-2026/",
+          "published": "2026-12-04",
+          "summary": "AirPods Pro 3, AirPods 5, and AirPods Max 2 are all heavily discounted. Major Holiday AirPods Deals Are Live on Amazon Eddie Fu"
+        },
+        {
+          "title": "Forrest Frank Announces “The Jesus Generation World Tour 2027”",
+          "url": "https://consequence.net/2026/12/forrest-frank-the-jesus-generation-world-tour-2027/",
+          "published": "2026-12-04",
+          "summary": "The massive stadium tour kicks off in June with Phil Wickham, Chris Tomlin, Crowder, TobyMac, and more joining along the way. Forrest Frank Announces “The Jesus Generation World Tour 2027” Scoop Harrison"
+        },
+        {
+          "title": "Brandi Carlile and I’m With Her Release Charity EP Benefiting Dolly Parton’s Imagination Library: Stream",
+          "url": "https://consequence.net/2026/12/brandi-carlile-im-with-her-coat-of-many-colors-live-ep/",
+          "published": "2026-12-04",
+          "summary": "Carlile's Looking Out Foundation will match up to $20,000 in all funds raised during the first week of release. Brandi Carlile and I’m With Her Release Charity EP Benefiting Dolly Parton’s Imagination Library: Stream Eddie Fu"
+        },
+        {
+          "title": "Damon Albarn Reveals “The Saddest Song” and “Panphallic” From Artificial Soundtrack: Stream",
+          "url": "https://consequence.net/2026/12/damon-albarn-artifical-soundtrack-new-songs-the-saddest-song-panphallic-stream/",
+          "published": "2026-12-04",
+          "summary": "Albarn composed both the original score and 11 new vocal songs for the film, which will be released in theaters everywhere on January 8th. Damon Albarn Reveals “The Saddest Song” and “Panphallic” From Artificial Soundtrack: Stream Paolo Ragusa"
+        },
+        {
+          "title": "All Time Low Announce 2027 Tour Celebrating 20th Anniversary of So Wrong, It’s Right",
+          "url": "https://consequence.net/2026/12/all-time-low-2027-tour/",
+          "published": "2026-12-04",
+          "summary": "The \"SWIR Forever\" tour launches in the summer with a North American leg. All Time Low Announce 2027 Tour Celebrating 20th Anniversary of So Wrong, It’s Right Langdon Hickman"
+        },
+        {
+          "title": "Jack White-Narrated Documentary Newport & the Great Folk Dream to Debut in Theaters in 2027",
+          "url": "https://consequence.net/2026/12/jack-white-newport-great-folk-dream-magnolia-pictures/",
+          "published": "2026-12-04",
+          "summary": "The film chronicles a transformative period in the Newport Folk Festival's history and is set to arrive in theaters next year. Jack White-Narrated Documentary Newport & the Great Folk Dream to Debut in Theaters in 2027 Karan Singh"
+        },
+        {
+          "title": "Breaking Benjamin Announce First Album in Nine Years, Unleash “Through the White”: Stream",
+          "url": "https://consequence.net/2026/12/breaking-benjamin-endless-single-through-the-white/",
+          "published": "2026-12-04",
+          "summary": "The new album Endless will arrive March 19th. Breaking Benjamin Announce First Album in Nine Years, Unleash “Through the White”: Stream Langdon Hickman"
+        },
+        {
+          "title": "Lana Del Rey Unwraps New Holiday Single “Calico Christmas”: Stream",
+          "url": "https://consequence.net/2026/12/lana-del-rey-calico-christmas-release/",
+          "published": "2026-12-04",
+          "summary": "A festive treat to tide fans over until her next albums arrive. Lana Del Rey Unwraps New Holiday Single “Calico Christmas”: Stream Karan Singh"
+        },
+        {
+          "title": "Slayyyter Relases New Album wor$t man in america: Stream",
+          "url": "https://consequence.net/2026/12/slayyyter-new-album-worst-man-in-america/",
+          "published": "2026-12-04",
+          "summary": "The nine-track album sets the stage for her \"wor$t man in the world\" arena tour in 2027. Slayyyter Relases New Album wor$t man in america: Stream Karan Singh"
+        }
+      ]
+    },
+    "nme": {
+      "label": "NME",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "Today’s Wordle answer and hints for #1995 on December 5",
+          "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+          "published": "2026-12-05",
+          "summary": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #1995 on December 5 appeared first on NME ."
+        },
+        {
+          "title": "‘Connections’ answers and hints for today, December 5",
+          "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+          "published": "2026-12-05",
+          "summary": "Here are hints, groups and answers for 'Connections' #1273 The post ‘Connections’ answers and hints for today, December 5 appeared first on NME ."
+        },
+        {
+          "title": "Globle answer today – here’s the answer and hints for December 5",
+          "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+          "published": "2026-12-05",
+          "summary": "Where in the world? The post Globle answer today – here’s the answer and hints for December 5 appeared first on NME ."
+        },
+        {
+          "title": "Framed answer today – here’s the solution for December 5",
+          "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+          "published": "2026-12-05",
+          "summary": "You’ve been framed The post Framed answer today – here’s the solution for December 5 appeared first on NME ."
+        },
+        {
+          "title": "Noel Gallagher’s handwritten Oasis lyric sheets go up for sale",
+          "url": "https://www.nme.com/news/music/noel-gallaghers-handwritten-oasis-lyric-sheets-go-up-for-sale-3977829",
+          "published": "2026-12-04",
+          "summary": "Manuscripts for ‘Don’t Look Back In Anger’, ‘Champagne Supernova’ and more are available for up to £18,500 The post Noel Gallagher’s handwritten Oasis lyric sheets go up for sale appeared first on NME ."
+        },
+        {
+          "title": "Madonna reveals which of her other albums she’d make a sequel to after ‘Confessions II’",
+          "url": "https://www.nme.com/news/music/madonna-reveals-which-other-album-sequel-after-confessions-ii-3977814",
+          "published": "2026-12-04",
+          "summary": "“I couldn’t understand why people didn’t get it, but then they did” The post Madonna reveals which of her other albums she’d make a sequel to after ‘Confessions II’ appeared first on NME ."
+        },
+        {
+          "title": "Wargasm announce new album ‘Right To Remain Violent’ with gnarly single ‘Violence’ and 2027 UK tour",
+          "url": "https://www.nme.com/news/music/wargasm-announce-second-album-release-new-single-uk-tour-buy-tickets-3977807",
+          "published": "2026-12-04",
+          "summary": "\"We're here to share catharsis through a sonic assault\" The post Wargasm announce new album ‘Right To Remain Violent’ with gnarly single ‘Violence’ and 2027 UK tour appeared first on NME ."
+        },
+        {
+          "title": "Pink Floyd share “rough” early version of ‘Dogs’ to mark 50 years since flying pig ‘Algie’ over Battersea Power Station",
+          "url": "https://www.nme.com/news/music/pink-floyd-rough-early-version-dogs-50-years-flying-pig-algie-battersea-power-station-3977800",
+          "published": "2026-12-04",
+          "summary": "Previously unseen photographs from the iconic album cover shoot have also been unearthed, ahead of the long-delayed expanded reissue ‘Animals 50’ next month The post Pink Floyd share “rough” early version of ‘Dogs’ to mark 50 years since flying pig ‘Algie’ over Battersea Power Station appeared first on NME ."
+        },
+        {
+          "title": "Gorillaz team up with We Are Rewind for special limited edition boombox celebrating 25 years of debut album",
+          "url": "https://www.nme.com/news/music/gorillaz-team-up-we-are-rewind-limited-edition-boombox-25-years-debut-album-3977793",
+          "published": "2026-12-04",
+          "summary": "The cassette player comes with a copy of the record and a retro microphone for fans to sing along The post Gorillaz team up with We Are Rewind for special limited edition boombox celebrating 25 years of debut album appeared first on NME ."
+        },
+        {
+          "title": "Justice share two new ‘Grand Theft Auto 6’ anthems ahead of full score release",
+          "url": "https://www.nme.com/news/gaming-news/justice-grand-theft-auto-6-score-teaser-tracks-full-tracklist-release-3977790",
+          "published": "2026-12-04",
+          "summary": "‘Ambulance Ride’ and ‘Speedboat Sunset’ are available to stream now The post Justice share two new ‘Grand Theft Auto 6’ anthems ahead of full score release appeared first on NME ."
+        }
+      ]
+    },
+    "billboard": {
+      "label": "Billboard",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far",
+          "url": "https://www.billboard.com/lists/usher-chris-brown-rb-tour-guests/",
+          "published": "2026-12-05",
+          "summary": "The North American trek kicked off in Denver on June 26."
+        },
+        {
+          "title": "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
+          "url": "https://www.billboard.com/music/music-news/alenoise-interview-bridging-j-pop-latin-music-unbound-japan-1236396171/",
+          "published": "2026-12-05",
+          "summary": "This installment of Unbound Japan features Alenoise, a Colombian producer and songwriter based in Tokyo."
+        },
+        {
+          "title": "In Canada: Billboard Canada Women in Music & 40 Under 40 Celebrations Draw Major Industry Players",
+          "url": "https://www.billboard.com/pro/billboard-canada-women-in-music-40-under-40-event-recaps/",
+          "published": "2026-12-05",
+          "summary": "Also this week: A Finneas cover leads to a big streaming surge for Feist's \"My Moon My Man.\""
+        },
+        {
+          "title": "Suge Knight Says ‘Hip-Hop Would’ve Been Better as a Whole’ If ‘Tupac Tapes’ Aired in 1996: ‘It Would’ve Forced Us to Sit Down as Men’",
+          "url": "https://www.billboard.com/music/rb-hip-hop/suge-knight-tupac-tapes-angie-martinez-diddy-biggie-1236396124/",
+          "published": "2026-12-05",
+          "summary": "The former Death Row boss claims he would've been open to meeting with Diddy and Biggie."
+        },
+        {
+          "title": "Billie Holiday and Anuel AA Pardoned by President Trump",
+          "url": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/",
+          "published": "2026-12-05",
+          "summary": "The two artists were included on a list of more than 60 clemency grants issued by the president this week."
+        },
+        {
+          "title": "Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
+          "url": "https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/",
+          "published": "2026-12-05",
+          "summary": "Could the 2015 cult-classic debut on next week's Billboard Hot 100?"
+        },
+        {
+          "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
+          "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
+          "published": "2026-12-04",
+          "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless."
+        },
+        {
+          "title": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
+          "url": "https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/",
+          "published": "2026-12-04",
+          "summary": "In a new interview, YouTube's Waleed Diab explains the company's new push to regulate harmful uses of AI on its platform."
+        },
+        {
+          "title": "Wilco Live at Chicago Theatre 2026: Here’s Where to Watch the Winterlude Residency Live Online",
+          "url": "https://www.billboard.com/culture/product-recommendations/wilco-chicago-theatre-concerts-nugs-livestream-watch-online-1236393791/",
+          "published": "2026-12-04",
+          "summary": "The rock band is set to play two concerts live at Chicago Theatre — livestream shows at home."
+        },
+        {
+          "title": "Your Favorite Music Fan’s Holiday Gift Guide, From Morning to Night",
+          "url": "https://www.billboard.com/culture/brand-studio/your-favorite-music-fans-holiday-gift-guide-2-2-1236396038/",
+          "published": "2026-12-04",
+          "summary": "Some beautiful gifts that your loved one can use from morning to nigh"
+        }
+      ]
+    },
+    "mbw": {
+      "label": "Music Business Worldwide",
+      "track": "T2-선점",
+      "count": 10,
+      "items": [
+        {
+          "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
+          "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+          "published": "2026-12-04",
+          "summary": "\"UMG's assertions about the potential risks of AI cannot salvage its Complaint, which has not stated and cannot state a legally cognizable copyright infringement or deceptive trade practices claim,\" DistroKid's brief states Source"
+        },
+        {
+          "title": "Vevo dscvr artists to watch 2027: Mollie Elizabeth, F3miii, Dexter and the Moonrocks, Asha Banks",
+          "url": "https://www.musicbusinessworldwide.com/vevo-dscvr-artists-to-watch-2027-mollie-elizabeth-f3miii-dexter-and-the-moonrocks-asha-banks/",
+          "published": "2026-12-04",
+          "summary": "Four more tips for the toppermost of the poppermost from Vevo's annual Artists To Watch list... Source"
+        },
+        {
+          "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
+          "url": "https://www.musicbusinessworldwide.com/from-spotifys-230m-distrokid-windfall-to-sunos-danish-courtroom-battle-its-mbws-weekly-round-up/",
+          "published": "2026-12-04",
+          "summary": "The biggest headlines from the past few days... Source"
+        },
+        {
+          "title": "Too Lost acquires catalog of Dubai-based electronic label GoodBrother",
+          "url": "https://www.musicbusinessworldwide.com/too-lost-acquires-catalog-of-dubai-based-electronic-label-goodbrother/",
+          "published": "2026-12-03",
+          "summary": "The deal also starts a long-term strategic partnership, and the label behind more than 50 artist brands will continue to operate independently. Source"
+        },
+        {
+          "title": "Roblox partners with Epidemic Sound to bring royalty-free music to games and on-platform creator content",
+          "url": "https://www.musicbusinessworldwide.com/roblox-partners-with-epidemic-sound-to-bring-royalty-free-music-to-games-and-on-platform-creator-content/",
+          "published": "2026-12-03",
+          "summary": "Game creators will be able to use Epidemic Sound's tracks via Roblox's Creator Store. Source"
+        },
+        {
+          "title": "COLORSxSTUDIOS and Sony launch NEIRO performance program, debuting with Angèle",
+          "url": "https://www.musicbusinessworldwide.com/colorsxstudios-and-sony-launch-neiro-performance-program-debuting-with-angele/",
+          "published": "2026-12-03",
+          "summary": "New joint venture combines tech and creative support to generate bespoke visuals Source"
+        },
+        {
+          "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
+          "url": "https://www.musicbusinessworldwide.com/influur-launches-pulse-2-0-an-ai-agent-that-runs-music-creator-campaigns-from-a-one-sentence-brief/",
+          "published": "2026-12-03",
+          "summary": "Influur raised a $10 million Series A in November 2024, led by Point72 Ventures and HTwenty Capital. Source"
+        },
+        {
+          "title": "Tunji Balogun to join Warner Records as President, Urban Music",
+          "url": "https://www.musicbusinessworldwide.com/tunji-balogun-to-join-warner-records-as-president-urban-music/",
+          "published": "2026-12-03",
+          "summary": "Keep Cool, the label Balogun co-founded, will join Warner Records Source"
+        },
+        {
+          "title": "Federica Tremolada named President of Sony Music Italy, as Andrea Rosi retires after 16 years",
+          "url": "https://www.musicbusinessworldwide.com/federica-tremolada-named-president-of-sony-music-italy-as-andrea-rosi-retires-after-16-years/",
+          "published": "2026-12-03",
+          "summary": "Tremolada was YouTube's first employee in Italy. She starts at Sony Music on January 1, 2027. Source"
+        },
+        {
+          "title": "CD Baby relaunches distribution platform under Virgin Music Group – with ‘renewed focus on human artistry’",
+          "url": "https://www.musicbusinessworldwide.com/virgin-music-groups-cd-baby-relaunches-distribution-platform-with-renewed-focus-on-human-artistry/",
+          "published": "2026-12-03",
+          "summary": "CD Baby says its distribution, trends, and analytics are now supported by FUGA Source"
+        }
+      ]
+    },
+    "starnews": {
+      "label": "스타뉴스",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "조권, '양성애자 구용규'와 루머..사랑 아닌 우정으로 못 박았다 \"포에버\" [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120510452669616",
+          "published": null,
+          "summary": "그룹 2AM 조권이 구용규와 최근 교제한다는 루머에 휩싸인 가운데 두 사람의 관계를 '우정'으로 못 박았다. 조권은 지난 4일 자신의 개인계정에 일상 사진을 공개했다. 조권은 이날 구용규 등 친구 4명이 함께 찍은 셀카를 올리며 \"우리 우정 포에버\"라고 썼다. 최근 구용규와의 루머에 휩싸인 가운데 두 사람의 관계를 '우정'이라고 못..."
+        },
+        {
+          "title": "'삼성 떠난 구자욱'에 日출신 '삼성 前 코치'도 놀랐다! \"해외도 아니고 국내 타 팀 이적이라니\" [고척 현장]",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120510460092939",
+          "published": null,
+          "summary": "\"나에게도 상당히 충격적인 소식이었다. 해외도 아니고 국내 타 팀으로 이적할 줄은 전혀 상상하지 못했다.\" 일본 야구계의 거물이자 지난 2025시즌 삼성 라이온즈 코칭스태프로 몸담았던 이마에 토시아키(43) 전 라쿠텐 골든이글스 감독마저 구자욱(33)의 SSG 랜더스 이적 소식에 놀라움을 감추지 못했다. 이마에 전 코치는 5일 오전 서..."
+        },
+        {
+          "title": "'인명 사고 막는다' 프로당구 PBA, 심판·경기원 대상 응급구조 교육으로 안전사고 대비",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120511504833950",
+          "published": null,
+          "summary": "프로당구협회(PBA)가 대회 현장을 더 안전하게 만들기 위한 특별한 배움의 시간을 가졌다. 프로당구협회(PBA)는 4일 경기도 고양시 '고양 킨텍스 PBA 스타디움'에서 '2026-2027시즌 PBA 하반기 응급구조 교육'을 진행했다고 5일 밝혔다. 이번 교육은 대회 기간 경기장에서 발생할 수 있는 응급 상황에 신속하게 대응하기 위해 마련됐다. 교육은..."
+        },
+        {
+          "title": "양현준 지도하다 '캡틴' 손흥민에게 왔다! LAFC, 낭시 감독 선임... 'MLS 올해의 감독'다운 지도력 보일까",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120511354780926",
+          "published": null,
+          "summary": "손흥민(34)이 뛰는 LAFC가 윌프리드 낭시(49) 감독에게 지휘봉을 맡겼다. LAFC는 5일(한국시간) 구단 공식 홈페이지를 통해 \"구단 역대 4번째 사령탑으로 낭시 감독을 선임했다\"고 발표했다. 앞서 LAFC는 지난 9월 성적 부진으로 마크 도스 산토스 감독을 경질했다. 이후 사비 타마리드 임시 감독 체제로 잔여 일정을 치렀으나,..."
+        },
+        {
+          "title": "'삼성 초대형 악재' 구자욱 이어 페덱도 이탈! 日지바 롯데와 전격 계약→최소 250만 달러(33억원) '돈 싸움 상대불가'",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120511555172552",
+          "published": null,
+          "summary": "삼성 라이온즈에 또다시 초대형 악재가 닥쳤다. 프랜차이즈 스타 구자욱이 8년 총액 308억 원에 SSG 랜더스로 떠난 데 이어, 마운드의 핵심이었던 외국인 투수 크리스 페덱(30)마저 일본프로야구(NPB) 무대로 발걸음을 옮긴다. 일본 퍼시픽리그 소속 구단인 지바 롯데 마린스는 5일 오전 구단 공식 채널을 통해 크리스 페덱의 영입을 공식 발표했다. 등번..."
+        },
+        {
+          "title": "'정찬성도 못한 기록' 박준용, 김동현 이어 UFC 10승 도전... 사우디서 마르쿠 툴리우와 격돌",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120510514458762",
+          "published": null,
+          "summary": "'아이언 터틀' 박준용(35)이 한국 UFC에 또 다른 족적을 남길 수 있을까. UFC 미들급(83.9㎏) 파이터 '아이언 터틀' 박준용은 6일(한국시간) 사우디 아라비아 리야드의 더 베뉴에서 열리는 'UFC 파이트 나이트: 아데산야 vs 코필로프'에서 '마투투(시골사람)' 마르쿠 툴리우(32·브라질)와 맞붙는다. 지난해 10월 이크람 알리스케로프전 판정..."
+        },
+        {
+          "title": "'역시 괴물' 김민재, 상대 '슈팅 18개' 무실점으로 막았다 '철벽수비+평점 7.7'... 뮌헨, 파더보른 1-0 꺾고 선두 탈환",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120510591153074",
+          "published": null,
+          "summary": "'철벽' 김민재(30)가 풀타임 무실점 활약으로 바이에른 뮌헨의 선두 탈환을 이끌었다. 뮌헨은 5일(한국시간) 독일 뮌헨 알리안츠 아레나에서 열린 2026~2027 독일 분데스리가 12라운드 홈 경기에서 SC 파더보른을 1-0으로 꺾었다. 개막 12경기 연속 무패(7승 5무·승점 26)를 달린 뮌헨은 한 경기를 덜 치른 보루시아 도르트문트(승점 24)를 ..."
+        },
+        {
+          "title": "\"두 번 결혼한 줄\"..'중식 여신' 박은영, 쌍둥이 언니도 품절녀 됐다 [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120510400389255",
+          "published": null,
+          "summary": "'중식 여신' 박은영 셰프가 쌍둥이 언니의 결혼 소식을 전하며 자신의 결혼식 사진을 공개했다. 박은영은 지난 4일 자신의 인스타그램을 통해 \"쌍둥이 자매님이 얼마 전 결혼을 했다\"며 \"언니의 결혼식을 보고 있으니 올해 봄 저의 결혼식 생각이 많이 났다\"는 글과 함께 자신의 결혼식 사진을 여러 장 공개했다. 공개된 사진..."
+        },
+        {
+          "title": "대박! 2022시즌 13승→WS 우승 선발이 韓 온다고? \"메디컬 테스트까지 받았다\" 멕시코 현지 보도",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120510461975044",
+          "published": null,
+          "summary": "메이저리그(MLB) 월드시리즈 우승 경력을 지닌 멕시코 출신 우완 투수 호세 루이스 우르퀴디(31)의 KBO리그행이 초읽기에 들어간 것으로 보인다. 멕시코 현지 언론을 통해 한국 구단 입단을 위한 메디컬 테스트 소식이 전해진 데 이어, 자국 윈터리그 소속팀 로스터에서도 제외되며 계약 임박 정황이 더욱 짙어졌다. 멕시코 매체 '엘 솔 데 마사틀란'은 3일(..."
+        },
+        {
+          "title": "조권, '양성애자 구용규'와 루머 속..어깨에 손 올리고 다정한 모습 '포착' [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120509592581322",
+          "published": null,
+          "summary": "그룹 2AM 조권이 구용규와 최근 루머에 휩싸인 가운데 양양 여행에서 어깨에서 손을 올리고 다정하게 걸어가는 모습을 공개해 눈길을 끈다. 웨이브 양성애자 연애 예능 '스탠바이미'에 출연했던 구용규는 지난 4일 자의 유튜브 채널 '안녕 용저씨'에 '강원도 양양2'라는 제목의 영상을 게재했다. 공개된 영상 속에는 구용규와 조권, 그리고 지인들이 양양으로 ..."
+        },
+        {
+          "title": "'와' 이대호 클래스, MLB닷컴 '컬트 히어로 30인' 선정... \"부산 출신 빅맨의 잊지 못할 추억 남겼다\"",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120509282218736",
+          "published": null,
+          "summary": "'조선의 4번 타자' 이대호(44)가 메이저리그(MLB) 무대를 떠난 지 10년이 지났지만 강렬했던 임팩트로 다시 한 번 소환됐다. 메이저리그 공식 홈페이지 MLB닷컴은 5일(한국시간) '각 구단별 기억에 남는 컬트 히어로 1명(1 memorable cult hero from every team)'이라는 특집 기사를 게재했다. 매체는 \"팬들은 ..."
+        },
+        {
+          "title": "'싱글대디' 이태성 \"흔들리다 못해 지진 나\"..♥류효영과 밀착 스킨십 [종합](신랑수업2)",
+          "url": "https://www.starnewskorea.com/broadcast-show/2026/12/05/2026120510030154077",
+          "published": null,
+          "summary": "'신랑수업2'에서 배우 이태성이 류효영과 야구 데이트를 하며 핑크빛 분위기를 풍겼다. 4일 방송된 채널A 예능 프로그램 '신랑수업2'(배한수 CP, 임정규 PD)에서는 이태성, 류효영의 설렘 가득한 야구 데이트와 김요한, 오연희의 로맨틱한 도자기 공방 데이트가 펼쳐졌다. 김요한, 오연희 커플은 오연희의 버킷리스트인 도자기 공방 데이트를 했다. 김..."
+        },
+        {
+          "title": "[오피셜] 'ERA 6.11' 투수 붙잡았다, 롯데 아시아쿼터 투수 이이무라와 20만 달러에 재계약",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120510004466512",
+          "published": null,
+          "summary": "롯데 자이언츠가 불펜 뎁스 강화를 위해 아시아쿼터 투수 이이무라 쇼타(28)를 붙잡았다. 롯데 자이언츠는 5일 이이무라와 총액 20만 달러에 재계약했다고 밝혔다. 이이무라는 2026시즌 중반 팀에 합류해 프로 무대와 새로운 환경에 빠르게 적응하며, 마운드에 힘을 보탰다. 특히 타이트한 상황에 등판해 안정적인 제구를 선보이며 팀 승리를 지키는 역할을 해냈..."
+        },
+        {
+          "title": "'신민아♥' 김우빈, 택배요정 이어 새 얼굴",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120509441314172",
+          "published": null,
+          "summary": "배우 김우빈이 새로운 얼굴로 나타난다. 김우빈은 5일 첫 방송되는 tvN 새 토일드라마 '기프트'(극본 민정, 해주, 성은·연출 김규태, 함승훈)를 통해 연기 변신에 나선다. '기프트'는 불의의 사고 이후 남다른 능력이 생긴 프로팀 야구 코치가 아마추어 꼴찌 팀인 덕천고 야구부 감독으로 부임하면서 벌어지는 뜨겁고 치열하고 눈물 나는 한 시즌의 이야기..."
+        },
+        {
+          "title": "\"니모 어종=청산가리\" 김종민, 충격적인 오답..일동 경악 [1박 2일]",
+          "url": "https://www.starnewskorea.com/broadcast-show/2026/12/05/2026120509292840820",
+          "published": null,
+          "summary": "'1박 2일' 멤버 김종민이 황당한 오답으로 멤버들을 경악시킨다. 5일 KBS 2TV 예능 프로그램 '1박 2일 시즌4'(이하 '1박 2일') 측에 따르면 오는 6일 방송에서는 인천 강화군으로 여행을 떠난 여섯 멤버의 '어른 방학' 두 번째 이야기가 공개된다. 이날 방송에서 '1박 2일' 팀은 잠자리 복불복 대신 새벽 벌칙을 수행할 멤버를 가리는 복불..."
+        },
+        {
+          "title": "'6년 고정' 김준현과 깜짝 MC 교체..이창민 \"대타 제대로 들어오면 정규직\" [불후]",
+          "url": "https://www.starnewskorea.com/broadcast-show/2026/12/05/2026120508582719251",
+          "published": null,
+          "summary": "'불후의 명곡'에서 가수 이창민이 개그맨 김준현을 대신해 가수 이찬원과 깜짝 MC 호흡을 맞춘다. 5일 오후 방송되는 KBS 2TV 예능 프로그램 '불후의 명곡'(연출 김형석·최승범, 이하 '불후') 783회는 '여의도 챔피언스 특집' 1부로 꾸며진다. 각종 가요제에서 노래 하나로 무대를 평정했던 가요제 출신 11팀이 출격해 치열한 경연을 벌인다. ..."
+        },
+        {
+          "title": "'직장폐쇄도 버거운데' 김혜성, '최악의 1년' 후 또 다른 시련?... '루이스 영입' 다저스 '우승 3회 내야수'도 노린다",
+          "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120508024770033",
+          "published": null,
+          "summary": "메이저리그(MLB)가 직장폐쇄로 스토브리그가 전면 중단된 가운데 LA 다저스가 베테랑 유틸리티 플레이어 엔리케 에르난데스(35)와 재계약할 가능성이 제기됐다. 미국 매체 스포츠일러스트레이티드(SI)는 5일(한국시간) 다저스가 여전히 자유계약선수(FA) 신분인 에르난데스와 재결합 가능성을 열어두고 있다고 전했다. 다저스의 직장폐쇄 이전 오프시즌 행보는 기..."
+        },
+        {
+          "title": "진성 \"팬이었던 아내..별장·아파트, 재력 자랑에 결혼 결심\" [전현무계획4]",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120508491034673",
+          "published": null,
+          "summary": "트로트 가수 진성이 아내와 결혼 계기를 솔직하게 밝혔다. 지난 4일 방송된 MBN·채널S '전현무계획4' 23회에서는 전현무-곽튜브(곽준빈)가 진성과 먹트립을 떠났다. 이날 진성은 파란만장했던 인생사와 49세에 이룬 늦깎이 결혼 비화를 전했다. 진성은 \"무명생활을 오래 겪다 보니 사랑은 사치라고 생각했다\"라며 자신의 팬이었던 아내와의..."
+        },
+        {
+          "title": "오작교는 강두였다..'흑백' 김도윤 셰프♥배우 김서연, 4년 열애 비하인드 [사당귀]",
+          "url": "https://www.starnewskorea.com/broadcast-show/2026/12/05/2026120508282988228",
+          "published": null,
+          "summary": "'사장님 귀는 당나귀 귀'에서 김도윤 셰프와 배우 김서연의 4년 열애 비하인드가 공개된다. 5일 KBS 2TV 예능 프로그램 '사장님 귀는 당나귀 귀'(연출 최승희, 이하 '사당귀') 측에 따르면 오는 6일 방송되는 '사당귀'에서는 미쉐린 1스타 김도윤 셰프가 배우 김서연과의 연애 비하인드를 직접 털어놓는 모습이 공개된다. 넷플릭스 요리 경연 프로그램 '..."
+        },
+        {
+          "title": "이찬원, 해병대 축제 떴다..찬또배기의 하루 공개 [전참시]",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120508344730946",
+          "published": null,
+          "summary": "이찬원이 해병대 축제에 떴다. 5일 방송되는 MBC 예능 프로그램 '전지적 참견 시점' 427회에서는 전국을 무대로 종횡무진 활약 중인 이찬원이 출격한다. 이날 이찬원은 해병대 축제 무대에 올라, 등장과 동시에 현장을 뜨겁게 달구는 모습을 보인다. 이찬원은 관객들의 마음을 사로잡는 무대 매너는 물론, 한 치의 흔들림 없는 라이브 실력까지 선보이며 '..."
+        },
+        {
+          "title": "10만석 전석 매진..'AAA 2026' 오늘(5일) 가오슝서 역대급 축제 시작",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120508115176460",
+          "published": null,
+          "summary": "글로벌 NO.1 가수 배우 종합 시상식 'Asia Artist Awards'(아시아 아티스트 어워즈)가 5일 화려한 막을 올린다. 'Asia Artist Awards'(아시아 아티스트 어워즈, 이하 'AAA 2026')는 5일과 6일 이틀간 가오슝 내셔널 스타디움에서 펼쳐진다. 양일간 총 10만석 규모로 진행되는 이번 시상식은 전석 매진을 기록하며 글로벌..."
+        },
+        {
+          "title": "'이다해♥'세븐, 11년만이네..42세에 붕어빵 딸 맞은 감격 [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120508112052387",
+          "published": null,
+          "summary": "가수 세븐이 42세에 아빠가 된 가운데 감격스러운 모습을 보였다. 세븐은 4일 자신의 개인계정에 아빠와 꼭 닮은 딸을 안고 행복을 만끽했다. 이와 함께 세븐은 \"너를 처음 본 날부터 사랑해\"라는 글귀를 덧붙이며 딸바보의 모습으로 눈길을 끈다. 앞서 세븐 이다해 부부는 지난 1일 딸을 출산했다. 이다해는 3일 개인계정에 출산 소감을 전..."
+        },
+        {
+          "title": "'가능한 사랑' 美 크리틱스초이스 3개부문 노미..전도연 여우주연상 후보 [종합]",
+          "url": "https://www.starnewskorea.com/movie/2026/12/05/2026120507482972993",
+          "published": null,
+          "summary": "영화 '가능한 사랑'이 제 32회 미국 크리틱스 초이스 어워즈(Critics Choice Awards)에서 작품상 최우수외국어영화상 후보에 올랐다. 전도연은 여우주연상 후보로 오르며 영화는 3개 부문에 노미네이트 됐다. 4일(현지시각) 크리틱스 초이스 어워즈 측은 올해 시상식 후보를 발표했다. 이창동 감독의 '가능한 사랑'은 '듄 파트3', '오디세..."
+        },
+        {
+          "title": "[속보] 김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120507345675703",
+          "published": null,
+          "summary": "김무열 주연의 넷플릭스 시리즈 '참교육'이 제 32회 미국 크리틱스초이스어워즈(Critics Choice Awards)의 외국어 시리즈상 후보로 노미네이트 됐다. 4일(현지시각) 크리틱스초이스어워즈 측은 올해 시상식 후보를 발표했다. 이날 '참교육'은 크리틱스초이스어워즈 최우수 외국어 시리즈상 후보로 다른 5개 작품과 후보로 올랐다. '참교육'..."
+        },
+        {
+          "title": "[속보] 전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보",
+          "url": "https://www.starnewskorea.com/star/2026/12/05/2026120507145550373",
+          "published": null,
+          "summary": "배우 전도연이 제 32회 미국 크리틱스초이스어워즈(Critics Choice Awards)의 여우주연상 후보에 노미네이트 됐다. 한국 배우가 여우주연상 후보로 오른 것은 전도연이 최초다. 4일(현지시각) 크리틱스초이스어워즈 측은 올해 시상식 후보를 발표했다. 전도연은 에밀리 블런트, 산드라 휠러, 줄리안 무어 등과 함께 여우주연상 후보에 올라 경쟁한다...."
+        }
+      ]
+    },
+    "isplus": {
+      "label": "일간스포츠",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "자우림, 데뷔 30주년 앞두고 “누가 죽지 않으면 계속 굴러가지 않을까” (‘더 시즌즈’)",
+          "url": "https://isplus.com/article/view/isp202612050027",
+          "published": "2026-12-05",
+          "summary": "밴드 자우림이 팀의 수명(?)을 예측했다. 자우림은 지난 4일 방송된 KBS2 뮤직 토크쇼 &lsquo;더 시즌즈-성시경의 고막남친&rsquo;에 출연, 다양한 음악과 이야기를 나눴다. 큰 사랑을 받은 곡 &lsquo;스물다섯, 스물하나&rsquo;로 감성적인 포문을 연 자우림은 MC 성시경과 함께 유쾌한 입담을 나눴다. &ldquo;오늘은 텐션이 시사 프로 같다&rdquo;며 성시경에게 짓궂은 농담으로 웃음을 안기는가 하면, 멤버들은 김윤아를 향해 &ldquo;10년 전엔 누나 같았는데 지금은 엄마 같다. 없으면 불안하다&rdquo;며 끈끈한 팀워크를 드러냈다. 이에 김윤아는 데뷔 전부터 멤버들과 팀 활동을 챙겨온 자신에 대해 &ldquo;자우림의 머슴 같다&rdquo;고 표현했고 멤버들은 &ldquo;철"
+        },
+        {
+          "title": "“케인 아닌 손흥민이 먼저 동상 세워야”…현지 매체가 꼽은 두 가지 결정적 이유 ‘17년 무관 탈출·전성기 헌신’",
+          "url": "https://isplus.com/article/view/isp202612050002",
+          "published": "2026-12-05",
+          "summary": "잉글랜드 프리미어리그(EPL) 토트넘이 홈경기장 외부에 구단 사상 첫 레전드 동상을 건립하기 위한 실무 절차에 본격 착수하면서, 영국 현지에서 손흥민(LAFC)과 해리 케인(바이에른 뮌헨) 중 누가 먼저 동상의 주인공이 되어야 하는지를 두고 뜨거운 갑론을박이 벌어지고 있다. 이에 현지 팬 매체는 17년 무관을 끊어낸 유럽대항전 우승 주장이자 전성기 전체를 팀에 바친 손흥민의 손을 들어줬다. 구단 역대 최다 득점자라는 케인의 기록적 상징성보다 끝까지 팀을 지키며 트로피까지 들어 올린 손흥민의 헌신과 리더십이 동상 건립 명분에서 앞선다는 평가다.토트넘 소식을 다루는 '스퍼스웹'은 4일(한국시간) \"EPL 시대 토트넘 전설 중 누가 먼저 동상을 세울 자격이 있는지를 두고 케인과 손흥민 두 선수가 경쟁하는 가운데,"
+        },
+        {
+          "title": "스트레이 키즈, 17일 디지털 앨범 ‘스키즈-리플레이Y 2026 파트 2’ 발매",
+          "url": "https://isplus.com/article/view/isp202612050026",
+          "published": "2026-12-05",
+          "summary": "그룹 스트레이 키즈가 12월 17일 디지털 앨범 &lsquo;스키즈-리플레이 2026 파트 투&rsquo;를 발매한다.JYP엔터테인먼트는 4일 오후 스트레이 키즈 공식 SNS 채널에 &lsquo;스키즈-리플레이 2026 파트 투&rsquo; 커밍 순 포스터를 공개했다. 오는 17일 발매되는 이번 앨범은 지난8월 1일 팬클럽 스테이(팬덤명) 결성 기념일을 맞아 발표한 &lsquo;스키즈-리플레이 2026 파트 원&rsquo;을 잇는 두 번째 이야기다. 첫 번째 파트에서 멤버들의 미발매 자작곡, 공연 통해 선보인 멤버별 솔로곡이 실린 만큼 두 번재 파트에서 어떤 곡들이 등장할지 주목된다. 스트레이 키즈는 꽉 찬 연말에 이어 2027년의 시작도 스테이와 함께 보낸다. 올해 7월과 8월 송파구 KSPO돔 총 5회 "
+        },
+        {
+          "title": "‘독립레이블 설립’ 지효, 개인 유튜브도 열었다",
+          "url": "https://isplus.com/article/view/isp202612050025",
+          "published": "2026-12-05",
+          "summary": "트와이스 겸 가수 지효가 공식 유튜브 채널을 개설하고, 팬들과의 새로운 소통에 나선다.지효는 지난 4일 공식 유튜브 채널 &lsquo;JIHYO&rsquo;를 전격 오픈했다. 이는 독립 레이블 이밋하우스 설립 이후 지효의 독자적인 활동을 담아내는 공식 콘텐츠 채널로 아티스트로서의 음악적 여정은 물론, 무대 안팎의 다양한 활동과 일상의 모습 등 다채로운 이야기를 선보이며 국내외 팬들과의 접점을 확대해 나갈 계획이다.공식 유튜브 채널 오픈 소식과 함께 지효의 새로운 시작을 담은 프롤로그 티저 영상도 공개됐다. &lsquo;프롤로그&rsquo;는 오랜 시간 쌓아온 여정을 지나, 지효가 직접 설립한 회사와 함께 새로운 출발선에 서기까지의 이야기를 담은 다큐멘터리 형식의 콘텐츠다. 새로운 환경에서 활동을 준비하고 그"
+        },
+        {
+          "title": "통산 200번째 맞대결인데 왜 ‘192번째 북런던 더비’일까? 아스널·토트넘 117년 라이벌리의 숨은 비밀",
+          "url": "https://isplus.com/article/view/isp202612050006",
+          "published": "2026-12-05",
+          "summary": "잉글랜드 프리미어리그(EPL) 대표 라이벌 토트넘과 아스널이 올 시즌 첫 맞대결이자 양 구단 통산 200번째 공식전을 앞둔 가운데, 정작 이 경기가 &lsquo;200번째 북런던 더비&rsquo;가 아닌 &lsquo;192번째 북런던 더비&rsquo;에 불과한 역사적 배경이 재조명되고 있다. 글로벌 스포츠 매체 ESPN은 4일(한국시간) \"아스널과 토트넘의 200번째 맞대결이 왜 192번째 북런던 더비에 불과한가\"라는 제하의 기사를 다루며 오는 7일 토트넘 홋스퍼 스타디움에서 열리는 2026~27시즌 첫 맞대결의 역사적 의의와 통산 기록, 역대 최다 득점자 순위를 집중 조명했다.매체에 따르면 두 팀의 첫 공식전은 1909년 12월 4일 옛 1부 리그 경기에서 열렸으며, 당시 &lsquo;울위치 아스널&rsq"
+        },
+        {
+          "title": "NCT 위시, 어마무시 티켓 파워…첫 고척돔 입성 3회차 전 공연 매진",
+          "url": "https://isplus.com/article/view/isp202612050024",
+          "published": "2026-12-05",
+          "summary": "그룹 NCT 위시가 남다른 티켓 파워를 입증했다. 첫 고척돔 콘서트가 추가 회차까지 완벽 매진됐다.내년 1월 14~16일 서울 고척스카이돔에서 개최되는 &lsquo;엔시티 위시 세컨드 콘서트 투어 &lsquo;인투 더 위시 : 페이스 아워 위시&rsquo;&rsquo;는 당초 이틀간 열릴 예정이었으나 팬들의 성원에 힘입어 1회차를 추가했는데, 추가 회차 역시 전석 매진되는 기염을 토했다. NCT 위시는 핸드볼경기장을 시작으로 인스파이어 아레나, KSPO돔에 이어 고척스카이돔까지 공연장 규모를 빠르게 확장하고 있다. 매 공연 전석 매진을 이어온 이들은 이번 첫 고척스카이돔 입성을 통해 한층 막강해진 인기와 거침없는 상승세를 입증했다.또 내년 3월 27~28일 갤럭시 아레나에서 개최 예정이던 마카오 콘서트 역시"
+        },
+        {
+          "title": "빙속 김민선, 3차 월드컵 1000ｍ 교차 구간 진로 방해로 실격",
+          "url": "https://isplus.com/article/view/isp202612050016",
+          "published": "2026-12-05",
+          "summary": "한국 여자 스피드스케이팅 단거리 간판 김민선(27&middot;의정부시청)이 2026~27 국제빙상경기연맹(ISU) 스피드스케이팅 월드컵 3차 대회 여자 1000ｍ에서 레이스를 완주하고도 교차 구간 진로 방해 판정을 받아 실격 처리됐다. 함께 디비전A에 나선 박채은(서울일반)은 18위에 자리했고, 디비전B에 출전한 기대주 이나현(한국체대)은 2위에 오르며 다음 대회 디비전A 승격 티켓을 거머쥐었다.김민선은 5일(한국시간) 네덜란드 헤이렌베인의 티알프 아이스아레나에서 열린 대회 여자 1000ｍ 디비전A 2조 인코스에서 네덜란드의 강자 펨케 콕과 맞대결을 펼쳤다. 김민선은 1분16초92의 기록으로 결승선을 통과했으나, 경기 직후 심판진이 직선 교차 구간에서 김민선이 콕의 진로를 방해했다고 판정하면서 실격됐다. "
+        },
+        {
+          "title": "언차일드 히키, 약 6개월 만에 활동 재개 “건강 회복” [공식]",
+          "url": "https://isplus.com/article/view/isp202612050023",
+          "published": "2026-12-05",
+          "summary": "그룹 언차일드 멤버 히키가 활동을 재개한다.소속사 하이업엔터테인먼트는 5일 오전 공식 팬 커뮤니티를 통해 히키의 컨디션 및 향후 활동에 관한 소식을 전했다.소속사는 &ldquo;히키는 최근 꾸준한 휴식과 안정을 취하며 컨디션을 회복하였으며, 멤버들과의 연습에도 복귀해 활동 재개를 준비하고 있다&rdquo;라며 &ldquo;앞으로 히키의 상태를 조율하며 무리하지 않는 선에서 활동을 순차적으로 진행할 예정&rdquo;이라고 밝혔다.이어 &ldquo;당사는 앞으로도 아티스트의 건강을 최우선으로 생각하며, 히키가 무리 없이 활동을 이어갈 수 있도록 컨디션을 지속적으로 살피고 관리할 예정&rdquo;이라며 &ldquo;히키를 비롯한 언차일드 멤버들에게 변함없는 따뜻한 응원과 관심 부탁드리며, 앞으로 펼쳐질 언차일드의"
+        },
+        {
+          "title": "‘신인감독 김연경2’ 츠바키 눈물에 인쿠시 위로…이를 바라보는 김연경 표정은",
+          "url": "https://isplus.com/article/view/isp202612050022",
+          "published": "2026-12-05",
+          "summary": "&lsquo;신인감독 김연경2&rsquo; 일본 출신 츠바키와 몽골 출신 인쿠시가 국적과 언어의 장벽을 넘어 특별한 우정을 쌓는다. 오는 6일 방송되는 MBC 예능 &lsquo;신인감독 김연경2&rsquo; 9회에서는 프로배구 명가 현대건설 힐스테이트와의 맞대결을 앞둔 필승 원더독스의 훈련 과정이 공개된다. 이날 강도 높은 훈련을 소화하던 세터 츠바키는 복받치는 감정에 눈물을 보인다. 이를 지켜보던 인쿠시는 &ldquo;괜찮아?&rdquo;라며 먼저 다가가 츠바키를 챙긴다. 그동안 팀의 막내였던 인쿠시가 의젓한 모습을 보이자 김연경 감독은 &ldquo;인쿠시 언니인 척한다&rdquo;며 미소를 짓는다. 낯선 한국에서 배구라는 공통분모로 만난 두 사람의 일상도 공개된다. 일본 출신 츠바키와 몽골 출신 인쿠시는"
+        },
+        {
+          "title": "“커리 유무는 밤과 낮의 차이”…복사근 파열 딛고 팀 훈련 복귀한 38세 에이스, 8일 NOP전 출격 초읽기",
+          "url": "https://isplus.com/article/view/isp202612050021",
+          "published": "2026-12-05",
+          "summary": "미국프로농구(NBA) 골든스테이트 워리어스 간판 스테픈 커리(38)가 오른쪽 복사근 파열 부상을 털어내고 팀 훈련에 복귀하며 실전 복귀 초읽기에 들어갔다. 지난달 중순 휴스턴 로키츠전에서 부상을 입은 뒤 최근 9경기에 연속 결장했던 커리가 코트 위 연습경기를 무리 없이 소화하면서 실전 복귀 가능성이 한층 커졌다. 커리 출전 시 7승 3패, 결장 시 3승 6패로 극명한 성적 차이를 보였던 골든스테이트는 에이스의 복귀 임박 소식에 반등의 발판을 마련하게 됐다.스포츠 매체 ESPN은 5일(한국시간) \"오른쪽 복사근 파열로 이탈했던 골든스테이트 커리가 팀 훈련에 복귀해 연습경기를 소화하며 실전 복귀에 한 걸음 더 다가섰다\"라고 보도했다.매체에 따르면 커리는 이날 미국 캘리포니아주 샌프란시스코에서 진행된 팀 훈련에서"
+        },
+        {
+          "title": "김우빈 안방 복귀 ‘기프트’ 오늘(5일) 첫방…살벌한 분위기",
+          "url": "https://isplus.com/article/view/isp202612050020",
+          "published": "2026-12-05",
+          "summary": "&lsquo;기프트&rsquo; 김우빈과 서현우가 서로 다른 야구 철학을 두고 팽팽하게 맞선다. tvN 새 토일드라마 &lsquo;기프트&rsquo;는 불의의 사고 이후 특별한 능력을 얻게 된 전직 프로야구 투수코치가 전국 꼴찌 고교 야구부 감독으로 부임하면서 벌어지는 이야기를 그린다.첫 방송을 앞둔 5일 공개된 스틸에는 정민용(김우빈)과 안기만(서현우)의 심상치 않은 대치 장면이 담겨 눈길을 끈다. 한 팀에서 호흡을 맞췄던 두 사람이 서로를 향해 날 선 시선을 보내며 갈등을 예고한다.극 중 안기만은 성공을 향한 집념과 독기를 품은 성과주의자다. 프로팀 맨더스 감독 대행을 거쳐 정식 감독 자리를 노리는 그는 원하는 성과를 얻기 위해서라면 주변을 돌아보지 않고 앞만 보고 달리는 인물이다.반면 같은 프로팀 맨더"
+        },
+        {
+          "title": "‘이정후·데버스·웹’ 버티는데…美 매체가 지목한 SFG 직장폐쇄 후 시급한 ‘3대 전력 구멍’",
+          "url": "https://isplus.com/article/view/isp202612050019",
+          "published": "2026-12-05",
+          "summary": "미국 메이저리그(MLB) 샌프란시스코 자이언츠가 직장폐쇄 돌입 전 불펜 보강에 성공한 가운데, 선수 이동 재개 직후 반드시 해결해야 할 3대 전력 공백으로 선발 투수와 포수, 그리고 이정후(28)와 호흡을 맞출 주전급 외야수 자리가 지목됐다.스포츠 전문 매체 스포츠일러스트레이티드는 5일(한국시간) \"샌프란시스코가 직장폐쇄 종료 후 선수 이동이 재개되면 로건 웹, 라파엘 데버스 및 신예 선수들을 뒷받침하기 위해 검증된 선발 투수, 탄탄한 포수 탠덤, 꾸준한 생산력을 갖춘 주전 외야수 보강을 최우선 과제로 삼아야 한다\"라고 주장했다.직장폐쇄 전 베테랑 마무리 켄리 잰슨을 영입하고 토론토 블루제이스에서 좌완 투수 브렌던 셀루치를 데려온 샌프란시스코의 가장 시급한 과제는 선발 로테이션 보강이다. 웹과 랜던 루프가 "
+        },
+        {
+          "title": "“나에겐 마법의 손길이 없다”…부임 2주 만에 ‘1무 3패·리그 19위’ 추락한 포체티노, 맨유 반등 해법으로 ‘시간’ 꼽았다",
+          "url": "https://isplus.com/article/view/isp202612050008",
+          "published": "2026-12-05",
+          "summary": "잉글랜드 프리미어리그(EPL) 맨체스터 유나이티드의 사령탑 마우리시오 포체티노 감독이 강등권인 리그 19위까지 추락한 팀 상황을 단번에 뒤집을 &lsquo;마법의 손길&rsquo;은 없다며 반등을 위한 시간과 신뢰를 호소했다. 지휘봉을 잡은 지 2주 만에 1무 3패의 부진에 빠진 가운데, 지난 8월 이후 리그 무승과 시즌 무실점 0회라는 참담한 성적표를 받아 든 선수단의 심리적 위축을 먼저 치유하겠다는 진단이다.4일(한국시간) 글로벌 스포츠 매체 ESPN은 \"포체티노 감독이 자신에게 '마법의 손길'은 없으며, 맨유의 상황을 반전시키기 위해서는 시간이 걸릴 것이라고 강조했다\"라고 보도했다.아르헨티나 출신 포체티노 감독은 캐릭 감독을 대신해 맨유 사령탑에 부임한 지 2주 동안 공식전 1무 3패를 기록하며 아직 "
+        },
+        {
+          "title": "알파드라이브원 日 싱글 ‘청춘동맹’ 프로모션 스케줄러 공개",
+          "url": "https://isplus.com/article/view/isp202612050015",
+          "published": "2026-12-05",
+          "summary": "그룹 알파드라이브원이 일본 정식 데뷔를 향한 열기에 불을 지폈다.알파드라이브원은 지난 4일 오후 6시 공식 SNS를 통해 내년 1월 27일 발매되는 첫 번째 일본 싱글 &lsquo;청춘동맹&rsquo;의 프로모션 스케줄러를 게재했다.프로모션 스케줄러에 따르면, 오는 8일 그룹 콘셉트 포토 A 공개를 시작으로 9일 솔로 콘셉트 포토 A, 10일 그룹 콘셉트 포토 B, 11일 솔로 콘셉트 포토 B, 15일 그룹 콘셉트 포토 C, 16일 솔로 콘셉트 포토 C, 23일 앨범 디테일, 1월 13일 하이라이트 메들리, 15일과 18일 이틀에 걸쳐 타이틀곡 &lsquo;アカツキ(아카츠키)&rsquo; 뮤직비디오 티저, 20일 타이틀곡 뮤직비디오와 음원을 선공개한다.프로모션 스케줄러는 흑백 만화 속 캐릭터처럼 그려진 멤버"
+        },
+        {
+          "title": "임시완 작사·가창 ‘나의 유죄인간’ OST ‘라이크 유’ 中 QQ뮤직 한국 주간 차트 1위",
+          "url": "https://isplus.com/article/view/isp202612050014",
+          "published": "2026-12-05",
+          "summary": "가수 겸 배우 임시완이 연기에 이어 음악으로도 해외 팬들의 마음을 사로잡았다.지난달 24일 발매된 드라마 &lsquo;나의 유죄인간&rsquo; OST &lsquo;라이크 유&rsquo;가 중국 대표 음악 플랫폼 QQ뮤직의 한국 주간 차트(11월 27일~12월 3일)에서 1위를 차지했다. 전주 4위에서 3계단 상승하며 발매 열흘 만에 정상에 올랐다.&lsquo;라이크 유&rsquo;는 임시완이 주연으로 활약한 &lsquo;나의 유죄인간&rsquo;의 마지막 OST로, 경쾌한 리듬과 따뜻한 멜로디가 어우러진 소울팝 장르의 곡이다. 임시완 특유의 부드러운 음색과 밝고 사랑스러운 곡의 분위기가 조화를 이루며 설렘을 전한다.임시완은 가창은 물론 작사에도 참여하며 작품을 향한 남다른 애정을 드러냈다. 극 중 인물의 "
+        },
+        {
+          "title": "전도연, 美 크리틱스초이스어워즈 韓 배우 최초 노미네이트 쾌거",
+          "url": "https://isplus.com/article/view/isp202612050013",
+          "published": "2026-12-05",
+          "summary": "배우 전도연이 한국 배우 최초로 미국 크리틱스초이스어워즈에 노미네이트 되며 한국 영화의 새 역사를 썼다. 4일(현지시간) 주최 측이 발표한 제32회 크리틱스초이스어워즈 후보 명단에 따르면 전도연은 이창동 감독의 영화 &lsquo;가능한 사랑&rsquo;으로 여우주연상 부문에 이름을 올렸다. 한국 배우가 해당 시상식 후보에 오른 것은 이번이 처음이다. &lsquo;가능한 사랑&rsquo; 역시 여우주연상을 비롯해 작품상과 외국어영화상까지 총 3개 부문 후보에 올랐다.크리틱스초이스어워즈는 미국과 캐나다의 방송&middot;영화 비평가 및 기자들로 구성된 크리틱스초이스협회(CCA)가 주관하는 시상식이다. 아카데미 시상식의 수상 결과를 예측할 수 있는 주요 지표로 꼽혀 &lsquo;오스카 전초전&rsquo;으로도 "
+        },
+        {
+          "title": "2023 MLS컵·2024 리그스컵 결승서 LAFC 꺾었던 명장, 이제는 한배 탔다…손흥민과 함께할 낭시호 출범",
+          "url": "https://isplus.com/article/view/isp202612050004",
+          "published": "2026-12-05",
+          "summary": "한국 축구대표팀 '캡틴' 손흥민(34)이 활약 중인 미국 메이저리그사커(MLS) 로스앤젤레스FC(LAFC)가 MLS컵 우승 경력을 지닌 프랑스 출신 윌프리드 낭시(49) 감독을 새 사령탑으로 낙점했다. 지난 9월 성적 부진으로 마크 도스 산토스 감독을 경질한 뒤 임시 감독 체제로 시즌을 치르다 MLS컵 플레이오프 1라운드(3전 2승제)에서 1승 2패로 조기 탈락한 LAFC가 우승 DNA를 갖춘 검증된 명장을 영입해 재건에 나선 것이다. 공교롭게도 2023년 MLS컵과 2024년 리그스컵 결승에서 연달아 LAFC를 무너뜨렸던 &lsquo;천적&rsquo; 사령탑이 이제는 손흥민과 손을 잡고 새 시즌 정상 탈환을 지휘하게 됐다.LAFC 구단은 5일(한국시간) \"구단 역대 4번째 정식 사령탑으로 윌프리드 낭시 감"
+        },
+        {
+          "title": "‘복식왕’ 임종훈 5점 견인·‘막내’ 유예린 듀스 혈투 마침표…한국 탁구, 프랑스 꺾고 혼성 팀 월드컵 4강행",
+          "url": "https://isplus.com/article/view/isp202612050012",
+          "published": "2026-12-05",
+          "summary": "한국 탁구 대표팀이 &lsquo;복식 스페셜리스트&rsquo; 임종훈(한국거래소)의 노련한 리드와 대표팀 막내 유예린(포스코인터내셔널)의 대담한 활약을 앞세워 2026 국제탁구연맹(ITTF) 혼성 팀 월드컵 4강 무대를 밟았다. 한국은 4일 저녁 중국 청두 하이테크존 스포츠센터 체육관에서 열린 대회 1스테이지 최종전(9라운드)에서 나란히 7승 1패로 4강 티켓을 다투던 유럽 강호 프랑스를 8-5로 제압했다.출발부터 변수가 덮쳤다. 대회 내내 혼합복식과 여자복식의 핵심 축을 맡아온 김나영(포스코인터내셔널)이 연일 단&middot;복식을 병행한 피로 누적으로 고질적인 허리 통증이 재발해 라인업에서 빠졌다. 위기의 순간 구원투수로 나선 주인공은 만 18세 막내 유예린이었다. 앞선 싱가포르전과 브라질전을 소화하며 "
+        },
+        {
+          "title": "‘김민재 풀타임 무실점 수비’ 바이에른 뮌헨, 파더보른 1-0 제압…분데스리가 선두 도약",
+          "url": "https://isplus.com/article/view/isp202612050011",
+          "published": "2026-12-05",
+          "summary": "국가대표 수비수 김민재(30&middot;바이에른 뮌헨)가 풀타임 무실점 수비를 펼치며 팀의 리그 1위 등극에 힘을 보탰다.뮌헨은 5일(한국시간) 독일 뮌헨의 알리안츠 아레나에서 열린 2026~27 독일 분데스리가 12라운드 홈경기서 파더보른에 1-0으로 이겼다. 전반 초반 마이클 올리세의 득점이 이날의 결승 골이 됐다.이날 승리로 뮌헨은 한 경기 덜 치른 도르트문트(승점 24)를 제치고 1위(승점 26)가 됐다.수비수 김민재는 이날 선발 출전해 후반 추가시간까지 90분 풀타임을 소화하며 팀의 무실점 승리를 뒷받침했다. 올 시즌 공식전 14번째 경기에 나선 그는 안정적인 후방 빌드업과 위치 선정으로 상대 공격진을 견제했다. 축구 통계 매체 폿몹에 따르면 김민재는 이날 패스 성공률 90%(70/78)를 기록하"
+        },
+        {
+          "title": "김시우, 히어로 월드 챌린지 2R 4언더파 맹타…선두 셰플러 4타 차 추격",
+          "url": "https://isplus.com/article/view/isp202612050003",
+          "published": "2026-12-05",
+          "summary": "미국프로골프(PGA) 투어 특급 이벤트 대회인 히어로 월드 챌린지(총상금 500만 달러)에 처음 출전한 김시우(31)가 대회 둘째 날 4타를 줄이는 맹활약을 펼치며 상위권으로 도약했다. 함께 출전한 김주형은 오버파 스코어를 적어내며 하위권으로 밀려났고, 대회 호스트인 &lsquo;골프 황제&rsquo; 타이거 우즈(미국)는 이틀 연속 부진 끝에 최하위에 머물렀다.김시우는 5일(한국시간) 바하마 뉴프로비던스의 올버니 골프 코스(파72)에서 열린 대회 2라운드에서 이글 1개&middot;버디 5개&middot;보기 3개를 묶어 4언더파 68타를 기록했다. 중간 합계 6언더파 138타를 기록한 김시우는 선두 스코티 셰플러(미국&middot;10언더파 134타)에 4타 밀린 공동 5위가 됐다.8번 홀까지 버디 1개"
+        },
+        {
+          "title": "19경기 15골 15도움 야말, 햄스트링 부상으로 내년 1월 복귀…맨시티전 포함 12월 5경기 아웃 비상",
+          "url": "https://isplus.com/article/view/isp202612050010",
+          "published": "2026-12-05",
+          "summary": "스페인 라리가 선두를 질주 중인 FC바르셀로나에 초대형 부상 악재가 닥쳤다. 올 시즌 공식전 19경기에서 15골 15도움을 몰아치며 공격의 핵심으로 활약하던 19세 초신성 라민 야말이 햄스트링 부상으로 내년 1월까지 전력에서 이탈하게 된 것이다. 글로벌 스포츠 매체 ESPN은 4일(한국시간) \"한지 플릭 바르셀로나 감독이 햄스트링 부상으로 이탈한 공격수 라민 야말 없이 12월 일정을 꾸려나가는 것이 쉽지 않을 것이라고 밝혔다\"라고 보도했다.야말은 지난 3일 열린 아틀레티코 마드리드와의 리그 맞대결(2-1 승)에서 하피냐가 성공시킨 페널티킥을 얻어내고 직접 두 번째 골까지 터뜨리며 맹활약했으나, 경기 도중 햄스트링 통증을 느껴 교체 아웃됐다. 정밀 검사 결과 회복까지 시간이 필요하다는 소견이 나오면서 야말은 "
+        },
+        {
+          "title": "“눈앞에서 아들이 훈련하자 긴장하더라”…포스테코글루 감독이 공개한 호날두 부자의 동반 훈련",
+          "url": "https://isplus.com/article/view/isp202612050009",
+          "published": "2026-12-05",
+          "summary": "세계적인 축구 슈퍼스타 크리스티아누 호날두(41&middot;알나스르)가 자신의 16세 장남 크리스티아누 호날두 주니어와 프로 1군 훈련장에서 나란히 구슬땀을 흘리는 진풍경이 연출된 가운데, 평소 강철 멘털을 자랑하던 호날두가 아들의 훈련을 지켜보며 잔뜩 긴장했던 일화가 공개됐다. 글로벌 스포츠 매체 ESPN은 4일(한국시간) \"엔제 포스테코글루 알나스르 감독이 이번 주 초 호날두의 아들이 1군 선수단과 함께 훈련할 때 호날두가 '긴장한' 모습을 보였다고 밝혔다\"라고 전했다.매체에 따르면 지난 1일 진행된 알나스르 1군 훈련 세션에는 반가운 새 얼굴이 합류했다. 알나스르 U-17 팀 소속의 16세 공격수 호날두 주니어가 포스테코글루 감독의 호출을 받아 아버지 호날두를 비롯한 1군 주축 선수들과 함께 훈련을 "
+        },
+        {
+          "title": "경고 받고도 부심·대기심에 폭언성 항의…또 불거진 페르난데스 주장 자격 논란, 포체티노 “자제해야 한다”",
+          "url": "https://isplus.com/article/view/isp202612050007",
+          "published": "2026-12-05",
+          "summary": "마우리시오 포체티노 맨체스터 유나이티드 감독이 경기 도중 심판진에게 거칠게 항의하며 주장 자격 논란에 다시 휩싸인 &lsquo;캡틴&rsquo; 브루노 페르난데스(32)에게 평정심과 태도 개선을 요구했다. 뉴캐슬 유나이티드 원정 패배 과정에서 스로인 판정에 격분해 경고를 받은 데 이어 부심과 대기심에게까지 잇달아 격한 반응을 쏟아내자 사령탑이 직접 진화에 나선 것이다.영국 매체 BBC는 5일(한국시간) \"포체티노 맨유 감독이 주장 페르난데스에게 심판진을 대하는 태도를 개선하고 공감 능력을 갖출 것을 촉구했다\"라고 전했다.논란의 발단은 지난 3일 열린 뉴캐슬과의 2026~27 잉글랜드 프리미어리그(EPL) 원정경기(1-2 패)였다. 페르난데스는 후반전 도중 맨유가 스로인 판정을 얻지 못하자 격분해 대런 잉글랜"
+        },
+        {
+          "title": "할리버튼 돌아오자마자 닥친 날벼락…IND 가드 잭슨, 왼발 골절로 최대 12주 결장",
+          "url": "https://isplus.com/article/view/isp202612050005",
+          "published": "2026-12-05",
+          "summary": "미국프로농구(NBA) 인디애나 페이서스의 백코트 핵심 식스맨 쿠엔톤 잭슨(28)이 왼발 골절 판정을 받아 최대 석 달간 전력에서 이탈한다. 간판 포인트가드 타이리스 할리버튼이 햄스트링 부상으로 장기 결장하던 시기에 출전 시간을 늘리며 팀의 버팀목 역할을 해왔으나, 애틀랜타 호크스전 도중 발생한 발 통증이 새끼발가락으로 이어지는 발 바깥쪽 뼈 골절로 확인되면서 장기 재활이 불가피해졌다.미국 매체 ESPN은 5일(한국시간) \"인디애나의 가드 잭슨이 왼발 골절로 향후 10~12주간 결장할 것으로 예상된다\"라고 전했다.릭 칼라일 인디애나 감독은 잭슨이 지난 3일 애틀랜타 원정 승리 도중 발 통증을 호소하며 코트를 물러난 지 이틀 만인 이날 취재진에 부상 소식을 공식 발표했다. 잭슨이 입은 '존스 골절'은 새끼발가락"
+        },
+        {
+          "title": "“농구 근처에도 가기 싫었던 지난 몇 년, 올해는 매일 밤 행복하다”…코트 위 웃음 되찾은 엠비드",
+          "url": "https://isplus.com/article/view/isp202612050001",
+          "published": "2026-12-05",
+          "summary": "미국프로농구(NBA) 필라델피아 세븐티식서스의 간판 센터 조엘 엠비드(32)가 지독한 부상 악몽 탓에 농구를 향한 애정마저 잃었던 과거를 솔직히 고백하며, 건강을 되찾은 올 시즌 &lsquo;세계 최고 선수&rsquo;의 지배력을 회복해 팀 우승을 이끌겠다고 다짐했다. 비록 개인 득점과 야투 효율은 커리어 로우에 머물러 있지만, 코트 위의 행복을 되찾은 만큼 올바른 과정을 거쳐 본연의 파괴력을 되살리겠다는 각오다.미국 매체 ESPN은 5일(한국시간) \"필라델피아 센터 엠비드가 최근 몇 년간 이어진 부상으로 인해 농구를 향한 열망이 바닥까지 떨어졌었다고 털어놨다\"라고 보도했다.엠비드는 이날 애틀랜타 호크스(13승 8패)와의 NBA 컵 8강전을 앞두고 현지 취재진을 통해 \"지난 몇 년 동안은 그저 농구 근처에도"
+        }
+      ]
+    },
+    "yt_waterbomb": {
+      "label": "워터밤 공식",
+      "track": "신호-현장",
+      "count": 1,
+      "items": [
+        {
+          "title": "TAEMIN - Live at WATERBOMB SEOUL 2026",
+          "url": "https://www.youtube.com/watch?v=wCmVEfxwAX4",
+          "published": "2026-12-04",
+          "summary": ""
+        }
+      ]
+    },
+    "yt_pentaport": {
+      "label": "펜타포트 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_gmf": {
+      "label": "GMF 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_mintpaper": {
+      "label": "민트페이퍼",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_busanrock": {
+      "label": "부산국제록페스티벌",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    }
+  },
+  "titles": {
+    "izm": {
+      "label": "IZM",
+      "track": "T2-발견",
+      "total": 12,
+      "new": [
+        "Confessions II 마돈나 (Madonna) by 남강민"
+      ]
+    },
+    "indistreet": {
+      "label": "인디스트릿",
+      "track": "T2-선점",
+      "total": 40,
+      "new": [
+        "Today 강혜연 콘서트: 혜연이의 초대 (12/5) 12월 5일 (토) 오후 2:00 GB가빈아트홀 강혜연",
+        "Today DAILY: DIRECTION 1st FAN: CON: SUN: DAY CLUB: ORIENTATION (12/5) 12월 5일 (토) 오후 2:00 XSCALA(엑스칼라) DAILY:DIRECTION",
+        "Today 미리미리 메리 크리스마스 12월 5일 (토) 오후 2:00 언플러그드 라운지 살포시 한가 히트펌프",
+        "Today 잡초쇼 Vol.5 12월 5일 (토) 오후 5:00 채널1969 산미치광이 웰컴투초초랜드 사공 + 8",
+        "Today 신지훈 단독 콘서트: J의 작업실 (12/5) 12월 5일 (토) 오후 5:00 연세대학교 백주년기념관 신지훈",
+        "Today 숲세권 라이브, 소각소각 단독 공연: 우리들의 2026년이 이렇게 끝날 리가 없어! 12월 5일 (토) 오후 5:00 숲세권 라이브 카인드스퀘어점 소각소각",
+        "Today SONIC STONES BIG THANX 2026 12월 5일 (토) 오후 5:00 Bender 소닉스톤즈 피스피자피스",
+        "Today 불쉿페스트 12월 5일 (토) 오후 5:30 리얼라이즈 리추얼리티 Turn for Our 엔드디즈데이즈 + 4",
+        "14:00 강혜연 콘서트: 혜연이의 초대 (12/5) GB가빈아트홀 곧 시작",
+        "14:00 DAILY: DIRECTION 1st FAN: CON: SUN: DAY CLUB: ORIENTATION (12/5) XSCALA(엑스칼라) 곧 시작",
+        "14:00 미리미리 메리 크리스마스 언플러그드 라운지 곧 시작",
+        "17:00 잡초쇼 Vol.5 채널1969 공연",
+        "17:00 신지훈 단독 콘서트: J의 작업실 (12/5) 연세대학교 백주년기념관 공연",
+        "D-1 ぱぱら☆ PRE-DEBUT LIVE 12월 6일 (일) 오후 12:10 웨스트브릿지 라이브홀 니지슈 9n9n!! HIKOMALEG + 4",
+        "D-1 KNK 10th ANNIVERSARY CONCERT: 10VE DAY [서울] (12/6) 12월 6일 (일) 오후 1:00 GB성암아트홀 KNK",
+        "D-1 안유랑 단독 공연 <돌잔치> 12월 6일 (일) 오후 2:00 스페이스 한강 안유랑",
+        "D-1 2026 박시환 연말 콘서트 <연말은 情말 : NEXT PAGE> (12/6) 12월 6일 (일) 오후 2:00 벨르 박시환"
+      ]
+    },
+    "ebs_space": {
+      "label": "EBS 스페이스 공감",
+      "track": "T2-발견",
+      "total": 40,
+      "new": []
+    }
+  },
+  "failures": [
+    {
+      "key": "reddit_indieheads",
+      "kind": "rss",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "reddit_hiphopheads",
+      "kind": "rss",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "khan_music",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "khan_ent",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphople",
+      "kind": "titles",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphopplaya",
+      "kind": "titles",
+      "error": "HTTP 429"
+    },
+    {
+      "key": "eyesmag",
+      "kind": "titles",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "glowupmag",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "weiv",
+      "kind": "titles",
+      "error": "fetch failed"
+    },
+    {
+      "key": "visla",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "rhythmer",
+      "kind": "titles",
+      "error": "fetch failed"
+    }
+  ]
+}
