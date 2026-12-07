@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-07",
+  "rss": {
+    "pitchfork_reviews": {
+      "label": "Pitchfork 리뷰",
+      "track": "T2-발견",
+      "count": 2,
+      "items": [
+        {
+          "title": "Everclear",
+          "url": "https://pitchfork.com/reviews/albums/american-music-club-everclear/",
+          "published": "2026-12-06",
+          "summary": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the San Francisco band’s extraordinary breakthrough, a deathly yet warmhearted ’90s rock album that sounds like it’s coming apart at the seams."
+        },
+        {
+          "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+          "url": "https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
+          "published": "2026-12-05",
+          "summary": "Lana Del Rey, Travis Scott, 100 gecs, and many more contribute unreleased songs to soundtrack the monocultural event of the year. It’s a snapshot of what’s popular now and what will be popular for years to come."
+        }
+      ]
+    },
+    "pitchfork_news": {
+      "label": "Pitchfork 뉴스",
+      "track": "T1",
+      "count": 4,
+      "items": [
+        {
+          "title": "Billie Holiday and Anuel AA Pardoned by Donald Trump",
+          "url": "https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/",
+          "published": "2026-12-06",
+          "summary": "The jazz legend and the Puerto Rican rapper have been cleared of respective narcotics and gun possession charges"
+        },
+        {
+          "title": "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
+          "url": "https://pitchfork.com/story/godspeed-you-black-emperor-merzbow-nyc-festival-maximum-sound/",
+          "published": "2026-12-06",
+          "summary": "Bill Orcutt, Sarah Davachi, Purelink, and Sunn O))))’s Stephen O'Malley will also play the inaugural event in February"
+        },
+        {
+          "title": "Watch Don Toliver Make His Saturday Night Live Debut",
+          "url": "https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/",
+          "published": "2026-12-06",
+          "summary": "The Octane rapper performed “E85,” “Vogue,” and “Are You in Love?” alongside first-time host Amanda Seyfried"
+        },
+        {
+          "title": "La Monte Young Dies at 91",
+          "url": "https://pitchfork.com/story/la-monte-young-dies-at-91/",
+          "published": "2026-12-06",
+          "summary": "The avant-garde composer and titan of American minimalism died “peacefully of natural causes” on Friday"
+        }
+      ]
+    },
+    "bandcamp_daily": {
+      "label": "Bandcamp Daily",
+      "track": "T2-발견",
+      "count": 0,
+      "items": []
+    },
+    "stereogum": {
+      "label": "Stereogum",
+      "track": "T2-발견",
+      "count": 7,
+      "items": [
+        {
+          "title": "Jadu Heart – “That’s Life”",
+          "url": "https://stereogum.com/2528213/jadu-heart-thats-life/music/",
+          "published": "2026-12-06",
+          "summary": "The post Jadu Heart – “That’s Life” appeared first on Stereogum ."
+        },
+        {
+          "title": "Phoebe Bridgers Weighs In On Kalshi Trader Who Made $30K Betting On Her Album Sales",
+          "url": "https://stereogum.com/2527913/phoebe-bridgers-weighs-in-on-kalshi-trader-who-made-30k-betting-on-her-album-sales/news/",
+          "published": "2026-12-06",
+          "summary": "The post Phoebe Bridgers Weighs In On Kalshi Trader Who Made $30K Betting On Her Album Sales appeared first on Stereogum ."
+        },
+        {
+          "title": "Don Toliver Makes SNL Debut",
+          "url": "https://stereogum.com/2527818/don-toliver-makes-snl-debut/news/",
+          "published": "2026-12-06",
+          "summary": "The post Don Toliver Makes <em>SNL</em> Debut appeared first on Stereogum ."
+        },
+        {
+          "title": "YouTube Demonetizes AI Music",
+          "url": "https://stereogum.com/2526673/youtube-demonetizes-ai-music/news/",
+          "published": "2026-12-05",
+          "summary": "The post YouTube Demonetizes AI Music appeared first on Stereogum ."
+        },
+        {
+          "title": "Donald Trump Pardons Billie Holiday And Anuel AA",
+          "url": "https://stereogum.com/2526669/donald-trump-pardons-billie-holiday-and-anuel-aa/news/",
+          "published": "2026-12-05",
+          "summary": "The post Donald Trump Pardons Billie Holiday And Anuel AA appeared first on Stereogum ."
+        },
+        {
+          "title": "Artists Cancel Pioneer Works Shows After Venue Hosts Palantir Holiday Party",
+          "url": "https://stereogum.com/2526665/artists-cancel-pioneer-works-shows-after-venue-hosts-palantir-holiday-party/news/",
+          "published": "2026-12-05",
+          "summary": "The post Artists Cancel Pioneer Works Shows After Venue Hosts Palantir Holiday Party appeared first on Stereogum ."
+        },
+        {
+          "title": "R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For The First Time In 21 Years",
+          "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news/",
+          "published": "2026-12-05",
+          "summary": "The post R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For The First Time In 21 Years appeared first on Stereogum ."
+        }
+      ]
+    },
+    "consequence": {
+      "label": "Consequence",
+      "track": "T1",
+      "count": 6,
+      "items": [
+        {
+          "title": "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
+          "url": "https://consequence.net/2026/12/ron-perlman-male-lead-actors-timothee-chalamet/",
+          "published": "2026-12-06",
+          "summary": "The 76-year-old actor isn't impressed with Hollywood's new class of leading men. Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet” Travis Bland"
+        },
+        {
+          "title": "AirPods 5 Drop Below $90 in First Major Discount",
+          "url": "https://consequence.net/2026/12/airpods-5-amazon-holiday-deal/",
+          "published": "2026-12-06",
+          "summary": "The base AirPods are discounted $40 off their $129 retail price. AirPods 5 Drop Below $90 in First Major Discount Eddie Fu"
+        },
+        {
+          "title": "Major Holiday AirPods Deals Are Live on Amazon",
+          "url": "https://consequence.net/2026/12/best-holiday-airpods-deals-2026/",
+          "published": "2026-12-06",
+          "summary": "AirPods Pro 3, AirPods 5, and AirPods Max 2 are all heavily discounted. Major Holiday AirPods Deals Are Live on Amazon Eddie Fu"
+        },
+        {
+          "title": "Pope Leo Fans Out to Jennifer Hudson",
+          "url": "https://consequence.net/2026/12/pope-leo-jennifer-hudson-vatican-concert/",
+          "published": "2026-12-06",
+          "summary": "Pope Leo was all smiles and even sang along as fellow Chicagoan Jennifer Hudson performed Aretha Franklin's \"Respect\" at the \"Concert with the Poor\" at the Vatican. Pope Leo Fans Out to Jennifer Hudson Alex Young"
+        },
+        {
+          "title": "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
+          "url": "https://consequence.net/2026/12/paul-mccartney-i-dont-see-the-point-of-worrying-about-death/",
+          "published": "2026-12-05",
+          "summary": "Besides, the 84-year-old Beatle is going to live forever. Paul McCartney: “I Don’t See the Point of Worrying” About Death Alex Young"
+        },
+        {
+          "title": "YouTube Demonetizes AI-Generated Music",
+          "url": "https://consequence.net/2026/12/youtube-demonetizes-ai-generated-music/",
+          "published": "2026-12-05",
+          "summary": "YouTube Music is cracking down on AI-generated music, excluding fully AI-generated tracks from subscription payouts and algorithmic recommendations. YouTube Demonetizes AI-Generated Music Alex Young"
+        }
+      ]
+    },
+    "nme": {
+      "label": "NME",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "Today’s Wordle answer and hints for #1997 on December 7",
+          "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+          "published": "2026-12-07",
+          "summary": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #1997 on December 7 appeared first on NME ."
+        },
+        {
+          "title": "‘Connections’ answers and hints for today, December 7",
+          "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+          "published": "2026-12-07",
+          "summary": "Here are hints, groups and answers for 'Connections' #1275 The post ‘Connections’ answers and hints for today, December 7 appeared first on NME ."
+        },
+        {
+          "title": "Globle answer today – here’s the answer and hints for December 7",
+          "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+          "published": "2026-12-07",
+          "summary": "Where in the world? The post Globle answer today – here’s the answer and hints for December 7 appeared first on NME ."
+        },
+        {
+          "title": "Framed answer today – here’s the solution for December 7",
+          "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+          "published": "2026-12-07",
+          "summary": "You’ve been framed The post Framed answer today – here’s the solution for December 7 appeared first on NME ."
+        },
+        {
+          "title": "Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore’s ‘Free Palestine Tour’",
+          "url": "https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
+          "published": "2026-12-06",
+          "summary": "“The aim is to silence and intimidate, and the chilling effect extends far beyond one act” The post Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore’s ‘Free Palestine Tour’ appeared first on NME ."
+        },
+        {
+          "title": "Soulwax release new Christmas jumper in collaboration with Meryll Rogge",
+          "url": "https://www.nme.com/news/music/soulwax-release-christmas-jumper-collaboration-meryll-rogge-3977903",
+          "published": "2026-12-06",
+          "summary": "The jumpers have been released via the Dewaele brothers’ own record label, DEEWEE The post Soulwax release new Christmas jumper in collaboration with Meryll Rogge appeared first on NME ."
+        },
+        {
+          "title": "Watch Don Toliver make ‘Saturday Night Live’ debut with ‘Vogue’, ‘Are You In Love?’ and ‘E85’",
+          "url": "https://www.nme.com/news/music/don-toliver-saturday-night-live-debut-vogue-are-you-in-love-e85-3977899",
+          "published": "2026-12-06",
+          "summary": "The rapper’s appearance came just a day after the release of his sixth studio album, ‘Nitrous’ The post Watch Don Toliver make ‘Saturday Night Live’ debut with ‘Vogue’, ‘Are You In Love?’ and ‘E85’ appeared first on NME ."
+        },
+        {
+          "title": "Queens Of The Stone Age’s Josh Homme, Depeche Mode’s Dave Gahan, Afghan Whigs’ Greg Dulli and more for Mark Lanegan tribute concert in Seattle",
+          "url": "https://www.nme.com/news/music/queens-of-the-stone-age-josh-homme-depeche-mode-dave-gahan-afghan-whigs-greg-dulli-mark-lanegan-tribute-concert-3977895",
+          "published": "2026-12-06",
+          "summary": "“Mark was loved by many and this is our way of sharing his many gifts” The post Queens Of The Stone Age’s Josh Homme, Depeche Mode’s Dave Gahan, Afghan Whigs’ Greg Dulli and more for Mark Lanegan tribute concert in Seattle appeared first on NME ."
+        },
+        {
+          "title": "Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows",
+          "url": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
+          "published": "2026-12-05",
+          "summary": "\"We'll wait until [Keith Richards is] feeling better\" The post Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows appeared first on NME ."
+        },
+        {
+          "title": "Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years",
+          "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
+          "published": "2026-12-05",
+          "summary": "The former bandmates made an appearance in Athens, Georgia last night (Friday December 4) The post Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years appeared first on NME ."
+        }
+      ]
+    },
+    "billboard": {
+      "label": "Billboard",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
+          "url": "https://www.billboard.com/music/music-news/lana-del-rey-calico-christmas-best-new-music-poll-results-1236396649/",
+          "published": "2026-12-07",
+          "summary": "Her cozy holiday single brought in 80% of the vote."
+        },
+        {
+          "title": "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91",
+          "url": "https://www.billboard.com/music/country/jeanne-pruett-death-1236396595/",
+          "published": "2026-12-07",
+          "summary": "Pruett's country music career launched a No. 1 on Billboard 's country songs chart in 1973."
+        },
+        {
+          "title": "Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About",
+          "url": "https://www.billboard.com/music/country/taylor-swif-i-knew-it-i-knew-you-song-meaning-toy-story-5-1236396529/",
+          "published": "2026-12-07",
+          "summary": "Swift joined the voice cast from Toy Story 5 in conversation at a panel in L.A. as Oscar voting opens."
+        },
+        {
+          "title": "Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly Parton",
+          "url": "https://www.billboard.com/music/music-news/miley-cyrus-dolly-parton-final-phone-call-cnn-award-speech-1236396478/",
+          "published": "2026-12-06",
+          "summary": "The pop star, Parton's goddaughter, shared the memory while accepting the CNN Hero Legacy Award on her godmother's behalf on Dec. 5."
+        },
+        {
+          "title": "Amanda Seyfried Sings ‘Mamma Mia’ and Shares Hopes for Third Film During ‘SNL’ Monologue: Watch",
+          "url": "https://www.billboard.com/music/music-news/amanda-seyfried-snl-mamma-mia-3-monologue-1236396438/",
+          "published": "2026-12-06",
+          "summary": "The actress made her hosting debut alongside first-time musical guest Don Toliver on Dec. 5."
+        },
+        {
+          "title": "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
+          "url": "https://www.billboard.com/music/chart-beat/grand-theft-auto-iv-album-second-week-atop-billboard-200-1236396437/",
+          "published": "2026-12-06",
+          "summary": "Plus, holiday albums control half of the top 10, led by Bing Crosby’s Ultimate Christmas ."
+        },
+        {
+          "title": "Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year",
+          "url": "https://www.billboard.com/music/country/ella-langley-mental-health-record-breaking-year-interview-1236396390/",
+          "published": "2026-12-06",
+          "summary": "The “Choosin’ Texas” singer reflected on her breakout year during an interview with CBS Sunday Morning ."
+        },
+        {
+          "title": "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
+          "url": "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/",
+          "published": "2026-12-06",
+          "summary": "The rap star headlined the game’s “Out of Time” event on Dec. 5."
+        },
+        {
+          "title": "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
+          "url": "https://www.billboard.com/music/chart-beat/ashe-stop-the-wedding-number-one-uk-singles-chart-1236396331/",
+          "published": "2026-12-06",
+          "summary": "The U.S. star is No. 1 on the Official Singles Chart after dethroning Jamie Miller's \"Babydoll\" after six weeks."
+        },
+        {
+          "title": "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
+          "url": "https://www.billboard.com/music/chart-beat/cliff-richard-number-one-uk-album-chart-1236396328/",
+          "published": "2026-12-06",
+          "summary": "The 86-year-old has earned his eighth U.K. No. 1 album in total."
+        }
+      ]
+    },
+    "mbw": {
+      "label": "Music Business Worldwide",
+      "track": "T2-선점",
+      "count": 1,
+      "items": [
+        {
+          "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+          "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+          "published": "2026-12-05",
+          "summary": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source"
+        }
+      ]
+    },
+    "starnews": {
+      "label": "스타뉴스",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "\"안녕하세요 구자욱입니다\" 삼성 아닌 SSG 소속으로 마침내 입 열었다! 이종열 단장·박진만 감독도 축하... 308억 FA 계약 후 첫 시상식 어땠나 [청담동 현장]",
+          "url": "https://www.starnewskorea.com/sports/2026/12/07/2026120710044384765",
+          "published": null,
+          "summary": "나흘 전만 해도 삼성 라이온즈 소속으로 시상식에 참석했던 구자욱(33)이 이번에는 SSG 랜더스 소속으로 수상대에 올랐다. 구자욱은 7일 서울 강남구 청담동 리베라호텔에서 열린 '2026 뉴트리디데이 일구상' 시상식에서 최고타자상을 받았다. 지난 3일 SSG와 8년 최대 308억 원의 프리에이전트(FA) 계약을 체결한 뒤 처음으로 참석한 시상식이었다. ..."
+        },
+        {
+          "title": "한화, K-DEX 2026, 우주·AI 기반 '초연결 통합 솔루션'",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120712185924539",
+          "published": null,
+          "summary": "한화가 우주 인프라와 AI를 기반으로 육·해·공·우주를 아우르는 '초연결 통합 방산 솔루션'을 제시했다. 한화에어로스페이스와 한화시스템은 8~11일까지 경기도 고양시 킨텍스에서 열리는 'K-DEX 2026(대한민국 국제지상군방위산업전)'에 참가한다. 한화는 이번 전시에서 독자 발사체로 위성을 쏘아 올리고 관측위성으로 수집한 데이터를 우주 AI 데이터센..."
+        },
+        {
+          "title": "한화금융, 2년 연속 아부다비금융주간 참여",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120712180271515",
+          "published": null,
+          "summary": "한화생명을 비롯한 한화 금융 계열 4개사(한화금융)가 7~10일 아랍에미리트(UAE) 아부다비에서 열리는 '아부다비금융주간 2026'에 2년 연속 참여한다. ADFW는 아부다비 글로벌 마켓(ADGM)이 주최하는 중동 최대 금융 행사다. 올해로 5회째를 맞았으며, '파트너십이 이끄는 자본 공동체'를 주제로 열린다. 김동욱 한화생명 부사장은 9일 핀테크 ..."
+        },
+        {
+          "title": "KT&G, '9억불 수출의 탑' 수상",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120712162731925",
+          "published": null,
+          "summary": "KT&G가 지난 4일 서울 코엑스에서 열린 '제63회 무역의 날' 기념식에서 '9억불 수출의 탑'을 수상했다. '수출의 탑'은 산업통상부와 한국무역협회가 주관하는 무역의 날 기념식에서 일정 규모 이상의 수출실적을 달성한 기업에 수여하는 정부 포상이다. 수출실적은 지난해 7월 1일부터 올해 6월 30일까지를 기준으로 산정한다. KT&G는 ..."
+        },
+        {
+          "title": "한화오션, 칠레 맞춤 호위함·잠수함 소개",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120712144916410",
+          "published": null,
+          "summary": "한화오션이 'ExpoNaval 2026' 참가해 칠레를 비롯한 남미 해양방산 시장 진출을 위한 교두보를 마련했다. 한화오션은 국내 기업 중에서는 유일하게 지난 12월 1일부터 3일까지 칠레 산티아고 에스파시오 리에스코에서 열린 'ExpoNaval 2026'에 전시관을 운영했다. 전시 기간중 한화오션은 페르난도 카브레라 살라사르 칠레 해군총장, 호세 미구..."
+        },
+        {
+          "title": "\"역시 천재구나\" 이강인 '오버헤드킥'에 놀란 스페인... \"몇 cm 차이로 라리가 '올해의 골' 날아갔다\" 탄식까지",
+          "url": "https://www.starnewskorea.com/sports/2026/12/07/2026120710231988307",
+          "published": null,
+          "summary": "아틀레티코 마드리드 공격수 이강인(25)이 날카로운 도움과 환상적인 오버헤드킥으로 스페인 현지 언론의 시선을 사로잡았다. 스페인 '마르카'는 7일(한국시간) \"이강인의 오버헤드킥이 불과 몇 센티미터 차이로 '라리가 올해의 골'을 앗아갔다\"고 보도했다. 아틀레티코는 이날 스페인 마드리드의 리야드 에어 메트로폴리타노에서 열린 2026~20..."
+        },
+        {
+          "title": "'장 출혈' 박찬호 첫 ML PS 등판 이끈 'WS 4회 우승' 명장, 만장일치로 명예의 전당 헌액",
+          "url": "https://www.starnewskorea.com/sports/2026/12/07/2026120711121468905",
+          "published": null,
+          "summary": "'코리안 특급' 박찬호(53)의 미국 프로야구 메이저리그(MLB) 첫 가을야구 등판을 믿고 맡겼던 명장이 마침내 쿠퍼스타운에 입성한다. 샌프란시스코 자이언츠 왕조를 만들고 텍사스 레인저스에 창단 첫 월드시리즈(WS) 우승까지 안긴 브루스 보치(71)가 만장일치로 미국 야구 명예의 전당에 헌액됐다. 메이저리그 공식 홈페이지 MLB.com은 7일(한국시간) ..."
+        },
+        {
+          "title": "'둠스데이'로 내한한 캡아·토르..'마블민국' 부활 조짐 \"韓 팬덤 중요\"[종합]",
+          "url": "https://www.starnewskorea.com/movie/2026/12/07/2026120711262213522",
+          "published": null,
+          "summary": "7년 만에 돌아온 크리스 에반스부터 더욱 성숙해진 토르의 크리스 헴스워스, 최강 빌런으로 변신한 로버트 다우니 주니어까지. '어벤져스: 둠스데이'가 마블의 찬란했던 역사와 새로운 10년을 잇는다. 7일 서울시 영등포구 여의도 콘래드 호텔에서 영화 '어벤져스: 둠스데이'의 내한 기자간담회가 개최됐다. 이 자리에는 케빈 파이기 프로듀서, 배우 크리스 에반스,..."
+        },
+        {
+          "title": "크리스 헴스워스 \"'둠스데이', 딸과 출연..더 성숙해진 토르 보여줄 것\"",
+          "url": "https://www.starnewskorea.com/movie/2026/12/07/2026120711231281308",
+          "published": null,
+          "summary": "배우 크리스 헴스워스가 토르의 새로운 변화를 예고했다. 7일 서울시 영등포구 여의도 콘래드 호텔에서 영화 '어벤져스: 둠스데이'의 내한 기자간담회가 개최됐다. 이 자리에는 케빈 파이기 프로듀서, 배우 크리스 에반스, 크리스 헴스워스가 참석해 다양한 이야기를 나눴다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 절대적 빌런 '닥터 둠'의 등장에..."
+        },
+        {
+          "title": "크리스 에반스, '캡아' 아닌 '스티브 로저스'로..\"방패가 전부 아냐\"[어벤져스: 둠스데이]",
+          "url": "https://www.starnewskorea.com/movie/2026/12/07/2026120710201196222",
+          "published": null,
+          "summary": "배우 크리스 에반스가 7년 만에 '스티브 로저스'로 돌아오기까지의 고민과 복귀를 결심한 이유를 밝혔다. 7일 서울시 영등포구 여의도 콘래드 호텔에서 영화 '어벤져스: 둠스데이'의 내한 기자간담회가 개최됐다. 이 자리에는 케빈 파이기 프로듀서, 배우 크리스 에반스, 크리스 헴스워스가 참석해 다양한 이야기를 나눴다. '어벤져스: 둠스데이'는 모든 세계를 ..."
+        },
+        {
+          "title": "케빈 파이기, '빌런' 로다주 귀환 비하인드 \"그보다 훌륭한 배우 없어\"[스타현장]",
+          "url": "https://www.starnewskorea.com/movie/2026/12/07/2026120710185741427",
+          "published": null,
+          "summary": "마블 최고의 히어로를 연기했던 로버트 다우니 주니어가 최고의 빌런으로 돌아온다. 케빈 파이기 마블 스튜디오 사장이 그의 파격적인 귀환에 얽힌 비하인드를 밝혔다. 7일 서울시 영등포구 여의도 콘래드 호텔에서 영화 '어벤져스: 둠스데이'의 내한 기자간담회가 개최됐다. 이 자리에는 케빈 파이기 프로듀서, 배우 크리스 에반스, 크리스 헴스워스가 참석해 다양한 이..."
+        },
+        {
+          "title": "'충격' 이정후가 ML 최악 계약 7위라니! 美 현지도 혹평 \"연 237억 원 가치엔 못 미쳤다... 트레이드도 힘들어\"",
+          "url": "https://www.starnewskorea.com/sports/2026/12/07/2026120710552517165",
+          "published": null,
+          "summary": "이정후(28·샌프란시스코 자이언츠)가 미국 현지 매체가 선정한 메이저리그(MLB) '최악의 계약' 상위권에 이름을 올렸다. 미국 스포츠매체 블리처리포트는 4일(한국시간) '2027시즌을 앞둔 MLB 최악의 계약 10선'을 선정하면서 이정후를 7위에 올렸다. 블리처리포트는 총액 5000만 달러 이상, 연평균 1000만 달러 이상이면서 계약이 최소 3시즌 ..."
+        },
+        {
+          "title": "'야구장이 학교로 찾아왔다!' SSG 응원단, 인천 7개 학교 방문... '2026 스쿨어택' 성료",
+          "url": "https://www.starnewskorea.com/sports/2026/12/07/2026120710530890828",
+          "published": null,
+          "summary": "SSG 랜더스의 응원단이 야구장을 벗어나 인천 지역 학교를 직접 찾아갔다. 학생들은 평소 야구장에서만 접하던 응원가와 치어리더 공연을 학교에서 즐기며 특별한 추억을 쌓았다. SSG는 7일 \"지난달 27일 인천정각중학교를 마지막으로 11월 한 달간 진행한 '2026 SSG랜더스 응원단과 함께하는 스쿨어택'을 성공적으로 마쳤다\"고 밝혔다. ..."
+        },
+        {
+          "title": "구몬학습 창작 문학 공모전, 대한민국 공공브랜드 대상 민간기업 대상",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120710235252964",
+          "published": null,
+          "summary": "구몬학습이 현대자동차그룹과 공동 개최한 '제2회 구몬학습 창작 문학 공모전'이 '제4회 대한민국 공공브랜드 대상' 시민참여 부문에서 민간기업 대상을 수상했다. 대한민국 공공브랜드 대상은 공익성과 공공성 제고에 기여한 정부와 지방자치단체, 공공기관 및 기업을 발굴해 시상하는 행사다. 산업통상부 산하 한국공공브랜드진흥원이 주관한다. 이번 공모전은 지난 8월..."
+        },
+        {
+          "title": "지리자동차그룹, 올해 해외 판매 100만 대 돌파…11월 수출 155% 급증",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120710013574036",
+          "published": null,
+          "summary": "지커의 모회사인 지리자동차그룹이 2026년 1월부터 11월까지 누적 해외 판매량 101만 2,118대를 기록하며 연간 해외 판매 100만 대를 넘어섰다고 7일 밝혔다. 11월 해외 판매량은 전년 동월 대비 155% 늘어난 10만 7,295대로 6개월 연속 10만 대를 돌파했다. 같은 달 신에너지차(NEV) 수출 물량은 전년 동기 대비 411% 급증한 7만 ..."
+        },
+        {
+          "title": "테일러메이드 어패럴, 겨울 라운드 위한 방한 액세서리 컬렉션 '윈터 에센셜' 출시",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120710130729180",
+          "published": null,
+          "summary": "- 보온성과 디자인 갖춘 2026 겨울 시즌 액세서리 라인업 공개 - 블랙 프라이데이 프로모션 17일까지 연장… 구매 금액별 최대 10만 원 할인 테일러메이드 어패럴이 겨울철 라운드를 위한 '윈터 에센셜(WINTER ESSENTIALS)' 컬렉션을 선보인다고 7일 밝혔다. 겨울 골프는 낮은 기온과 바람에 노출되는 만큼 체온 유지와 착용감을 고려한 방한 ..."
+        },
+        {
+          "title": "황희찬 투입이 '공격 스위치'였다 \"후반전 슈팅 13개\" 폭격했지만... 샬케, 도르트문트와 '루르 더비' 0-1 석패",
+          "url": "https://www.starnewskorea.com/sports/2026/12/07/2026120709111390870",
+          "published": null,
+          "summary": "FC 샬케04 공격수 황희찬(30)이 후반 교체 투입돼 공격에 활력을 불어넣었으나 팀 패배를 막지 못했다. 샬케는 6일(현지시간) 독일 겔젠키르헨의 펠틴스 아레나에서 열린 2026~2027 독일 분데스리가 12라운드 보루시아 도르트문트와의 홈 경기에서 0-1로 졌다. 2022~2023시즌 강등 이후 이번 시즌 1부로 돌아온 샬케와 도르트문트의 '루르 더..."
+        },
+        {
+          "title": "골프존, 2026 GTOUR·WGTOUR 챔피언십 성료…김용석2·이진경 남녀부 우승",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120710074773459",
+          "published": null,
+          "summary": "㈜골프존이 2026 시즌 GTOUR와 WGTOUR를 마무리하는 챔피언십을 성황리에 개최했다. 남자부에서는 김용석2가, 여자부에서는 이진경이 각각 우승 트로피를 들어 올리며 시즌 마지막 대회를 장식했다. 골프존은 지난 12월 5일(토)과 6일(일) 대전 골프존조이마루 챔피언스홀에서 개최한 총상금 1억 원 규모의 '2026 신한투자증권 GTOUR 챔피언십'과..."
+        },
+        {
+          "title": "투표가 현실로… BMW, M2·M3·5시리즈 온라인 한정판 7종 출격",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120709374551995",
+          "published": null,
+          "summary": "BMW 코리아가 12월 8일 오후 3시 BMW 샵 온라인을 통해 12월 온라인 한정 에디션 7종을 출시한다. 투표로 선정된 M2 쿠페 스페셜 에디션 3종, M3 40주년 기념 에디션 2종, 5시리즈 M 스포츠 프로 스페셜 에디션 2종으로 구성되며, M2 투표 참여 고객이 2027년 1월 내 해당 차량을 등록하면 BMW 밴티지 100만 코인을 지급한다. M..."
+        },
+        {
+          "title": "MONSTA X(몬스타엑스) JOOHONEY(주헌) | 광(Gwang)+STING(Feat. Muhammad Ali) [AAA2026]",
+          "url": "https://www.starnewskorea.com/music/2026/12/07/2026120709364468693",
+          "published": null,
+          "summary": "그룹 MONSTA X(몬스타엑스) JOOHONEY(주헌)이 5일 가오슝 내셔널 스타디움에서 열린 'AAA 2026'에서 무대를 선보이고 있다. 2026.12.05 ..."
+        },
+        {
+          "title": "이영자, 연말 시상식 대신 호텔 뷔페 行..\"조카들에 잘사는 체험\"",
+          "url": "https://www.starnewskorea.com/star/2026/12/07/2026120709342964732",
+          "published": null,
+          "summary": "방송인 이영자가 연말 시상식에 참석하지 않는 이유부터 가족들과 함께하는 특별한 연말 풍경까지 공개했다. 6일 유튜브 채널 '이영자 TV'에는 '이영자 1박 2일 김장 끝에 맛보는 가마솥 수육, 그리고 소담한 새해 계획'이라는 제목의 영상이 공개됐다. 공개된 영상 속 이영자는 연말 계획에 대해 \"딱히 없다. 시상식 같은 곳도 잘 안 간다. 그런 ..."
+        },
+        {
+          "title": "YENA(예나) | U(With. LeeDaHee(이다희)) [AAA2026]",
+          "url": "https://www.starnewskorea.com/music/2026/12/07/2026120709351349947",
+          "published": null,
+          "summary": "YENA(예나) 가 5일 가오슝 내셔널 스타디움에서 열린 'AAA 2026'에서 무대를 선보이고 있다. 2026.12.05 ..."
+        },
+        {
+          "title": "국내 군용 무인차 첫 에어리스 적용… 금호타이어, 2028년 6월까지 한화에어로 공급",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/07/2026120709274954863",
+          "published": null,
+          "summary": "금호타이어가 한화에어로스페이스의 다목적 무인차량 '아리온스멧(Arion-SMET)'에 에어리스 타이어를 공급하며 군용 방산 모빌리티로 영역을 넓힌다고 7일 밝혔다. 에어리스 타이어가 군용 무인차량에 적용되는 국내 첫 사례로, 공급 기간은 양산 일정에 맞춰 2028년 6월까지다. 아리온스멧은 감시·정찰과 전투, 물자 수송 등을 수행하는 지상 무인 플랫폼으로..."
+        },
+        {
+          "title": "유재석, 엑소 카이·세훈과 10년 만 재결합 \"우리 마지막 멤버\"[틈만 나면,]",
+          "url": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120708394126735",
+          "published": null,
+          "summary": "'틈만나면,'에서 '엑소 막내' 유재석과 엑소 카이, 세훈이 10년 만에 재결합한다. SBS 예능 프로그램 '틈만나면,'은 일상 속 마주하는 잠깐의 틈새 시간 사이에 행운을 선물하는 '틈새 공략' 버라이어티. 오는 8일 방송에서는 '투유 MC' 유재석, 유연석과 함께 '틈친구'(게스트) 엑소 카이, 세훈이 자양동의 틈새 시간을 찾는다. 이날 카이는 &q..."
+        },
+        {
+          "title": "Accusefive(告五人) | 我想要?據?(How to do)+愛人錯過(Somewhere in time) [AAA2026]",
+          "url": "https://www.starnewskorea.com/music/2026/12/07/2026120709255265306",
+          "published": null,
+          "summary": "밴드 Accusefive(告五人)가 5일 가오슝 내셔널 스타디움에서 열린 'AAA 2026'에서 무대를 선보이고 있다. 2026.12.05 ..."
+        }
+      ]
+    },
+    "isplus": {
+      "label": "일간스포츠",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "라쿠나 김호 “군대서 입대 전 모습 반성…휴가 나와 장경민에게 속마음 털어놔”",
+          "url": "https://isplus.com/article/view/isp202612070111",
+          "published": "2026-12-07",
+          "summary": "밴드 라쿠나 김호가 군 복무 기간 지난 활동을 돌아보며 멤버들을 대하는 마음가짐에도 변화가 생겼다고 밝혔다.7일 서울 구로구 알맥컨벤션에서 열린 새 EP &lsquo;아네모이아&rsquo; 발매 쇼케이스에서 김호는 &ldquo;오랜만에 멤버들과 합주하다 보니 예전처럼 호흡이 잘 맞지 않으면 어떡하나 걱정을 많이 했다. 다행히 우려했던 것과 달리 합주가 잘 된 것 같다&rdquo;고 말했다.군 복무 중 장경민을 만나 속마음을 털어놓았던 일화도 공개했다. 김호는 &ldquo;밴드가 앞으로 어떤 방향으로 나아가야 할지에 대한 고민도 있었지만 군대에 있는 동안 입대 전 라쿠나로 활동했던 시절을 많이 돌아보게 됐다. 휴가를 나와 경민이에게도 이런 이야기를 한 적이 있다&rdquo;고 운을 뗐다.이어 &ldquo;의도"
+        },
+        {
+          "title": "라쿠나 장경민 “음악은 기억을 저장하는 매체…누군가의 한 시절로 남고파”",
+          "url": "https://isplus.com/article/view/isp202612070110",
+          "published": "2026-12-07",
+          "summary": "밴드 라쿠나 장경민이 음악을 통해 누군가의 소중한 기억을 간직해 주는 밴드가 되고 싶다는 바람을 전했다.7일 서울 구로구 알맥컨벤션에서 열린 새 EP &lsquo;아네모이아&rsquo; 발매 쇼케이스에서 장경민은 &ldquo;나는 음악이 기억을 저장하는 매체라고 생각한다. 어느 시기에 반복해서 들었던 음악을 훗날 다시 들으면 그 음악을 듣던 당시의 기억이 떠오르지 않나&rdquo;며 &ldquo;라쿠나의 음악도 누군가에게 그런 기억을 간직할 수 있는 음악으로 남았으면 좋겠다고 생각했다&rdquo;고 말했다.장경민은 이번 앨범의 주제인 그리움에 대해서도 설명했다. 그는 &ldquo;앨범을 만들기로 하고 그리움이라는 단어를 깊이 다뤄보고 싶었다. 그동안에는 그리움을 향수와 연결 지어 생각했다면 이번에는 과거라는"
+        },
+        {
+          "title": "라쿠나 정민혁 “2년간 공연 못해 우울…다시 연주하니 삶에 활력 돌아”",
+          "url": "https://isplus.com/article/view/isp202612070105",
+          "published": "2026-12-07",
+          "summary": "밴드 라쿠나 정민혁이 군 복무 공백기를 마치고 다시 무대에 오른 기쁨을 전했다.7일 서울 구로구 알맥컨벤션에서 열린 새 EP &lsquo;아네모이아&rsquo; 발매 쇼케이스에서 정민혁은 &ldquo;밴드이다 보니 라이브 공연이 정말 많이 그리웠다. 2년 동안 멤버들과 함께 공연하지 못하니 우울하기도 했다&rdquo;며 &ldquo;최근 다시 합주하고 함께 공연하면서 삶에 활력이 돌아온 것 같다&rdquo;고 말했다.앨범을 녹음하는 과정에서도 벅찬 감정을 느꼈다고. 정민혁은 &ldquo;녹음하는 내내 마음속에서 느껴지는 것들이 참 많았다. 감정이 북받치는 순간도 있었다&rdquo;며 &ldquo;우리가 이번 앨범을 만들면서 느꼈던 감정들을 음악을 듣는 분들도 함께 느껴주셨으면 좋겠다&rdquo;고 전했다. "
+        },
+        {
+          "title": "현빈♥손예진, 日 100엔숍 앞 포착…마스크 없이 소탈한 데이트 [왓IS]",
+          "url": "https://isplus.com/article/view/isp202612070109",
+          "published": "2026-12-07",
+          "summary": "배우 현빈, 손예진 부부가 일본 도쿄의 100엔숍 앞에서 포착됐다.중국 연예매체 쥐쯔연예는 지난 5일 웨이보에 도쿄에서 두 사람을 목격했다는 소식과 함께 사진 여러 장을 공개했다.공개된 사진 속 현빈은 선글라스를 머리 위에 얹은 채 휴대전화를 들여다보고 있다. 맞은편에 선 손예진은 두툼한 외투의 후드를 쓰고 남편을 바라보고 있다. 두 사람은 마스크 없이 마주 서 있어 소탈한 일상이 눈길을 끈다.두 사람은 지난 9월에도 도쿄에서 아들과 함께한 모습이 목격됐다. 당시 손예진이 음식을 주문하는 동안 현빈은 유모차를 잡고 기다렸다.앞서 손예진은 넷플릭스 시리즈 &lsquo;스캔들&rsquo; 인터뷰 당시 &ldquo;사실 저나 남편이 사진에 찍히는 것은 상관이 없는데 아이에 대해서는 민감하다&rdquo;며 &ldq"
+        },
+        {
+          "title": "[IS 청담] 대상·대상·대상·대상...최고의 한 해 보낸 김도영 \"아직 나는 배울 게 많다\"",
+          "url": "https://isplus.com/article/view/isp202612070108",
+          "published": "2026-12-07",
+          "summary": "슈퍼스타 김도영(KIA 타이거즈)이 일구대상 주인공이 됐다. 김도영은 7일 서울 호텔리베라 청담에서 열린 2026 뉴트리디데이 일구상 시상식에서 대상 수상자로 선정됐다. 김도영은 2026 KBO리그 정규시즌 홈런왕(45개)에 오르는 등 빼어난 퍼포먼스를 보여줬다. 김도영은 연말 시상식 주인공이었다. 지난달 열린 KBO 시상식에서 최우수선수(MVP) 수상자로 선정됐고, 2일 열린 2026 마드리 메크르디 프로야구대상에서도 대상을 수상했다. 앞서 선수들이 뽑은 리얼글러브 시상식에서도 '올해의 선수'로 인정받았고, 한국은퇴선수의 날에도 역시 최고의 선수로 인정받았다. 골든글러브 시상식을 하루 앞둔 7일 일구대상에서도 주인공은 그였다. 김도영은 지난 시즌(2025) 두 차례 햄스트링 부상을 당해 30경기 밖에 출전"
+        },
+        {
+          "title": "[IS 청담] 구자욱 수상에 꽃다발 건넨 박진만 삼성 감독·이종열 단장...\"'고생했다' 격려, 감동적이었다\"",
+          "url": "https://isplus.com/article/view/isp202612070107",
+          "published": "2026-12-07",
+          "summary": "구자욱(SSG 랜더스)이 일구상 최고타자상을 수상했다. 전 소속팀 단장&middot;감독의 축하도 받았다. 구자욱은 7일 서울 호텔리베라 청담에서 열린 2026 뉴트리디데이 일구상 시상식에 최고타자상을 수상했다. 구자욱은 삼성 라이온즈 소속으로 출전한 2026 정규시즌 114경기에 출전해 타율 0.371(420타수 156안타) 15홈런 102타점 88득점을 기록했다. 커리어 처음으로 타율 부문 1위에 올랐다. 그는 삼성의 정규시즌 2위, 한국시리즈 우승을 이끌기도 했다. 자유계약선수(FA) 자격을 얻은 구자욱은 지난 3일 삼성을 떠나 SSG와 8년 총액 308억원에 계약했다. 이날은 그가 이적한 뒤 처음으로 공식 석상에 나서는 자리였다. 구자욱이 단상 위에 오르자 SSG 프런트 일원들뿐 아니라, 박진만 삼성"
+        },
+        {
+          "title": "유지애 이어 진도 품절녀…남편과 볼 맞댄 웨딩 사진 공개 [IS하이컷]",
+          "url": "https://isplus.com/article/view/isp202612070106",
+          "published": "2026-12-07",
+          "summary": "그룹 러블리즈 출신 진이 결혼 발표 이틀만에 남편과 찍은 웨딩 사진을 공개했다.진은 6일 자신의 SNS에 &ldquo;우리는 공식적으로 결혼했다&rdquo;는 글과 함께 사진 한 장을 게재했다.공개된 사진 속 진은 웨딩드레스를 입고 남편과 볼을 맞댄 채 입술을 내밀었다. 또 다른 컷에서는 남편이 볼에 입을 맞추자 미소 지었다.앞서 진은 지난 4일 자신의 SNS를 통해 &ldquo;열아홉 살에 데뷔해 여러분을 만난 게 엊그제 같은데 어느덧 저도 평생을 함께하고 싶은 사람을 만나 한 가정을 이루게 됐다&rdquo;고 밝혔다.그는 &ldquo;제 남편은 평범한 일상을 살아가는 비연예인이라 자세한 이야기를 전하지 못하는 점은 너그럽게 이해해 주셨으면 좋겠다&rdquo;며 &ldquo;서로의 소중한 일상을 지켜가며 "
+        },
+        {
+          "title": "‘골키퍼부터 최전방까지 척추 라인 장악’ 챔피언 수원, K리그2 베스트 11 4명 배출",
+          "url": "https://isplus.com/article/view/isp202612070074",
+          "published": "2026-12-07",
+          "summary": "2026시즌 K리그2 우승과 승격을 일군 수원 삼성이 골키퍼부터 최전방까지 팀의 '척추 라인'을 책임진 4명을 베스트 11에 배출하며 한 해의 피날레를 화려하게 장식했다. 특히 시즌 도중 김포FC에서 수원으로 유니폼을 갈아입은 골잡이 루이스는 양 팀에서 17골을 터뜨리는 진기록 속에 최다득점상과 베스트 11 2관왕을 석권했다. 7일 오전 프로축구연맹이 발표한 '하나은행 K리그 2026 대상 시상식' K리그2 수상 내역(정규라운드 기록 기준)에 따르면 수원에서는 골키퍼 김준홍, 중앙 수비수 고종현, 중앙 미드필더 정호연, 공격수 루이스 등 4명이 베스트 11에 이름을 올렸다. K리그1 베스트 11을 우승팀 FC서울(7명)이 휩쓴 데 이어, K리그2에서는 챔피언 수원을 중심으로 한 '수원 천하'가 펼쳐졌다.단연"
+        },
+        {
+          "title": "[IS 청담] '아마 MVP 석권' 하현승\"대선배님들처럼 될 것\",'신인상 싹쓸이' 허인서\"나태해지지 않을 것\"",
+          "url": "https://isplus.com/article/view/isp202612070102",
+          "published": "2026-12-07",
+          "summary": "모든 시상식이 최고의 아마야구 선수, KBO리그 최고의 신인 선수를 향한 시선이 같았다. 하현승(키움 히어로즈)과 허인서(한화 이글스)가 마지막 시상식까지 단상 위에 올랐다. 허인서는 7일 서울 호텔리베라 청담에서 열린 2026 뉴트리디데이 일구상 시상식에 신인상 수상자로 참석했다. 허인서는 2026 KBO리그 정규시즌 130경기에 출전, 타율 0.283 20홈런 79타점을 기록했다. 리그 전체 포수 중 가장 많은 수비 이닝과 도루 저지도 해냈다. 허인서는 지난달 열린 KBO 시상식에서 신인상을 받았다. 역대 4번째 포수 신인왕이었다. 이후 이어진 연말 시상식에서도 그는 최고의 신인으로 인정받았다. 2일 열린 2026 마르디 메크르디 프로야구대상 시상식에서도 역시 신인상을 받았다. 수상자로 단상 위에 오른 "
+        },
+        {
+          "title": "[영상] ‘어벤져스: 둠스데이’ 크리스 에반스X크리스 헴스워스, '한국 전통미에 빠지다'...단청 문양 K-굿즈 선물에 함박웃음'",
+          "url": "https://isplus.com/article/view/isp202612070103",
+          "published": "2026-12-07",
+          "summary": "할리우드 배우 크리스 헴스워스,크리스 에반스,케빈 파이기 프로듀서가 7일 서울 영등포구 콘래드 서울에서 열린 영화 '어벤져스: 둠스데이' 내한 기자간담회에 참석했다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 빌런 닥터 둠에 맞서 서로 다른 세계의 히어로들이 집결해 최대 규모의 결전을 펼치는 액션 블록버스터다. 정다이 기자 diana23@edaily.co.kr /2026.12.07"
+        },
+        {
+          "title": "[IS 청담] 의지노력상 수상 구창모 \"임선남 단장님·이호준 감독님 감사하다\"",
+          "url": "https://isplus.com/article/view/isp202612070101",
+          "published": "2026-12-07",
+          "summary": "NC 다이노스 에이스 구창모가 재기 의지를 인정받았다. 구창모는 7일 서울 호텔리베라 청담에서 열린 2026 뉴트리디데이 일구상 시상식에서 의지노력상을 수상했다. 일구회는 \"구창모는 오랜 부상과 재활의 어려움을 이겨내고 다시 NC 마운드에 복귀했다. 수차례의 부상으로 선수 생활의 위기를 겪으면서도 야구에 대한 열정과 도전 정신을 잃지 않고 재기에 성공했다. 일구회는 구창모가 보여준 불굴의 의지와 노력이 많은 선수에게 귀감이 된다는 점을 높이 평가했다\"라고 밝혔다. 구창모는 2023시즌 11경기, 2024시즌 4경기 밖에 등판하지 못했다. 왼쪽 팔꿈치는 거듭 그를 괴롭혔다. 하지만 2026시즌 그는 총 29경기에 등판했고, 12승(8패)을 거두며 재기했다. 1군 데뷔 뒤 가장 많은 163이닝을 소화했다. NC"
+        },
+        {
+          "title": "이서진과는 ‘티키타카’, 선후배와는 ‘온도 조절’... 한지민이 살린 ‘그냥사람친구’",
+          "url": "https://isplus.com/article/view/isp202612070075",
+          "published": "2026-12-07",
+          "summary": "작품 속에선 본래의 자신을 지우고 캐릭터의 옷을 입어야 빛이 나지만, 예능은 반대로 제 모습을 드러내고 내려놓을수록 비로소 생동한다. 데뷔 후 줄곧 단아하고 따뜻한 이미지로 사랑받아온 배우 한지민이 tvN &lsquo;그냥사람친구&rsquo;에서 그 공식을 정확히 짚어냈다. &lsquo;그냥사람친구&rsquo;는 연예계 절친으로 소문난 이서진 한지민, 김용건 박정수, 몬스타엑스 주헌 트와이스 정연이 다함께 여행을 떠나는 예능이다. 한지민은 20년 지기 이서진 앞에서는 가감 없이 투닥거리는 &lsquo;현실 찐친&rsquo; 면모로 웃음을 터뜨리다가도, 김용건 박정수 등 선배들과 막내 주헌 정연 사이에서는 살뜰한 케어와 예의를 잃지 않는 든든한 &lsquo;한 팀장&rsquo;으로 중심을 잡는다. 한지민의 솔"
+        },
+        {
+          "title": "‘오디션 미다스 손’ 서혜진 사단 ‘밴드왕’ 1월 첫방…한일 약 5천명 집결",
+          "url": "https://isplus.com/article/view/isp202612070099",
+          "published": "2026-12-07",
+          "summary": "SBS 한일 밴드 오디션 &lsquo;밴드왕&rsquo;에 한국과 일본을 합쳐 5000명에 육박하는 지원자가 몰린 가운데, 상상을 뛰어넘는 이력을 가진 실력자들의 도전이 예고돼 이목을 집중시킨다.2027년 1월 22일 첫 방송되는 SBS 한일 밴드 오디션 &lsquo;밴드왕&rsquo;은 자신만의 음악과 개성을 가진 한국과 일본의 실력파 뮤지션들이 국적과 장르, 나이, 경력, 성별을 뛰어넘어 세상에 없던 단 하나의 밴드를 결성하는 초특급 음악 서바이벌 프로그램이다. &lsquo;미스트롯&rsquo; 송가인, &lsquo;미스터트롯&rsquo; 임영웅을 배출한 서혜진 사단과 &lsquo;슈퍼밴드&rsquo; 제작진이 의기투합해 빌보드를 향한 글로벌 밴드 결성 프로젝트에 나선다. 일본에서는 오는 1월 24일 후"
+        },
+        {
+          "title": "“韓팬덤 너무 중요해”…‘어벤져스: 둠스데이’, ‘마블민국’ 들썩일 준비 마쳤다 (종합)",
+          "url": "https://isplus.com/article/view/isp202612070098",
+          "published": "2026-12-07",
+          "summary": "&ldquo;한국 팬덤은 MCU(마블 시네마틱 유니버스)와 &lsquo;어벤져스&rsquo;에게 가장 중요합니다.&rdquo; (케빈 파이기)7일 서울 영등포구 여의도 콘래드 서울에서는 영화 &lsquo;어벤져스: 둠스데이&rsquo; 내한 기자간담회가 진행됐다. 이 자리에는 배우 크리스 에반스, 크리스 헴스워스와 케빈 파이기 프로듀서가 참석했다.&lsquo;어벤져스: 둠스데이&rsquo;는 모든 세계를 파멸로 몰아넣을 절대적 빌런 닥터 둠(로버트 다우니 주니어)의 등장에 맞서, 서로 다른 세계의 히어로들이 집결해 &lsquo;어벤져스&rsquo; 사상 최대의 결전을 펼치는 액션 블록버스터다. 이날 크리스 헴스워스는 &ldquo;환대해 줘서 정말 정말 감사하다&rdquo;고 첫 내한 소감을 전하며 &ldqu"
+        },
+        {
+          "title": "박은빈X김재원 ‘궁에는 개꽃이 산다’ 주연…2027년 MBC 사극 출격",
+          "url": "https://isplus.com/article/view/isp202612070096",
+          "published": "2026-12-07",
+          "summary": "배우 박은빈과 김재원이 MBC 새 금토드라마 &lsquo;궁에는 개꽃이 산다&rsquo;의 주연으로 호흡한다.MBC 새 금토드라마 &lsquo;궁에는 개꽃이 산다&rsquo;(이하 &lsquo;궁개꽃&rsquo;)는 혐오했으나 사랑이었고, 사랑했으나 증오가 되어버린 잔혹한 사랑 이야기로, 가상의 고려를 배경으로 펼쳐지는 궁중 로맨스다. &lsquo;궁에는 개꽃이 산다&rsquo;는 윤태루 작가의 동명 소설을 원작으로, 2007년 출간 이후 웹소설로 사랑받으며 오랫동안 두터운 팬층을 쌓아왔다.드라마 &lsquo;나의 해리에게&rsquo;, &lsquo;마당이 있는 집&rsquo;, &lsquo;스물다섯 스물하나&rsquo; 등을 연출한 정지현 감독과 &lsquo;영혼수선공&rsquo;, &lsquo;동네변호사"
+        },
+        {
+          "title": "[영상] ‘어벤져스: 둠스데이’ 크리스 에반스X크리스 헴스워스, “마블 팬들 심장 두근!”…캡틴 아메리카와 토르의 귀환",
+          "url": "https://isplus.com/article/view/isp202612070095",
+          "published": "2026-12-07",
+          "summary": "할리우드 배우 크리스 헴스워스,크리스 에반스,케빈 파이기 프로듀서가 7일 서울 영등포구 콘래드 서울에서 열린 영화 '어벤져스: 둠스데이' 내한 기자간담회에 참석했다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 빌런 닥터 둠에 맞서 서로 다른 세계의 히어로들이 집결해 최대 규모의 결전을 펼치는 액션 블록버스터다. 정다이 기자 diana23@edaily.co.kr /2026.12.07"
+        },
+        {
+          "title": "시작부터 파격 19금 편성…안보현·이성민 ‘신의 구슬’, ‘문무’ 턱밑 추격 [줌인]",
+          "url": "https://isplus.com/article/view/isp202612070087",
+          "published": "2026-12-07",
+          "summary": "안보현, 이성민 조합 &lsquo;신의 구슬&rsquo;이 심상치 않은 기세로 주말드라마 대열에 합류했다. 확연히 다른 전개와 스토리, 완성도 높은 전쟁신까지 선보이며 경쟁작 &lsquo;문무&rsquo;의 시청률을 바짝 추격했다.지난 5일 첫 방송한 JTBC 토일드라마 &lsquo;신의 구슬&rsquo;은 30년간 이어진 몽골과의 전쟁으로 패색이 짙어가던 서기 1258년(고려시대), 호국의 성물 관음보주를 찾아 전쟁터로 뛰어든 호송대의 영웅적 투쟁과 그들을 구하려는 황녀의 이야기를 그린다. 배우 안보현이 주인공 견룡군 출신 호송대 도령(특임지휘관) 백결 역을, 이성민이 백결과 함께 여정을 떠나는 야별초 대장 최구 역을 맡아 극을 이끌고 있다. 이 밖에 배우 수현(경화궁주 왕희 역), 하윤경(호송대 길잡이 "
+        },
+        {
+          "title": "‘운명전쟁’ 잇는 예능 기대... 쿠팡플레이, 무속으로 한일전 겨룬다",
+          "url": "https://isplus.com/article/view/isp202612070094",
+          "published": "2026-12-07",
+          "summary": "쿠팡플레이가 한일 무속인들의 자존심을 건 이색 서바이벌 예능을 선보인다.쿠팡플레이는 예능 &lsquo;한일 무당전&rsquo;의 티저 포스터를 공개하고 오는 12월 26일 오후 5시 첫 공개를 확정했다.&lsquo;한일 무당전&rsquo;은 한국과 일본을 대표하는 무속인 30인이 각국의 무속 전통과 신앙을 바탕으로 대결을 펼치는 서바이벌 예능이다. 한국과 일본에서 각각 15명이 참가해 보이지 않는 세계를 읽는 자신만의 능력과 기량을 겨룬다.참가자들의 이력도 독특하다. 한국에서는 대기업 출신 무당을 비롯해 댄서 무녀, 100억 자산가들이 선택한 대감신을 모시는 무당 등이 출연한다. 일본에서는 1세대 퇴마사와 오키나와 전통 샤먼, 핑크 갸루 영매사 등이 나서 한국 무속인들과 맞붙는다.서로 다른 무속 전통을 가진"
+        },
+        {
+          "title": "[포토] 파이기-에반스-헴스워스, 이건 사진으로 남겨야 해",
+          "url": "https://isplus.com/article/view/isp202612070093",
+          "published": "2026-12-07",
+          "summary": "케빈 파이기 프로듀서, 할리우드 배우 크리스 에반스, 크리스 헴스워스가 7일 서울 영등포구 콘래드 서울에서 열린 영화 '어벤져스: 둠스데이' 내한 기자간담회에 참석해 내한 선물 증정식을 갖고 있다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 빌런 닥터 둠에 맞서 서로 다른 세계의 히어로들이 집결해 최대 규모의 결전을 펼치는 액션 블록버스터다. 서병수 기자 qudtn@edaily.co.kr /2026.12.07/"
+        },
+        {
+          "title": "[포토] 헴스워스, 아름다운 한국적인 감성에 감탄",
+          "url": "https://isplus.com/article/view/isp202612070092",
+          "published": "2026-12-07",
+          "summary": "케빈 파이기 프로듀서, 할리우드 배우 크리스 에반스, 크리스 헴스워스가 7일 서울 영등포구 콘래드 서울에서 열린 영화 '어벤져스: 둠스데이' 내한 기자간담회에 참석해 내한 선물 증정식을 갖고 있다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 빌런 닥터 둠에 맞서 서로 다른 세계의 히어로들이 집결해 최대 규모의 결전을 펼치는 액션 블록버스터다. 서병수 기자 qudtn@edaily.co.kr /2026.12.07/"
+        },
+        {
+          "title": "[포토] 헴스워스, 오 무거운데?",
+          "url": "https://isplus.com/article/view/isp202612070091",
+          "published": "2026-12-07",
+          "summary": "케빈 파이기 프로듀서, 할리우드 배우 크리스 에반스, 크리스 헴스워스가 7일 서울 영등포구 콘래드 서울에서 열린 영화 '어벤져스: 둠스데이' 내한 기자간담회에 참석해 내한 선물 증정식을 갖고 있다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 빌런 닥터 둠에 맞서 서로 다른 세계의 히어로들이 집결해 최대 규모의 결전을 펼치는 액션 블록버스터다. 서병수 기자 qudtn@edaily.co.kr /2026.12.07/"
+        },
+        {
+          "title": "[포토] 에반스, 웅장해지네!",
+          "url": "https://isplus.com/article/view/isp202612070090",
+          "published": "2026-12-07",
+          "summary": "케빈 파이기 프로듀서, 할리우드 배우 크리스 에반스, 크리스 헴스워스가 7일 서울 영등포구 콘래드 서울에서 열린 영화 '어벤져스: 둠스데이' 내한 기자간담회에 참석해 내한 선물 증정식을 갖고 있다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 빌런 닥터 둠에 맞서 서로 다른 세계의 히어로들이 집결해 최대 규모의 결전을 펼치는 액션 블록버스터다. 서병수 기자 qudtn@edaily.co.kr /2026.12.07/"
+        },
+        {
+          "title": "[포토] 파이기-에반스-헴스워스, 넋을 잃고 바라보는 내한 선물",
+          "url": "https://isplus.com/article/view/isp202612070089",
+          "published": "2026-12-07",
+          "summary": "케빈 파이기 프로듀서, 할리우드 배우 크리스 에반스, 크리스 헴스워스가 7일 서울 영등포구 콘래드 서울에서 열린 영화 '어벤져스: 둠스데이' 내한 기자간담회에 참석해 내한 선물 증정식을 갖고 있다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 빌런 닥터 둠에 맞서 서로 다른 세계의 히어로들이 집결해 최대 규모의 결전을 펼치는 액션 블록버스터다. 서병수 기자 qudtn@edaily.co.kr /2026.12.07/"
+        },
+        {
+          "title": "[포토] 파이기-에반스-헴스워스, 내한 선물 보고 깜짝",
+          "url": "https://isplus.com/article/view/isp202612070088",
+          "published": "2026-12-07",
+          "summary": "케빈 파이기 프로듀서, 할리우드 배우 크리스 에반스, 크리스 헴스워스가 7일 서울 영등포구 콘래드 서울에서 열린 영화 '어벤져스: 둠스데이' 내한 기자간담회에 참석해 내한 선물 증정식을 갖고 있다. '어벤져스: 둠스데이'는 모든 세계를 파멸로 몰아넣을 빌런 닥터 둠에 맞서 서로 다른 세계의 히어로들이 집결해 최대 규모의 결전을 펼치는 액션 블록버스터다. 서병수 기자 qudtn@edaily.co.kr /2026.12.07/"
+        },
+        {
+          "title": "‘어벤져스: 둠스데이’ 크리스 에반스 “복귀 결정 어려워…난 여전히 캡틴 아메리카”",
+          "url": "https://isplus.com/article/view/isp202612070086",
+          "published": "2026-12-07",
+          "summary": "할리우드 배우 크리스 에반스가 스티븐 로저스로 돌아온 소회를 전했다.7일 서울 영등포구 여의도 콘래드 서울에서는 영화 &lsquo;어벤져스: 둠스데이&rsquo; 내한 기자간담회가 진행됐다. 이 자리에는 크리스 에반스, 크리스 헴스워스와 케빈 파이기 프로듀서가 참석했다.이날 크리스 에반스는 스티브 로저스로 MCU에 복귀한 것을 두고 &ldquo;다시 돌아오기로 결정하는 것은 어려웠다&rdquo;면서 &ldquo;영화와 함께한 10년은 내게 엄청난 시간이었다. 매 작품 가슴 설레면서 만들었고 다음 작품을 만들 때마다 놀랐고 팬들의 기대치가 느껴졌다. 엔딩 역시 기쁘면서도 놀랐다&rdquo;고 운을 뗐다.이어 &ldquo;끝낼 때 다시 돌아온다면 그때의 에너지와 열정이 똑같이 있어야 한다고 했다. 높은 기대치를"
+        }
+      ]
+    },
+    "yt_waterbomb": {
+      "label": "워터밤 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_pentaport": {
+      "label": "펜타포트 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_gmf": {
+      "label": "GMF 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_mintpaper": {
+      "label": "민트페이퍼",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_busanrock": {
+      "label": "부산국제록페스티벌",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    }
+  },
+  "titles": {
+    "izm": {
+      "label": "IZM",
+      "track": "T2-발견",
+      "total": 12,
+      "new": []
+    },
+    "indistreet": {
+      "label": "인디스트릿",
+      "track": "T2-선점",
+      "total": 40,
+      "new": [
+        "모든 링크홈 보기",
+        "아티스트 디아틱 / The ATIC 메인 링크 1개 10월 14일 업데이트",
+        "아티스트 이디어츠 idiots 링크 모음 링크 0개 8월 14일 업데이트",
+        "D-1 홍대우주정거장 OPEN MIC 12월 8일 (화) 오후 7:30 우주정거장 손태하 이은별 야토",
+        "D-1 Chanpan autogratis World Tour In Seoul 12월 8일 (화) 오후 8:00 KT&G 상상마당 홍대 라이브홀 chanpan",
+        "D-2 AZITO PLAY, 안경 12월 9일 (수) 오후 7:00 아지토 라이브 홀 마지큥 네무리유메 포치푸리 + 3",
+        "D-2 Light ON x Thirsty Thursday (12/9) 12월 9일 (수) 오후 7:00 우무지 Not too Late 소여 OTWO(오투) + 1",
+        "D-2 이승환 콘서트: Back To Basics (12/9) 12월 9일 (수) 오후 7:30 NOL 씨어터 합정 이승환",
+        "D-2 CLUB FREEBIRD LIVE 12월 9일 (수) 오후 7:30 클럽 프리버드 단델리온 HEDGEHOG 강치 + 1",
+        "D-2 로켓라이브 #106 12월 9일 (수) 오후 7:30 우주정거장 어린이보호구역 Veil hblossom",
+        "D-2 먼데이프로젝트 시즌9 - n@di(나디) 단독 콘서트 'Dear My S@anta' 12월 9일 (수) 오후 8:00 살롱문보우 N@DI",
+        "모든 셋리스트 보기",
+        "SETLIST 8곡 이디어츠 2026 라라라온 - 11월 20일 1 지금 여기! 2 1억년의 기다림(Remastered) 3 메아리 …외 5곡 2026년 11월 20일 남온",
+        "SETLIST 7곡 이디어츠 SUGAR RUSH 2026 1 지금 여기! 2 1억년의 기다림(Remastered) 3 푸르내(Remastered) …외 4곡 2026년 11월 14일 클럽 프리버드",
+        "SETLIST 9곡 위닝샷 SUGAR RUSH 2026 1 A tiny war on my board 2 The divine plan 3 Here and now …외 6곡 2026년 11월 14일 클럽 프리버드",
+        "SETLIST 7곡 이디어츠 『Brain the mosh』 1 지금 여기! 2 1억년의 기다림(Remastered) 3 푸르내(Remastered) …외 4곡 2026년 11월 6일 LOFT X",
+        "SETLIST 8곡 이디어츠 HAKLO (JPN) KISS OF DEATH TOUR — 한국 DAY 1 1 지금 여기! 2 1억년의 기다림(Remastered) 3 메아리 …외 5곡 2026년 10월 23일 베이비돌",
+        "Today Snow glow 12월 7일 (월) 오후 7:30 언플러그드 라운지 솔맆 윤소라 본하",
+        "Today 먼디프로젝트 시즌9 민지운 단독 콘서트 'COME & CHILL' 12월 7일 (월) 오후 8:00 벨르 민지운",
+        "Today 전지선 단독콘서트 [먼데이프로젝트 IN 라이브클럽 :WE ARE ALIVE] 12월 7일 (월) 오후 8:00 공상온도 전지선 WE ARE ALIVE"
+      ]
+    },
+    "ebs_space": {
+      "label": "EBS 스페이스 공감",
+      "track": "T2-발견",
+      "total": 40,
+      "new": []
+    }
+  },
+  "failures": [
+    {
+      "key": "reddit_indieheads",
+      "kind": "rss",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "reddit_hiphopheads",
+      "kind": "rss",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "khan_music",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "khan_ent",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphople",
+      "kind": "titles",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphopplaya",
+      "kind": "titles",
+      "error": "HTTP 429"
+    },
+    {
+      "key": "eyesmag",
+      "kind": "titles",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "glowupmag",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "weiv",
+      "kind": "titles",
+      "error": "fetch failed"
+    },
+    {
+      "key": "visla",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "rhythmer",
+      "kind": "titles",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
-# PLOT 데일리 브리프 — 2026-12-06
+# PLOT 데일리 브리프 — 2026-12-07
 
 > 급등 기준: 전일 대비 +15 이상 · 데이터: kworb (24~48h 지연 가능)
 
-> 수집: Spotify KR 200곡 · YouTube KR 20곡 · 비교 기준 2026-12-05
+> 수집: Spotify KR 200곡 · YouTube KR 20곡 · 비교 기준 2026-12-06
 
-> 밀도(Spotify 200 중 워치리스트): 53곡 · 26.5% (2026-12-05 대비 =0.0p)
+> 밀도(Spotify 200 중 워치리스트): 53곡 · 26.5% (2026-12-06 대비 =0.0p)
 
 ## 오늘의 노래 후보
 _발견 — 진입 중 신곡·상승 곡·워치리스트 안정 히트_
@@ -17,10 +17,6 @@ _발견 — 진입 중 신곡·상승 곡·워치리스트 안정 히트_
   ▸ 상승 중 (정점 미도달)
   ▸ 신곡
   ▸ 코드쿤스트 · 카탈로그 4곡 동시
-- **82위** Don Toliver - VOGUE (w/ Tame Impala , FKA twigs ) (NEW) · Days 1
-  ▸ 상승 중 (정점 미도달)
-  ▸ 신곡
-  ▸ 워치리스트 ✗ · 카탈로그 단독
 - **90위** CODE KUNST - Kaylee (Feat. DIMO REX) (w/ DIMO REX ) (NEW) · Days 1
   ▸ 상승 중 (정점 미도달)
   ▸ 신곡
@@ -68,7 +64,11 @@ _발견 — 진입 중 신곡·상승 곡·워치리스트 안정 히트_
   ▸ 하락 (한때 19위, −17)
   ▸ 롱테일 (약 44개월)
   ▸ 빅나티 · 카탈로그 2곡 동시
-_…외 20건 (원자료 참조)_
+- **38위** 데이먼스 이어 Damons year - yours (+1) · Days 1499
+  ▸ 하락 (한때 6위, −32)
+  ▸ 롱테일 (약 50개월)
+  ▸ 데이먼스 이어 · 카탈로그 단독
+_…외 19건 (원자료 참조)_
 
 ## 오음소 소재
 _소식 — 급등·재진입·오래된 곡의 이변_
@@ -192,20 +192,9 @@ _…외 1곡_
 ## 원자료
 
 ### Spotify KR 일간 (200곡)
-_비교 기준: 2026-12-05_
+_비교 기준: 2026-12-06_
 ### 신규 진입
-- **77위** CODE KUNST - Prankstar (Feat. DPR IAN) (w/ DPR IAN ) (NEW) · Days 1
-- **82위** Don Toliver - VOGUE (w/ Tame Impala , FKA twigs ) (NEW) · Days 1
-- **90위** CODE KUNST - Kaylee (Feat. DIMO REX) (w/ DIMO REX ) (NEW) · Days 1
-- **107위** CODE KUNST - Eyes (Feat. Crush) (w/ Crush ) (NEW) · Days 1
-- **187위** Kim Dong Ryul - I say "I love you" again (RE) · Days 21
-- **188위** freestyle - Y (Please Tell Me Why) (RE) · Days 161
-- **195위** Dhruv - double take (RE) · Days 1823
-- **196위** Lim Young Woong - Love Always Runs Away RE (RE) · Days 85
-- **197위** Kenshi Yonezu - IRIS OUT (RE) · Days 423
-- **198위** ZICO - actually (RE) · Days 140
-- **199위** LEE MU JIN - Episode (RE) · Days 788
-- **200위** NewJeans - How Sweet (RE) · Days 854
+없음
 ### 급등 (+15↑)
 - **70위** TAEYEON - Unspecial (+19) · Days 5
 - **83위** BUZZ - 가시 (+18) · Days 543
@@ -287,7 +276,7 @@ _비교 기준: 2026-12-05_
 - **198위** ZICO - actually (RE) · Days 140  ← **ZICO**
 
 ### YouTube KR 일간 (20곡)
-_비교 기준: 2026-12-05_
+_비교 기준: 2026-12-06_
 ### 신규 진입
 없음
 ### 급등 (+15↑)
