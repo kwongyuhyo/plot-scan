@@ -1,4 +1,4 @@
-# PLOT 피드 수집 — 2026-12-10
+# PLOT 피드 수집 — 2026-12-11
 
 > GitHub Actions가 수집. 브리프는 이 파일을 읽는다(RSS 직접 페치 불가 우회).
 > 트랙 표기는 `셀렉션-기준-정본.md` 의 T1/T2 슬롯과 대응한다.
@@ -9,7 +9,7 @@
 - `khan_music` (rss) — HTTP 403
 - `khan_ent` (rss) — HTTP 403
 - `hiphople` (titles) — HTTP 403
-- `hiphopplaya` (titles) — 제목 0건 — 셀렉터 확인 필요
+- `hiphopplaya` (titles) — HTTP 429
 - `eyesmag` (titles) — HTTP 404
 - `glowupmag` (titles) — 제목 0건 — 셀렉터 확인 필요
 - `weiv` (titles) — fetch failed
@@ -18,33 +18,30 @@
 
 ## 국내 매체 신규 (제목 diff)
 
-### IZM · T2-발견 — 신규 4 / 전체 12
-- Lowkey 플레이브 (PLAVE) 라이즈 (RIIZE) by 김한슬
-- Unspecial 태연 by 유성아
-- Before sunrise 웬디 (WENDY) by 김호현
-- Out of my mind 카니예 웨스트 (Kanye West) by 박시훈
+### IZM · T2-발견 — 신규 1 / 전체 12
+- Dream After Dream 엔시티 드림 (NCT DREAM) by 안준용
 
 ### 인디스트릿 · T2-선점 — 신규 20 / 전체 40
-- Today OPEN UR MIND Vol.5 12월 10일 (목) 오후 6:00 심심(XIMXIM)
-- Today 걷고 뛰고 때론 쉬고 멀리 가는 12월 10일 (목) 오후 6:00 Club 빵 IGNITE 글라이드 중앙제일밴드 + 2
-- Today 항해 12월 10일 (목) 오후 7:30 언플러그드 라운지 블루화 난파란
-- Today 이승환 콘서트: Back To Basics (12/10) 12월 10일 (목) 오후 7:30 NOL 씨어터 합정 이승환
-- Today 78LIVE, Mombrimz 12월 10일 (목) 오후 7:30 엠피엠지 MOMBRIMZ
-- Today 집집라이브 F102 12월 10일 (목) 오후 7:30 우주정거장 이하소 안효주 이가원
-- Today Colorful Stage #25 12월 10일 (목) 오후 8:00 아지토 라이브 홀 오륜구동 FLEET 렘피스트
-- Today 먼데이프로젝트 IN 라이브클럽 :WE ARE ALIVE [플래그 단독콘서트] 12월 10일 (목) 오후 8:00 스페이스 한강 플래그
-- 공연 둘러보기
-- 오늘의 공연
-- 전체 보기 →
-- 18:00 OPEN UR MIND Vol.5 심심(XIMXIM) 공연
-- 18:00 걷고 뛰고 때론 쉬고 멀리 가는 Club 빵 공연
-- 19:30 항해 언플러그드 라운지 공연
-- 19:30 이승환 콘서트: Back To Basics (12/10) NOL 씨어터 합정 공연
-- 19:30 78LIVE, Mombrimz 엠피엠지 공연
-- D-1 사뮈 10주년 기념 <진심 투어> (12/11) 12월 11일 (금) 오전 11:30 사뮈
-- D-1 PLAYGROUND VOL.2 : [YOUR USB] 12월 11일 (금) 오후 6:00 심심(XIMXIM)
-- D-1 무럭무럭 올라오는 흐름 12월 11일 (금) 오후 6:00 Club 빵 둘째아들 우회로 언더플로우 + 2
-- D-1 송우영 JAZZ PARADISO 12월 11일 (금) 오후 6:30 거암아트홀 송우영 모던재즈 퀸텟
+- Today 사뮈 10주년 기념 <진심 투어> (12/11) 12월 11일 (금) 오전 11:30 사뮈
+- Today PLAYGROUND VOL.2 : [YOUR USB] 12월 11일 (금) 오후 6:00 심심(XIMXIM)
+- Today 무럭무럭 올라오는 흐름 12월 11일 (금) 오후 6:00 Club 빵 둘째아들 우회로 언더플로우 + 2
+- Today 송우영 JAZZ PARADISO 12월 11일 (금) 오후 6:30 거암아트홀 송우영 모던재즈 퀸텟
+- Today Friday I'm in Love 12월 11일 (금) 오후 6:30 Club FF 시저 뚜루스 고히 + 2
+- Today ROCKERS ON FRIDAY vol.113 12월 11일 (금) 오후 7:00 Club Victim SHUDO 트리케라톱스 퍼퓨라 + 2
+- Today ONE HOUR : 2026년 12월 (12/11) 12월 11일 (금) 오후 7:00 KT&G상상마당 부산 단감자
+- Today GIRLS ON BEAT ; DECEMBER EDITION 12월 11일 (금) 오후 7:00 스페이스브릭 J CHEMIN izyperry + 6
+- 11:30 사뮈 10주년 기념 <진심 투어> (12/11) 공연
+- 18:00 PLAYGROUND VOL.2 : [YOUR USB] 심심(XIMXIM) 공연
+- 18:00 무럭무럭 올라오는 흐름 Club 빵 공연
+- 18:30 송우영 JAZZ PARADISO 거암아트홀 공연
+- 18:30 Friday I'm in Love Club FF 공연
+- D-1 DSPMLIVE EXTRA in SEOUL 12월 12일 (토) 오후 12:30 세티 라이브홀 (SETI LIVE HALL) ミームトーキョー 네키루
+- D-1 SWAN FAN CONCERT: ARTCHIVE 00 (12/12) 12월 12일 (토) 오후 2:00 GB성암아트홀 SWAN
+- D-1 마주보기 : 이탈하여 바라보기 12월 12일 (토) 오후 3:00 카페 언플러그드 홍대점 소실 나물
+- D-1 안녕, 2026 12월 12일 (토) 오후 3:00 언플러그드 라운지 슬 윤형준 상하
+- D-1 KOLAVO & TONARI 합동공연: ㅅㅏㄹㅁ 12월 12일 (토) 오후 4:00 프리즘홀 KOLAVO TONARI
+- D-1 SOAR × 卵 (TAMAGO) 12월 12일 (토) 오후 4:00 축제 vq 기나이직 Telematic Visions + 4
+- D-1 유리상자 콘서트: 마흔 네 번째 사랑담기 12월 12일 (토) 오후 5:00 롤링홀 유리상자
 
 ### EBS 스페이스 공감 · T2-발견 — 신규 0 / 전체 40
 _전일 대비 신규 없음_
@@ -53,8 +50,8 @@ _전일 대비 신규 없음_
 
 ### 신호-현장
 
-**워터밤 공식** (0건)
-_최근 3일 내 항목 없음_
+**워터밤 공식** (1건)
+- 2026-12-11 · [H1GHR MUSIC (Woodie Gochild, lIlBOI, pH-1, BIG Naughty) - Live at WATERBOMB SEOUL 2026](https://www.youtube.com/watch?v=TxpnvmIv_bY)
 
 **펜타포트 공식** (0건)
 _최근 3일 내 항목 없음_
@@ -71,6 +68,14 @@ _최근 3일 내 항목 없음_
 ### T2-발견
 
 **Pitchfork 리뷰** (12건)
+- 2026-12-11 · [pb band live 25 at power station](https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/)
+  · Panda Bear gathers his new five-piece stage ensemble for a live-in-the-studio album that doubles as a galvanizing career retrospective. It rips.
+- 2026-12-11 · [Concern and Simplicity Volume 1: Original Recordings, 1981–1986](https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/)
+  · A new archival release gathers pieces from the late Swiss pianist, a prolific but relatively unknown artist whose captivating music fuses 20th-century minimalism with homegrown spi
+- 2026-12-11 · [Furthermore](https://pitchfork.com/reviews/albums/team-dresch-furthermore/)
+  · On their first new record in three decades, the queercore trailblazers return to their well-honed mix of righteous fury and reassurance in a set of buoyant, melodic punk songs.
+- 2026-12-11 · [Impossible Moose](https://pitchfork.com/reviews/albums/cute-door-impossible-moose/)
+  · The New York singer and visual artist fuses deadpan comedy and surreal horror on a set of oddly compelling club tracks.
 - 2026-12-10 · [The Clean Up Crew - Volume 1](https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/)
   · The 34-track showcase from the masked Philly rapper is the work of a true original: heartfelt yet abstract, disarmingly funny and pit-in-your-stomach bleak.
 - 2026-12-10 · [Playaz Only Live Once](https://pitchfork.com/reviews/albums/2-chainz-playaz-only-live-once/)
@@ -87,76 +92,76 @@ _최근 3일 내 항목 없음_
   · On his latest record, the New York rapper flips through punk and shoegaze loops, emotional highs and lows, and regional styles, but stays anchored in his gruff, braggadocious perso
 - 2026-12-09 · [Gentlewoman](https://pitchfork.com/reviews/albums/cleo-sol-gentlewoman/)
   · As she continues her mainstream ascent, the London soul singer embraces a wearied yet grateful tone, but the vagueness of her songwriting sometimes undercuts her grand performances
-- 2026-12-08 · [Babylon](https://pitchfork.com/reviews/albums/rockie-rode-babylon/)
-  · On her second record of 2026, the New York singer-songwriter carves out her own vision of Americana, lacing her loner anthems with wit, sentimentality, and a brutal sense of humor.
-- 2026-12-08 · [I Love My Computer, All My Friends Are Inside It](https://pitchfork.com/reviews/albums/ninajirachi-i-love-my-computer-all-my-friends-are-inside-it/)
-  · Remixers like Madeon, underscores, and Dylan Brady tackle songs from the Australian producer’s 2025 album, mapping their own experiences of life online onto the record’s digital co
-- 2026-12-08 · [GOOD DOPE SELL ITSELF](https://pitchfork.com/reviews/albums/belly-gang-kushington-good-dope-sell-itself/)
-  · On his second album, the hitmaking Atlanta rapper keeps up the momentum but limits his potential by sticking so closely to trap revivalism.
-- 2026-12-08 · [Umbrella](https://pitchfork.com/reviews/album/starcleaner-reunion-umbrella/)
-  · The indie-pop band’s pulsating debut is a DIY record that sounds like a million bucks, recalling Stereolab in its tightly layered, genre-spanning approach.
 
-**Bandcamp Daily** (3건)
+**Bandcamp Daily** (2건)
+- 2026-12-10 · [Shane Butler, “Heavy Debt”](https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review)
+  · On his first solo outing, the ex-Quilt member adds ambient minimalism and meditative drones to his swirling folk-rock and psychedelia. Read full story on the Bandcamp Daily .
 - 2026-12-09 · [PENPALS, “PENP4LS”](https://daily.bandcamp.com/album-of-the-day/penpals-penp4ls-review)
   · Dope bars, steady beats, kickback vibes: The New York hip-hop mainstays never miss. Read full story on the Bandcamp Daily .
-- 2026-12-08 · [Scotch Rolex, “崩れた記録 Kuzureta Kiroku”](https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review)
-  · A dramatic departure for the typically irreverent producer, the album finds menace and majesty in its spartan arrangements. Read full story on the Bandcamp Daily .
-- 2026-12-08 · [Other Notable Albums of 2026](https://daily.bandcamp.com/best-of-2026/other-notable-albums-of-2026)
-  · Our 2026 coverage continues with 20 more releases worthy of your time and attention. Read full story on the Bandcamp Daily .
 
 **Stereogum** (25건)
-- 2026-12-09 · [Victim’s Family Drops Wrongful Death Lawsuit Against D4vd](https://stereogum.com/2533215/victims-family-drops-wrongful-death-lawsuit-against-d4vd/news/)
-  · The post Victim’s Family Drops Wrongful Death Lawsuit Against D4vd appeared first on Stereogum .
-- 2026-12-09 · [Or Best Offer – “Ruins”](https://stereogum.com/2533141/or-best-offer-ruins/music/)
-  · The post Or Best Offer – “Ruins” appeared first on Stereogum .
-- 2026-12-09 · [Dana Margolin – “Hail On The Motorway”](https://stereogum.com/2533064/dana-margolin-hail-on-the-motorway/music/)
-  · The post Dana Margolin – “Hail On The Motorway” appeared first on Stereogum .
-- 2026-12-09 · [Modern Baseball Announce Holy Ghost (10 Year Anniversary Edition) With Unreleased Tracks](https://stereogum.com/2533001/modern-baseball-announce-holy-ghost-10-year-anniversary-edition-with-unreleased-tracks/music/)
-  · The post Modern Baseball Announce <em>Holy Ghost (10 Year Anniversary Edition)</em> With Unreleased Tracks appeared first on Stereogum .
-- 2026-12-09 · [GIFT – “The Fly”](https://stereogum.com/2532999/gift-the-fly/music/)
-  · The post GIFT – “The Fly” appeared first on Stereogum .
-- 2026-12-09 · [Racing Mount Pleasant Announce New Album The New Contender: Hear “Swimmers”](https://stereogum.com/2531429/racing-mount-pleasant-announce-new-album-the-new-contender-hear-swimmers/music/)
-  · The post Racing Mount Pleasant Announce New Album <em>The New Contender</em>: Hear “Swimmers” appeared first on Stereogum .
-- 2026-12-09 · [Sinkane – “Let Me Know”](https://stereogum.com/2532990/sinkane-let-me-know/music/)
-  · The post Sinkane – “Let Me Know” appeared first on Stereogum .
-- 2026-12-09 · [The Flaming Lips – “Every Teardrop Cried”](https://stereogum.com/2532936/the-flaming-lips-every-teardrop-cried/music/)
-  · The post The Flaming Lips – “Every Teardrop Cried” appeared first on Stereogum .
-- 2026-12-09 · [Olivia Rodrigo Gives “Never Do” Its Live Debut In Seattle](https://stereogum.com/2532935/olivia-rodrigo-gives-never-do-its-live-debut-in-seattle/music/)
-  · The post Olivia Rodrigo Gives “Never Do” Its Live Debut In Seattle appeared first on Stereogum .
-- 2026-12-09 · [The 10 Best Rap Albums Of 2026](https://stereogum.com/2530069/the-10-best-rap-albums-of-2026/lists/year-in-review/2026-in-review/)
-  · The post The 10 Best Rap Albums Of 2026 appeared first on Stereogum .
-- 2026-12-09 · [Fyre Fest Teases 2027 Comeback With Evian Icon Andy King On Board](https://stereogum.com/2532929/fyre-fest-teases-2027-comeback-helmed-by-evian-icon-andy-king/news/)
-  · The post Fyre Fest Teases 2027 Comeback With Evian Icon Andy King On Board appeared first on Stereogum .
-- 2026-12-08 · [Should “Weird Al” Be In The Rock & Roll Hall Of Fame?](https://stereogum.com/2531750/should-weird-al-be-in-the-rock-roll-hall-of-fame/interviews/)
-  · The post Should “Weird Al” Be In The Rock & Roll Hall Of Fame? appeared first on Stereogum .
+- 2026-12-11 · [The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Drop Score Feat. Djo, Boys Noize, & More](https://stereogum.com/2535117/the-weeknd-michael-mcdonald-perform-their-gta-6-songs-at-the-game-awards-justice-drop-score-feat-djo-boys-noize-more/news/)
+  · The post The Weeknd & Michael McDonald Perform Their <em>GTA 6</em> Songs At The Game Awards, Justice Drop Score Feat. Djo, Boys Noize, & More appeared first on Stereogum .
+- 2026-12-10 · [Sampa The Great Covers Gorillaz For Like A Version](https://stereogum.com/2534887/sampa-the-great-covers-gorillaz-for-like-a-version/news/)
+  · The post Sampa The Great Covers Gorillaz For Like A Version appeared first on Stereogum .
+- 2026-12-10 · [Faith No More Announce First Reunion Show For Next Week](https://stereogum.com/2534880/faith-no-more-announce-first-reunion-show-for-next-week/news/)
+  · The post Faith No More Announce First Reunion Show For Next Week appeared first on Stereogum .
+- 2026-12-10 · [Don McLean Dead At 81](https://stereogum.com/2534875/don-mclean-dead-at-81/news/)
+  · The post Don McLean Dead At 81 appeared first on Stereogum .
+- 2026-12-10 · [Mogwai Share Previously Unreleased “If Not Destroyed: True” From New Happy Tears Comp](https://stereogum.com/2533218/mogwai-share-previously-unreleased-if-not-destroyed-true-from-new-happy-tears-comp/music/)
+  · The post Mogwai Share Previously Unreleased “If Not Destroyed: True” From New <em>Happy Tears</em> Comp appeared first on Stereogum .
+- 2026-12-10 · [Gripper – “King Of Rats”](https://stereogum.com/2534808/gripper-king-of-rats/music/)
+  · The post Gripper – “King Of Rats” appeared first on Stereogum .
+- 2026-12-10 · [Mei Semones – “Senro”](https://stereogum.com/2534798/mei-semones-senro/music/)
+  · The post Mei Semones – “Senro” appeared first on Stereogum .
+- 2026-12-10 · [Yoni Wolf Explains Why He Kicked Some Longtime Fans Out Of WHY?’s LA Show](https://stereogum.com/2534782/yoni-wolf-explains-why-he-kicked-some-longtime-fans-out-of-whys-la-show/news/)
+  · The post Yoni Wolf Explains Why He Kicked Some Longtime Fans Out Of WHY?’s LA Show appeared first on Stereogum .
+- 2026-12-10 · [Lindsey Buckingham Signs To Secretly Canadian](https://stereogum.com/2534710/lindsey-buckingham-signs-to-secretly-canadian/news/)
+  · The post Lindsey Buckingham Signs To Secretly Canadian appeared first on Stereogum .
+- 2026-12-10 · [In Memoriam: Bands We Lost In 2026](https://stereogum.com/2533234/band-breakups-2026/original-videos/in-memoriam/)
+  · The post In Memoriam: Bands We Lost In 2026 appeared first on Stereogum .
+- 2026-12-10 · [16-Year-Old Girl Charged In Murder Of Toronto Musician Michael Eckert](https://stereogum.com/2534708/16-year-old-girl-charged-in-murder-of-toronto-musician-michael-eckert/news/)
+  · The post 16-Year-Old Girl Charged In Murder Of Toronto Musician Michael Eckert appeared first on Stereogum .
+- 2026-12-10 · [Magda – “Norilsk”](https://stereogum.com/2534633/magda-norilsk/music/)
+  · The post Magda – “Norilsk” appeared first on Stereogum .
 
 ### T2-선점
 
 **Music Business Worldwide** (10건)
+- 2026-12-11 · [Coachella owner AEG explores IPO at potential $20 billion valuation (report)](https://www.musicbusinessworldwide.com/coachella-owner-aeg-explores-ipo-at-potential-20-billion-valuation-report/)
+  · Some of those people said AEG could seek a valuation of around $20 billion, according to the report. Source
+- 2026-12-10 · [MusiCares expands Resilience on the Road initiative for touring professionals, as Irving Azoff, Marty Hom and Coran Capshaw lead advisory group](https://www.musicbusinessworldwide.com/musicares-expands-resilience-on-the-road-initiative-for-touring-professionals-as-irving-azoff-marty-hom-and-coran-capshaw-lead-advisory-group/)
+  · Artists backing the initiative include Bruno Mars, Dave Matthews Band, Demi Lovato, Karol G, LCD Soundsystem, Leon Bridges, Matchbox Twenty, Nikki Glaser, Reba McEntire, Red Hot Ch
+- 2026-12-10 · [Warner’s ADA promotes Catherine Nicholls to GM of ANZ, hires ex-Believe exec Mashannoad Rinthamat to lead Southeast Asia](https://www.musicbusinessworldwide.com/warners-ada-promotes-catherine-nicholls-to-gm-of-anz-hires-ex-believe-exec-mashannoad-rinthamat-to-lead-southeast-asia/)
+  · Nicholls, a 13-year ADA veteran, will be based in Melbourne, while Rinthamat will run the Southeast Asia business from Bangkok. Source
+- 2026-12-10 · [Live Nation and C3 Presents to build 6,000-capacity Longhorn Live arena next to Austin’s Moody Center](https://www.musicbusinessworldwide.com/live-nation-and-c3-presents-to-build-6000-capacity-longhorn-live-arena-next-to-austins-moody-center/)
+  · The UT Austin venue is due to open in 2029 and will host around 95 promoted shows a year, as well as becoming the new home of Texas Volleyball Source
+- 2026-12-10 · [Bill Withers’ publisher reaches agreement in principle to settle copyright suit over Olivia Dean’s ‘I’ve Seen It’](https://www.musicbusinessworldwide.com/bill-withers-publisher-reaches-agreement-in-principle-to-settle-copyright-suit-over-olivia-deans-ive-seen-it/)
+  · The terms have not been disclosed, and the deal would end the case without a ruling on whether Dean's song copies Just the Two of Us. Source
+- 2026-12-10 · [Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett](https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/)
+  · Lawyers for Mawson and Millett had said that their clients denied the allegations, and were defending Goulding's claim Source
+- 2026-12-10 · [Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia](https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/)
+  · The company has also named Jordi Capdevila Espitia as its Global Head of Marketing. Source
+- 2026-12-10 · [LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances](https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/)
+  · Restrictions lifted for artists utilizing AI licensing program Source
 - 2026-12-10 · [Merlin promotes Marta de la Hoz to VP, Reporting, Insights and Business Analytics](https://www.musicbusinessworldwide.com/merlin-promotes-marta-de-la-hoz-to-vp-reporting-insights-and-business-analytics/)
   · In her expanded role, de la Hoz oversees Merlin's Royalty Reporting, Business Analytics, and Data Insights functions, leading a team of 12. Source
 - 2026-12-09 · [UMPG, Concord, and ABKCO file third amended complaint in $3B lawsuit against Anthropic and its CEO](https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/)
   · The filing was submitted on Friday (December 4) in the US District Court for the Northern District of California Source
-- 2026-12-09 · [Symphonic expands in India, hiring ex-Orchard and Saregama exec Vijay Kadam as Senior Director of Label Development and A&R](https://www.musicbusinessworldwide.com/symphonic-expands-in-india-hiring-ex-orchard-and-saregama-exec-vijay-kadam-as-senior-director-of-label-development-and-ar/)
-  · Kadam to lead the company's partnerships with Indian record labels and drive its A&R and artist development in the market Source
-- 2026-12-09 · [AI turned streaming fraud into an industry. The fix starts at the upload gate.](https://www.musicbusinessworldwide.com/ai-turned-streaming-fraud-into-an-industry-the-fix-starts-at-the-upload-gate/)
-  · The following MBW op/ed comes from José Valentino Ruiz, founder of the Music Business & Entrepreneurship program at the University of Florida and a multi-Latin Grammy-winning recor
-- 2026-12-09 · [Lee Soo-man-backed Neutune signs AI remix licensing deal with K-pop company RBW, launches pilots with Beyond Music](https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/)
-  · Neutune says its musicDNA platform spots AI-generated tracks with 99.88% accuracy, and Beyond Music will use it on its catalog. Source
-- 2026-12-09 · [Colombia moves toward 19% VAT on concert tickets over $60 – Live Nation’s Ticketmaster and OCESA warn demand could fall by up to 30%](https://www.musicbusinessworldwide.com/colombia-moves-toward-19-vat-on-concert-tickets-over-60-live-nations-ticketmaster-and-ocesa-warn-demand-could-fall-by-up-to-30/)
-  · Tickets above COP 209,496 (approx. USD $59) would carry the tax from 2028, taking total charges on them to 39%. Source
-- 2026-12-09 · [Suno asks court to dismiss Jason Isbell and The Chicks’ expanded class action, claiming it would create a ‘shadow state law IP regime’](https://www.musicbusinessworldwide.com/suno-asks-court-to-dismiss-jason-isbell-and-the-chicks-expanded-class-action-claiming-it-would-create-a-shadow-state-law-ip-regime/)
-  · Suno says the 20 plaintiffs want a state-law veto over music they have already licensed away through their labels and publishers. Source
-- 2026-12-09 · [Spotify cuts around 400 jobs – approximately 5% of its global workforce](https://www.musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce/)
-  · Co-CEOs Alex Norström and Gustav Söderström announced the cuts in a memo to employees on Wednesday (December 9) Source
-- 2026-12-09 · [Warner Music Group acquires recorded music and publishing catalogs of Swedish rapper Ant Wan](https://www.musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan/)
-  · The company says the acquisition is part of its strategy to acquire and develop catalogs in Sweden and across the Nordics. Source
-- 2026-12-09 · [Sir Lucian Grainge’s message for DSPs: Premium music is worth more than ‘325 million other pieces of stuff’](https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/)
-  · Grainge’s bottom line? “Better compensation for those artists that create the value on the platforms.” Source
 
 ### T1
 
-**Pitchfork 뉴스** (12건)
+**Pitchfork 뉴스** (10건)
+- 2026-12-10 · [Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81](https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/)
+  · The folk singer-songwriter suffered a heart attack related to complications from heart disease
+- 2026-12-10 · [goat (jp) Plot 2027 North American Tour](https://pitchfork.com/story/goat-jp-plot-2027-north-american-tour/)
+  · The Osaka band will make stops in New York, Los Angeles, Toronto, and more
+- 2026-12-10 · [Lindsey Buckingham Is an Indie Rock Artist Now](https://pitchfork.com/story/lindsey-buckingham-is-an-indie-rock-artist-now/)
+  · The former Fleetwood Mac musician will release his next solo album on Secretly Canadian
+- 2026-12-10 · [Randy Newman Wrote a Song About Taylor Swift](https://pitchfork.com/story/randy-newman-wrote-a-song-about-taylor-swift/)
+  · In it, he calls her “the greatest celebrity the world has ever known”
+- 2026-12-10 · [OsamaSon Drop-Dashes Into Sonic the Hedgehog 4 Soundtrack](https://pitchfork.com/story/osamason-drop-dashes-into-sonic-the-hedgehog-4-soundtrack/)
+  · Give “Too Fast 4 U!” a spin now
 - 2026-12-10 · [Ellie Goulding Drops Lawsuit Against Ex-Managers Over Live Nation Ties](https://pitchfork.com/story/ellie-goulding-drops-lawsuit-against-ex-managers-over-live-nation-ties/)
   · Goulding had accused TaP Management’s Benedict Mawson and Edward Millett of failing to disclose a business relationship that constituted a conflict of interest
 - 2026-12-09 · [A Twin Peaks Video Game Is Coming](https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/)
@@ -167,139 +172,125 @@ _최근 3일 내 항목 없음_
   · The North American dates feature support from Wendy Eisenberg, Sen Morimoto, or Brennan Wedl
 - 2026-12-09 · [Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela](https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/)
   · D’Angelo, Rostam, and the Strokes also get the seal of approval
-- 2026-12-08 · [Vevo Is Shutting Down After 17 Years](https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/)
-  · The music video company will shutter on March 30
-- 2026-12-08 · [Asobi Seksu Announce 20th Anniversary Edition of Citrus](https://pitchfork.com/story/asobi-seksu-announces-20th-anniversary-edition-of-citrus/)
-  · The band is celebrating with a new cover of the Ramones’ “Merry Christmas (I Don’t Want to Fight Tonight)”
-- 2026-12-08 · [Mariah Carey to Sing National Anthem at Super Bowl 2027](https://pitchfork.com/story/mariah-carey-to-sing-national-anthem-at-super-bowl-2027/)
-  · John Legend and Lainey Wilson will round out the pre-game performances before Jay-Z’s halftime show
-- 2026-12-08 · [Phoebe Bridgers Says Cameron Winter Is “Jesus Christ on Earth”](https://pitchfork.com/story/phoebe-bridgers-says-cameron-winter-is-jesus-christ-on-earth/)
-  · Also, she has no plans to kill her friends
-- 2026-12-08 · [Beck Lines Up 2027 Tour](https://pitchfork.com/story/beck-lines-up-2027-tour/)
-  · More North American dates behind Ride Lonesome include New York and L.A. shows
-- 2026-12-08 · [NewJeans to Continue as a Duo After Label Fallout](https://pitchfork.com/story/newjeans-to-continue-as-a-duo-after-label-fallout/)
-  · The band’s label (and perpetual antagonist) ADOR says Haerin and Hyein will release an album in 2027
-- 2026-12-08 · [Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut Thanks to GTA VI](https://pitchfork.com/story/carly-rae-jepsens-run-away-with-me-makes-hot-100-debut-thanks-to-gta-vi/)
-  · "Take us to the feeling” —Vice City Council
 
 **Consequence** (15건)
-- 2026-12-09 · [Dune: Part Three Review: A Technical Masterpiece In Need of Some Heart](https://consequence.net/2026/12/dune-part-three-review-denis-villeneuve/)
-  · Timothée Chalamet and Zendaya star in the final chapter of Denis Villeneuve's sci-fi epic. Dune: Part Three Review: A Technical Masterpiece In Need of Some Heart Liz Shannon Miller
-- 2026-12-09 · [Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement](https://consequence.net/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland/)
-  · Andy King, the viral blowjob guy from the Netflix doc, is back on board as a producer. Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement Eddie Fu
-- 2026-12-09 · [Taskmaster Announces New York and Los Angeles Live Shows](https://consequence.net/2026/12/taskmaster-live-on-stage-new-york-los-angeles-2027/)
-  · Taskmaster Live on Stage will see Greg Davies and Alex Horne taking their beloved comedy game show to Madison Square Garden and the Hollywood Bowl in summer 2027. Taskmaster Announ
-- 2026-12-09 · [Nicko McBrain Thinks Iron Maiden Are Done Making Albums](https://consequence.net/2026/12/nicko-mcbrain-no-more-iron-maiden-albums/)
-  · The band's retired drummer thinks the legendary metal act will focus more on touring. Nicko McBrain Thinks Iron Maiden Are Done Making Albums Langdon Hickman
-- 2026-12-09 · [Twin Peaks Game Made in Partnership with David Lynch Estate in the Works](https://consequence.net/2026/12/twin-peaks-video-game-david-lynch-estate/)
-  · Players will step into the shoes of Kyle MacLachlan’s Agent Dale Cooper. Twin Peaks Game Made in Partnership with David Lynch Estate in the Works Eddie Fu
-- 2026-12-09 · [Spaceballs: The New One Goes Full Dune for First Trailer: Watch](https://consequence.net/2026/12/spaceballs-2-trailer-mel-brooks/)
-  · The original cast reunites for the highly anticipated sequel, in theaters April 2027. Spaceballs: The New One Goes Full Dune for First Trailer: Watch Liz Shannon Miller
-- 2026-12-09 · [Tony Iommi Opens Chemo Ward for Cancer Patients at Birmingham Hospital](https://consequence.net/2026/12/tony-iommi-opens-chemo-ward-birmingham/)
-  · The Black Sabbath guitarist battled lymphoma. Tony Iommi Opens Chemo Ward for Cancer Patients at Birmingham Hospital Langdon Hickman
-- 2026-12-09 · [Westlife on Their 2027 North American Tour, Reimagining Their Hits, and Making New Music: Podcast](https://consequence.net/2026/12/westlife-2027-north-american-tour-o-town/)
-  · The Irish pop veterans also discuss their history with tourmates O-Town and the hit song that got away. Westlife on Their 2027 North American Tour, Reimagining Their Hits, and Maki
-- 2026-12-09 · [Best Holiday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats](https://consequence.net/2026/12/best-holiday-bluetooth-speaker-deals-2026/)
-  · Don't miss all-time low discounts on portable Bose and JBL models. Best Holiday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats Eddie Fu
-- 2026-12-09 · [Drummer Deen Castronovo Officially Parts Ways with Journey](https://consequence.net/2026/12/drummer-deen-castronovo-parts-ways-journey/)
-  · The drummer is leaving the band to focus on his health and family. Drummer Deen Castronovo Officially Parts Ways with Journey Spencer Kaufman
-- 2026-12-09 · [Olivia Rodrigo at Oakland Arena: Set Times, Opener & Last-Minute Ticket Options](https://consequence.net/2026/12/olivia-rodrigo-oakland-arena-ticket-deals-set-times-opener/)
-  · The pop star brings "The Unraveled Tour" to Seattle for two sold-out shows on December 11th and 12th. Olivia Rodrigo at Oakland Arena: Set Times, Opener & Last-Minute Ticket Option
-- 2026-12-09 · [Sick of It All to Perform with Vision of Disorder Singer at Hellfest 2027](https://consequence.net/2026/12/sick-of-it-all-vision-of-disorder-singer-hellfest-2027/)
-  · The legendary hardcore act will honor its late frontman Lou Koller. Sick of It All to Perform with Vision of Disorder Singer at Hellfest 2027 Spencer Kaufman
+- 2026-12-11 · [Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream](https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/)
+  · The French electronic duo's first video game score spans more than 50 tracks in all. Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream Karan Si
+- 2026-12-11 · [Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream](https://consequence.net/2026/12/mogwai-if-not-destroyed-true-release/)
+  · Recorded in 2002, the song will appear on the Scottish post-rock band's upcoming compilation, Happy Tears. Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Strea
+- 2026-12-11 · [The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster](https://consequence.net/2026/12/the-simpsons-hit-and-run-video-game-trailer/)
+  · Rumors of a revival began earlier this year. The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster Liz Shannon Miller
+- 2026-12-11 · [Lady Gaga Set to Star in The Witcher 4 (The Video Game)](https://consequence.net/2026/12/lady-gaga-the-witcher-4-video-game/)
+  · She'll play the governor of Cintra in the 2028 release. Lady Gaga Set to Star in The Witcher 4 (The Video Game) Liz Shannon Miller
+- 2026-12-10 · [Kelsey Grammer’s Advice to Struggling Americans: “Move” or “Get a Second Job”](https://consequence.net/2026/12/kelsey-grammer-advice-move-second-job/)
+  · "Find some other place to go," the millionaire actor, known for playing the aloof Frasier Crane, advised Americans dealing with high prices. Kelsey Grammer’s Advice to Struggling A
+- 2026-12-10 · [Faith No More Announce First Show in 10 Years](https://consequence.net/2026/12/faith-no-more-first-show-10-years/)
+  · The reunited band has booked a hometown show in Oakland on December 18th. Faith No More Announce First Show in 10 Years Spencer Kaufman
+- 2026-12-10 · [Don McLean, “American Pie” Singer-Songwriter, Dead at 81](https://consequence.net/2026/12/don-mclean-dead/)
+  · The artist, who also penned the hits “Vincent" and "And I Love You So," died of cardiac arrest brought on by complications of heart disease. Don McLean, “American Pie” Singer-Songw
+- 2026-12-10 · [Janet Jackson Will Talk About the 2004 Super Bowl Performance in New Justin Timberlake Documentary](https://consequence.net/2026/12/timberlake-documentary-janet-jackson/)
+  · The first two parts of Apple TV's Timberlake premiere Friday, December 11th. Janet Jackson Will Talk About the 2004 Super Bowl Performance in New Justin Timberlake Documentary Liz 
+- 2026-12-10 · [Michael McDonald’s Son Co-Wrote His GTA 6 Song After Childhood Grand Theft Auto Ban](https://consequence.net/2026/12/michael-mcdonald-son-gta-6-song/)
+  · The Doobie Brothers singer collaborated with his son Dylan and French electronic duo Justice on "Starting From Zero." Michael McDonald’s Son Co-Wrote His GTA 6 Song After Childhood
+- 2026-12-10 · [The Obsessed Announce New Album, Unleash “Abomination’s Wings”: Stream](https://consequence.net/2026/12/the-obsessed-new-studio-album-single-abominations-wings/)
+  · Their new album Live Fast, Love Hard, Die Free, just their sixth in almost 50 years, is out March 19th. The Obsessed Announce New Album, Unleash “Abomination’s Wings”: Stream Langd
+- 2026-12-10 · [Lindsey Buckingham Signs to Secretly Canadian for New Solo Album Coming in 2027](https://consequence.net/2026/12/lindsey-buckingham-new-solo-album-2027/)
+  · In a statement about the signing, Buckingham said Secretly embraces his aims to take musical risks and grow as an artist. Lindsey Buckingham Signs to Secretly Canadian for New Solo
+- 2026-12-10 · [Dream Theater Announce New Album Live in Santiago, Unveil “A Rite of Passage”: Stream](https://consequence.net/2026/12/dream-theater-live-album-living-the-dream-album/)
+  · Living the Dream: Live in Santiago features the band performing the entirety of their album Parasomnia plus much more. Dream Theater Announce New Album Live in Santiago, Unveil “A 
 
 **NME** (10건)
-- 2026-12-10 · [Carl Craig joins class action lawsuit against AI software Suno](https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415)
-  · Other plaintiffs include Jason Isbell and The Chicks, who claim that the platform allows users to copy artists’ identity and musical style without consent The post Carl Craig joins
-- 2026-12-10 · [Robert Pattinson says it’s “extraordinarily exciting” to be playing James Bond: “I don’t quite understand what’s happening to me this year”](https://www.nme.com/news/film/robert-pattinson-james-bond-interview-meme-denis-villeneuve-3978418)
-  · He’s also denied taking all the jobs in Hollywood The post Robert Pattinson says it’s “extraordinarily exciting” to be playing James Bond: “I don’t quite understand what’s happenin
-- 2026-12-10 · [Today’s Wordle answer and hints for #2000 on December 10](https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240)
-  · There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2000 on December 10 appeared first on NME .
-- 2026-12-10 · [‘Connections’ answers and hints for today, December 10](https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066)
-  · Here are hints, groups and answers for 'Connections' #1278 The post ‘Connections’ answers and hints for today, December 10 appeared first on NME .
-- 2026-12-10 · [Globle answer today – here’s the answer and hints for December 10](https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991)
-  · Where in the world? The post Globle answer today – here’s the answer and hints for December 10 appeared first on NME .
-- 2026-12-10 · [Framed answer today – here’s the solution for December 10](https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186)
-  · You’ve been framed The post Framed answer today – here’s the solution for December 10 appeared first on NME .
-- 2026-12-09 · [‘Dune: Part Three’ review: spectacular sci-fi odyssey comes to an awkward conclusion](https://www.nme.com/reviews/film-reviews/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinson-denis-villeneuve-3978366)
-  · Denis Villeneuve’s third and final visit to Arrakis features a star-studded cast, impeccable visuals and a little too much political scheming The post ‘Dune: Part Three’ review: sp
-- 2026-12-09 · [BRIT Awards 2027: Sienna Spiro announced as first live performer](https://www.nme.com/news/music/brit-awards-2027-sienna-spiro-announced-as-first-live-performer-3978330)
-  · Jack Whitehall is also returning for a record-breaking seventh time as host The post BRIT Awards 2027: Sienna Spiro announced as first live performer appeared first on NME .
-- 2026-12-09 · [Check out Declan McKenna’s “nostalgic” new festive single ‘No Time (For Christmas)’](https://www.nme.com/news/music/declan-mckenna-releases-new-festive-single-no-time-for-christmas-listen-3978379)
-  · "It’s not banger-leaning; it just glides along in its own melancholy way" The post Check out Declan McKenna’s “nostalgic” new festive single ‘No Time (For Christmas)’ appeared firs
-- 2026-12-09 · [Phoebe Bridgers, David Byrne and James Blake discuss how they’d approach writing next ‘James Bond’ theme](https://www.nme.com/news/music/phoebe-bridgers-david-byrne-and-james-blake-on-how-theyd-write-james-bond-theme-song-3978360)
-  · The artists appeared in a roundtable chat together alongside Charli XCX, who said Bond bosses "wouldn't ask" her to pen a track for the film franchise The post Phoebe Bridgers, Dav
+- 2026-12-11 · [BRITs 2027: Take That to be honoured with Outstanding Contribution To Music award](https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586)
+  · The trio will also perform live at next year's ceremony The post BRITs 2027: Take That to be honoured with Outstanding Contribution To Music award appeared first on NME .
+- 2026-12-11 · [‘The Simpsons’ ‘Grand Theft Auto’-inspired ‘Hit & Run’ game is being remastered](https://www.nme.com/news/gaming-news/the-simpsons-hit-run-remaster-reboot-release-date-grand-theft-auto-3978591)
+  · An updated take on the noughties classic will launch next year The post ‘The Simpsons’ ‘Grand Theft Auto’-inspired ‘Hit & Run’ game is being remastered appeared first on NME .
+- 2026-12-11 · [Watch Queens Of The Stone Age play ‘I Was A Teenage Hand Model’ for the first time since 2011](https://www.nme.com/news/music/watch-queens-of-the-stone-age-play-i-was-a-teenage-hand-model-for-first-time-since-2011-3978568)
+  · The band took to the stage for an intimate charity gig in Australia last night (Thursday December 10) The post Watch Queens Of The Stone Age play ‘I Was A Teenage Hand Model’ for t
+- 2026-12-11 · [Lady Gaga will star in ‘The Witcher 4’ opposite ‘Harry Potter’ actor Matthew Lewis](https://www.nme.com/news/gaming-news/lady-gaga-witcher-4-role-aurelia-harry-potter-matthew-lewis-release-date-3978572)
+  · "Beneath this regal facade, a dark and savage monster lurks" The post Lady Gaga will star in ‘The Witcher 4’ opposite ‘Harry Potter’ actor Matthew Lewis appeared first on NME .
+- 2026-12-11 · [Watch Sam Fender join Aaron Rowe on stage in London](https://www.nme.com/news/music/watch-sam-fender-join-aaron-rowe-on-stage-in-london-3978557)
+  · "Ahhh lads what a buzz" The post Watch Sam Fender join Aaron Rowe on stage in London appeared first on NME .
+- 2026-12-11 · [‘Grand Theft Auto 6’ receives record-breaking haul at The Game Awards 2026](https://www.nme.com/news/gaming-news/game-awards-2026-winners-grand-theft-auto-6-legend-zelda-3978558)
+  · It’s beaten the total trophies received by ‘Clair Obscur: Expedition 33’ at last year's event The post ‘Grand Theft Auto 6’ receives record-breaking haul at The Game Awards 2026 ap
+- 2026-12-11 · [Tributes paid after ‘American Pie’ legend Don McLean dies, aged 81: “A sublime talent”](https://www.nme.com/news/music/tributes-paid-after-american-pie-legend-don-mclean-dies-aged-81-3978537)
+  · A statement on his social media praised the artist's "timeless music, and enduring legacy" The post Tributes paid after ‘American Pie’ legend Don McLean dies, aged 81: “A sublime t
+- 2026-12-11 · [Today’s Wordle answer and hints for #2001 on December 11](https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240)
+  · There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2001 on December 11 appeared first on NME .
+- 2026-12-11 · [‘Connections’ answers and hints for today, December 11](https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066)
+  · Here are hints, groups and answers for 'Connections' #1279 The post ‘Connections’ answers and hints for today, December 11 appeared first on NME .
+- 2026-12-11 · [Globle answer today – here’s the answer and hints for December 11](https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991)
+  · Where in the world? The post Globle answer today – here’s the answer and hints for December 11 appeared first on NME .
 
 **Billboard** (10건)
-- 2026-12-10 · [Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’](https://www.billboard.com/music/rb-hip-hop/post-malone-stoney-anniversary-show-teases-new-album-recap-1236401663/)
-  · The superstar celebrated the 10th anniversary of his debut album 'Stoney' with a special show at the Hollywood Palladium.
-- 2026-12-10 · [Brandi Carlile Took Her Kids to See Olivia Rodrigo’s Concert, And It Was ‘Heaven’](https://www.billboard.com/music/pop/brandi-carlile-olivia-rodrigo-concert-heaven-1236401435/)
-  · “Thank you Olivia. The Carliles are your biggest fans."
-- 2026-12-10 · [Lil Wayne, Kaskade Set For 2027 NBA All Star Music Fest](https://www.billboard.com/music/concerts/lil-wayne-kaskade-2027-nba-all-star-music-festival-1236401419/)
-  · The hip-hop veteran and EDM star will headline the music fest during the Association’s All-Star weekend, which is all set for Feb. 19-21.
-- 2026-12-10 · [Paul McCartney Remembers ‘Supremely Creative’ Kevin Godley](https://www.billboard.com/music/music-news/paul-mccartney-remembers-brave-creative-kevin-godley-1236401391/)
-  · McCartney remembers the 10cc and Godley & Creme co-founder as "extremely brave" and "supremely creative."
-- 2026-12-10 · [Black Promoters Collective & City of New Orleans Partner to Produce New ONYX Festival](https://www.billboard.com/pro/new-orleans-new-onyx-festival-essence-fest-leaves-city/)
-  · The inaugural national event will take place over the July 4 weekend next year.
-- 2026-12-10 · [Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards](https://www.billboard.com/pro/steve-schnur-award-2027-guild-of-music-supervisors-awards/)
-  · The ceremony will be held in February at The Wiltern Theater in Los Angeles.
-- 2026-12-10 · [MusiCares Expands Program to Support Touring Professionals’ Health & Wellbeing](https://www.billboard.com/pro/musicares-expands-program-support-touring-pros-health/)
-  · The "Resilience on the Road" initiative is guided by an advisory group led by Irving Azoff, Marty Hom and Coran Capshaw.
-- 2026-12-10 · [Which of This Year’s Additions to the National Film Registry Is Your Favorite? Vote!](https://www.billboard.com/music/awards/national-film-registry-2026-additions-reader-poll-vote-1236401098/)
-  · Each year, the Librarian of Congress names 25 films to the registry that are “culturally, historically or aesthetically” significant.
-- 2026-12-09 · [Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’](https://www.billboard.com/music/rb-hip-hop/cardi-b-daughter-kulture-christmas-list-offset-1236400473/)
-  · Cardi's got her work cut out for her as Santa Claus this year.
-- 2026-12-09 · [Billboard Hot Latin Songs Top 10 Countdown for Dec. 12, 2026 | Billboard Latin](https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-for-dec-12-2026/)
-  · Anuel AA crashes into the top 10 with several entries from his new album ‘Real Hasta La Muerte II,’ with Karol G, Fuerza Regida and Bad Bunny continuing to dominate the top three s
+- 2026-12-11 · [2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade](https://www.billboard.com/music/awards/take-that-brit-awards-2027-outstanding-contribution-prize-1236401931/)
+  · The honor marks the trio's eighth BRIT Award across the group's career.
+- 2026-12-11 · [Glastonbury Festival’s Michael Eavis Honored by U.K.’s Music Publishers Association](https://www.billboard.com/pro/glastonbury-michael-eavis-mpa/)
+  · The 91-year-old received the outstanding lifetime achievement award at the annual Christmas Lunch.
+- 2026-12-11 · [John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’](https://www.billboard.com/music/music-news/john-mayer-mourns-death-father-richard-mayer-1236403010/)
+  · "Like everyone who will walk through this," John Mayer writes, "he was my daddy, no matter how many blessings there are for a grown man to count, and I miss him already.”
+- 2026-12-11 · [Olivia Rodrigo Extends Chart Reign In Australia With ‘You Seem Pretty Sad’](https://www.billboard.com/music/chart-beat/olivia-rodrigo-extends-chart-reign-australia-pretty-sad-1236402939/)
+  · Rodrigo's "You Seem Pretty Sad" starts its ninth non-consecutive cycle at No. 1 in Australia, making it her longest-reigning album.
+- 2026-12-11 · [Post Malone, Jade with Lara Raj, Jack Harlow & More: New Music Friday Guide](https://www.billboard.com/music/music-news/post-malone-jack-harlow-new-music-friday-guide-1236402149/)
+  · Check out the must-hear releases of the week.
+- 2026-12-11 · [‘Grand Theft Auto VI’ Floored It at 2026 Game Awards: Full Winners List](https://www.billboard.com/music/awards/2026-game-awards-full-nominations-list-winners-list-1236402883/)
+  · Lady Gaga, Doja Cat and Post Malone appeared on the show. The Weeknd, Justice and Michael McDonald performed.
+- 2026-12-11 · [Lady Gaga Wants to ‘Change The World’ In ‘The Witcher 4’ Game Trailer: Watch](https://www.billboard.com/music/music-news/lady-gaga-the-witcher-4-game-trailer-watch-1236402866/)
+  · Gaga appears in CD Projekt Red’s new trailer, which confirms that the latest in its fantasy action role-playing franchise will drop in 2028.
+- 2026-12-11 · [Jelly Roll Is ‘Absolutely Disgusted’ With Himself and Asks for Fans’ Support](https://www.billboard.com/music/country/jelly-roll-weight-gain-fans-help-1236402825/)
+  · In an emotional video, the country singer confessed to an all-too-relatable relapse.
+- 2026-12-11 · [Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen](https://www.billboard.com/music/rb-hip-hop/post-malone-10th-anniversary-stoney-pack-1236402436/)
+  · Posty performed a special one-night-only anniversary show for his debut in L.A. on Wednesday (Dec. 9).
+- 2026-12-11 · [Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now](https://www.billboard.com/music/music-news/justice-grand-theft-auto-vi-score-the-weeknd-djo-1236402521/)
+  · The duo's previously released GTA VI score/soundtrack song "Flower In a Hurricane" is currently in its seventh week on the Hot 100.
 
 **스타뉴스** (25건)
-- 날짜없음 · [박지윤 밝은 근황, 핫한 건 못 참지..이삭 토스트 먹방 [스타이슈]](https://www.starnewskorea.com/star/2026/12/10/2026121018142263851)
-  · 아나운서 출신 방송인 박지윤이 상간 소송 일부 패소 후 밝은 근황을 공개했다. 박지윤은 10일 자신의 개인계정에 "돌아온 먹짱의 이삭토스트 먹어보기"라며 "요즘 난리라던데 제주 우리동네엔 이삭토스트도 없어서 서울 갔을때 먹어봤는데 에너지를 다 쓴 촬영 다음날이라 그런지 더더더 맛있었어요"라며 "특히 잠봉치즈베...
-- 날짜없음 · ['타율 0.492 괴물 타자' LG 5R 김건, 이영민 타격상 품었다! '16억 신인' 하현승도 수상... 충암고 이영복 감독 3관왕 영예](https://www.starnewskorea.com/sports/2026/12/10/2026121017472430240)
-  · 올해 고교야구에서 타율 0.492를 기록한 김건(18·진영고)이 2026년 최고의 고교 타자에게 주어지는 이영민 타격상의 주인공이 됐다. 키움 히어로즈의 전체 1순위 지명을 받은 하현승(18·부산고)도 연말 시상식에서 또 하나의 상을 추가한다. 대한야구소프트볼협회(회장 양해영)는 10일 "오는 15일 오후 5시 30분 서
-- 날짜없음 · [리센느 '가오슝을 물들여~'[AAA2026 화보]](https://www.starnewskorea.com/music/2026/12/10/2026121018455465144)
-  · 그룹 리센느(RESCENE) 원이, 리브, 미나미, 메이, 제나가 6일 가오슝 내셔널 스타디움에서 열린 스타뉴스 주최 '아시아 아티스트 어워즈 2026 (Asia Artist Awards 2026)'에서 멋진 무대를 선보이고 있다. '2026 Asia Artist Awards(아시아 아티스트 어워즈, 이하 'AAA 202
-- 날짜없음 · [오마이걸 효정, 7년만 日 도쿄 팬미팅 비하인드 공개..인형 미모 폭발](https://www.starnewskorea.com/star/2026/12/10/2026121018172194252)
-  · 그룹 오마이걸(OH MY GIRL) 멤버 효정이 무대에 오르기 직전의 설레는 순간과 인형 같은 비주얼을 공개했다. 효정은 지난 9일 자신의 SNS에 "Fly to the sky(플라이 투 더 스카이)"라는 짧은 글과 함께 여러 장의 사진을 게재했다. 공개된 사진에는 일본 공연장 백스테이지에서 무대를 준비 중인 효정의 모습
-- 날짜없음 · [[포토] 조던, 몸 날리며 몽환미](https://www.starnewskorea.com/sports/2026/12/10/2026121018512634638)
-  · 2026-2027 V-리그 여자부 GS칼텍스 대 현대건설 경기가 10일 서울 장충체육관에서 열렸다. 현대건설 조단이 수비 훈련을 하고 있다....
-- 날짜없음 · [[포토] 진세연 아나, 반사체 아닌 자체발광](https://www.starnewskorea.com/sports/2026/12/10/2026121018500150032)
-  · 2026-2027 V-리그 여자부 GS칼텍스 대 현대건설 경기가 10일 서울 장충체육관에서 열렸다. 진세연 아나운서가 방송 준비를 하고 있다....
-- 날짜없음 · [[포토] 조던, 승리 염원 눈빛](https://www.starnewskorea.com/sports/2026/12/10/2026121018472531061)
-  · 2026-2027 V-리그 여자부 GS칼텍스 대 현대건설 경기가 10일 서울 장충체육관에서 열렸다. 현대건설 조단이 밝은 표정으로 훈련에 임하고 있다....
-- 날짜없음 · [장원영, 디즈니 공주의 환생](https://www.starnewskorea.com/star/2026/12/10/2026121018275778925)
-  · 그룹 아이브 멤버 장원영이 사랑스러운 공주 비주얼을 뽐냈다. 장원영은 10일 자신의 인스타그램에 "내 때지(돼지)"라는 글과 함께 여러 장의 사진을 게재했다. 공개된 사진 속 장원영은 디즈니 애니메이션 '곰돌이 푸'의 캐릭터 피글렛 인형을 품에 안고 거울 셀카를 촬영하고 있다. 화려한 보석 장식이 돋보이는 순백의 드레스와
-- 날짜없음 · [김재중 "행복과 즐거움 주는 직업 너무 좋아"..무대 찢은 압도적 카리스마](https://www.starnewskorea.com/star/2026/12/10/2026121018161387154)
-  · 가수 겸 배우 김재중이 무대 위 뜨거운 열기와 함께 본업에 대한 깊은 애정을 드러냈다. 김재중은 9일 자신의 SNS를 통해 "행복과 즐거움을 주는 직업이 너무 좋습니다"라는 짧은 글과 함께 여러 장의 사진을 게재했다. 공개된 사진에는 콘서트 무대 위에서 열창을 펼치는 김재중의 생생한 순간들이 담겼다. 버건디 컬러의 벨벳 
-- 날짜없음 · [[포토] 부상 결장 메가, 아픈 손가락으로 하트 응원](https://www.starnewskorea.com/sports/2026/12/10/2026121018370917435)
-  · 2026-2027 V-리그 여자부 GS칼텍스 대 현대건설 경기가 10일 서울 장충체육관에서 열렸다. 부상으로 결장한 현대건설 메가가 본부석에서 응원을 하고 있다....
-- 날짜없음 · [[공식] 월드★ 이정재, '나 혼자만 레벨업' 변우석 아빠 되나..넷플릭스 측 "제안 맞고, 검토 중" 입장](https://www.starnewskorea.com/star/2026/12/10/2026121018154937043)
-  · 배우 이정재(54)가 '나 혼자만 레벨업'에서 변우석(35)과 부자 호흡을 선보일까. '나 혼자만 레벨업'은 글로벌 OTT 넷플릭스 새 오리지널 시리즈로, '대세' 변우석이 주인공 성진우를 꿰차며 뜨거운 관심을 받은 작품이다. 동명의 인기 웹소설·웹툰을 원작으로 하며 최약체로 불리는 'E급 헌터' 성진우가 죽음의 위기 속
-- 날짜없음 · [[오피셜] '무려 13년' 만에 친정팀 귀환, "많은 유망주 성장 돕겠다" 키움 이해창 잔류군 야수코치 영입](https://www.starnewskorea.com/sports/2026/12/10/2026121017420066521)
-  · 이해창(39) 코치가 프로의 삶을 시작했던 친정팀으로 13년 만에 돌아왔다. 키움 히어로즈가 이해창 코치를 잔류군 야수코치로 영입하며 2027시즌 코칭스태프 구성을 마무리했다. 키움은 이해창 코치를 새롭게 영입했다고 밝혔다. 현역 시절 히어로즈 유니폼을 입고 그라운드를 누볐던 이해창 코치는 선수에 이어 지도자로 친정팀에 
+- 날짜없음 · [[포토] 허훈, 4쿼터 동점 3점슛](https://www.starnewskorea.com/sports/2026/12/11/2026121120323252021)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. KCC 허훈이 SK 고찬유를 제치고 3점슛울 시도하고 있다....
+- 날짜없음 · [[포토] 허훈, 태극의 힘으로](https://www.starnewskorea.com/sports/2026/12/11/2026121120300336908)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. KCC 허훈이 SK 오세근을 제치고 골밑슛울 시도하고 있다....
+- 날짜없음 · [[포토] 힉스의 킹받은 덩크슛에 킹 깜놀](https://www.starnewskorea.com/sports/2026/12/11/2026121120251954525)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. SK 힉스가 KCC 킹을 제치고 덩크숫을 작렬하고 있다....
+- 날짜없음 · [[포토] 힉스, 킹 제치고 에어덩크슛](https://www.starnewskorea.com/sports/2026/12/11/2026121120232522145)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. SK 힉스가 KCC 킹을 제치고 덩크숫을 작렬하고 있다....
+- 날짜없음 · [[포토] 역전포 허웅 '승리가 보인다'](https://www.starnewskorea.com/sports/2026/12/11/2026121120213791187)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. KCC 허웅이 3쿼터에 역전 3점슛을 성공시킨 후 포효하고 있다....
+- 날짜없음 · [[포토] 허웅, 역전 3점슛 포효](https://www.starnewskorea.com/sports/2026/12/11/2026121120194364546)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. KCC 허웅이 3쿼터에 역전 3점슛을 성공시킨 후 포효하고 있다....
+- 날짜없음 · [[포토] 허웅-허훈 '질 생각 없잖아'](https://www.starnewskorea.com/sports/2026/12/11/2026121120170617326)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. KCC 허웅이 결정적인 득점을 한 후 허훈과 기뻐하고 있다....
+- 날짜없음 · [[포토] 안영준, 가볍게 레이업](https://www.starnewskorea.com/sports/2026/12/11/2026121120154083580)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. SK 안영준이 KCC 윤기찬을 제치고 골밑슛울 시도하고 있다....
+- 날짜없음 · [[포토] 김낙현 '허웅보다 빨랐다'](https://www.starnewskorea.com/sports/2026/12/11/2026121120135118666)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. SK 김낙현이 KCC 허웅을 제치고 골밑슛울 시도하고 있다....
+- 날짜없음 · [[포토] 자밀 워니 '늦었어 허훈'](https://www.starnewskorea.com/sports/2026/12/11/2026121120120126770)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. SK 워니가 KCC 허훈을 제치고 골밑슛울 시도하고 있다....
+- 날짜없음 · [이혜영, 30년 모은 희귀 명품백 줄줄이.."다 팔면 굶어 죽진 않을 것"](https://www.starnewskorea.com/star/2026/12/11/2026121119441379117)
+  · 방송인 이혜영이 30년간 모아온 희귀 명품 가방을 공개했다. 지난 10일 유튜브 채널 '혜영이는 못말려'에는 '버킨보다 이 가방! 패션리더 이혜영이 30년간 모아온 빈티지 명품백 최초 공개'라는 제목의 영상이 게재됐다. 이날 이혜영은 샤넬, 에르메스, 구찌, 프라다, 펜디, 루이비통 등 다양한 명품 브랜드의 가방을 소개했
+- 날짜없음 · [[포토] 조나현 '선물이 갑니당'](https://www.starnewskorea.com/sports/2026/12/11/2026121120081484955)
+  · 2026-2027 KCC 프로농구 서울 SK 대 부산 KCC 경기가 11일 서울 잠실학생체육관에서 열렸다. SK 조나현이 상큼한 응원을 하고 있다....
 
 **일간스포츠** (25건)
-- 2026-12-10 · [이정재, 변우석 父 되나…“‘나 혼자만 레벨업’ 특별출연 검토 중”](https://isplus.com/article/view/isp202612100170)
-  · 배우 이정재가 변우석 주연 &lsquo;나 혼자만 레벨업&rsquo; 특별출연을 검토 중이다.10일 넷플릭스 시리즈 &lsquo;나 혼자만 레벨업&rsquo; 측에 따르면 이정재는 극중 성진우(변우석)의 아버지 성일환 역을 제안 받고 검토 중이다.동명의 웹소설, 웹툰을 원작으로 하는 &lsquo;나 혼자만 레벨업&rsqu
-- 2026-12-10 · [메시의 만 28세 이전 77골도, 호날두의 11경기 연속 공격포인트도 넘었다](https://isplus.com/article/view/isp202612100144)
-  · 레알 마드리드(스페인) 공격수 킬리안 음바페(28)가 아스널(잉글랜드) 원정에서 멀티골을 폭발하며 리오넬 메시(인터 마이애미)와 크리스티아누 호날두(알 나스르)가 보유했던 유럽축구연맹(UEFA) 챔피언스리그(UCL) 대기록들을 한꺼번에 갈아치웠다.글로벌 스포츠 매체 ESPN은 10일(한국시간) "음바페가 아스널과의 UCL
-- 2026-12-10 · [아이유, 내년 정규 6집 발매 예고…“많은 기대 부탁드려”](https://isplus.com/article/view/isp202612100169)
-  · 가수 겸 배우 아이유가 내년 정규 6집 발매를 예고했다.아이유는 10일 멜론 공식 SNS를 통해 새 정규 앨범 발매 계획을 공개했다.공개된 영상에서 아이유는 &ldquo;저는 올해를 우리 유애나(팬덤명)들과 더욱 뜻깊게 마무리할 수 있도록 멜론의 2026 연말결산 캠페인에 참여하게 됐다&rdquo;고 인사하며 &ldquo
-- 2026-12-10 · [[IS 장충] 17시즌 만의 7연승에도 들뜨지 않는 GS칼텍스 "의식하면 부담만 생겨"](https://isplus.com/article/view/isp202612100168)
-  · 파죽의 7연승을 질주한 여자 프로배구 GS칼텍스가 8연승에 도전한다. 거침없는 상승세에도 이영택 GS칼텍스 감독은 연승 기록에 큰 의미를 부여하지 않았다.GS칼텍스는 10일 서울 장충체육관에서 HK흥국금융 2026~27 V리그 현대건설과의 홈 경기를 치른다. 지난 6일 한국도로공사와의 원정 경기에서 승리하며 17시즌 만에
-- 2026-12-10 · [‘미스트롯 포유’ 오늘(10일) 최종회…춘길, 본캐 모세로 등판 예고](https://isplus.com/article/view/isp202612100167)
-  · &lsquo;미스트롯 포유&rsquo; 또 다른 시작을 앞둔 톱7이 진심을 담은 무대로 시청자들에게 인사를 전한다.오늘(10일) TV조선 &lsquo;미스트롯 포유&rsquo; 최종회가 방송된다. 톱7과 역대 가왕들의 양보 없는 승부부터 지난 7개월의 추억을 되새기는 특별한 무대까지 다채로운 볼거리로 마지막 방송을 채운다
-- 2026-12-10 · [[IS 장충] '메가 공백'에 깊어지는 현대건설의 고민...대체 자원 찾기도 쉽지 않다](https://isplus.com/article/view/isp202612100164)
-  · 아시아쿼터 선수 메가왓티 퍼티위(등록명 메가)의 부상으로 현대건설의 고민이 깊어지고 있다. 강성형 현대건설 감독은 10일 서울 장충체육관에서 열리는 HK흥국금융 2026~27 V리그 GS칼텍스와의 원정 경기를 앞두고 아시아쿼터 선수 영입에 대한 고충을 털어놨다.앞서 손가락 골절 부상을 당한 메가는 현재 진단 결과 회복까지
-- 2026-12-10 · [포항 김예성·원기종, 12일 나란히 결혼…강동훈 트레이너도 화촉](https://isplus.com/article/view/isp202612100166)
-  · 포항 스틸러스 선수단에 반가운 소식이 이어진다. 김예성과 원기종이 오는 12일 나란히 결혼식을 올리고, 강동훈 의무트레이너도 하루 뒤 백년가약을 맺는다.김예성은 12일 낮 12시 용인제일교회에서 공예리 양과 결혼한다. 두 사람은 고등학교 시절 처음 만나 인연을 이어왔고, 성인이 된 뒤 연인으로 발전했다.김예성은 &ldqu
-- 2026-12-10 · ['낭만' 택한 에이스에 삼성 팬들은 책으로 '돈쭐'…원태인은 기부로 화답](https://isplus.com/article/view/isp202612100155)
-  · 원태인의 삼성 라이온즈 잔류가 확정되자 팬들이 바쁘게 움직이기 시작했다. 다름 아닌 '책'을 사기 위해서였다. 다른 구단이 제시한 금액과 삼성의 계약 금액 차이를 책을 사서라도 채워주자는 뜻에서였다. 팬들의 뜨거운 호응에 원태인의 야구 인생을 담은 에세이 『라이온즈 블루 그 자체』는 교보문고와 예스24 등 주요 온라인 서
-- 2026-12-10 · [차승원, 이광수에 서운함…“김치 담가줬더니 유재석한테만” 무슨 일? (편스토랑)](https://isplus.com/article/view/isp202612100165)
-  · &lsquo;신상출시 편스토랑&rsquo; 차승원이 이광수에게 김치를 담가준 사연을 공개해 웃음을 준다.오늘(10일) 방송되는 KBS2 &lsquo;신상출시 편스토랑&rsquo;(이하 &lsquo;편스토랑&rsquo;)애는 연말 특집을 위해 국민 배우이자 남다른 요리 실력을 자랑하는 집밥 마스터 차승원이 출격한다.공개되는
-- 2026-12-10 · ['깡통전세' 서현진, 26억 보증금 돌려받는다... 17일 배당 절차](https://isplus.com/article/view/isp202612100162)
-  · 배우 서현진이 2년 8개월간 돌려받지 못했던 26억 원대 전세보증금을 전액 회수할 전망이다.10일 스포츠경향 보도에 따르면 서현진이 거주했던 서울 강남구 청담동 소재 고급 빌라의 낙찰자가 최근 매각대금 25억5890만 원을 완납했다. 이에 서울중앙지방법원은 채권자들에게 배당 통지서를 발송했으며, 배당기일은 오는 17일 오
-- 2026-12-10 · [‘민희진 효과’ 어떻게 입증하나…어도어·다니엘 공방에 재판부도 고심 [종합]](https://isplus.com/article/view/isp202612100161)
-  · 민희진 전 어도어 대표가 없었어도 뉴진스가 기존과 같은 성과를 낼 수 있었는지를 두고 어도어와 다니엘 측이 첨예하게 대립했다.10일 서울중앙지법 민사합의31부(부장판사 남인수)는 어도어가 다니엘과 그의 모친, 민희진 전 대표를 상대로 제기한 위약벌 및 손해배상 청구 소송의 8차 변론기일을 진행했다.이날 핵심 쟁점은 이른바
-- 2026-12-10 · [루소 형제 감독, 스포일러 금지 당부…“‘어벤져스: 둠스데이’ 비밀 지켜달라”](https://isplus.com/article/view/isp202612100159)
-  · 루소 형제 감독이 영화 &lsquo;어벤져스: 둠스데이&rsquo; 개봉을 앞두고 관객들에게 스포일러 금지를 당부했다.루소 형제 감독은 지난 9일 공식 SNS를 통해 &ldquo;7년 전, 우리는 여러분에게 비밀을 지켜달라고, 서로에게 &lsquo;어벤져스: 엔드게임&rsquo;의 내용을 스포일러하지 말아 달라고 부탁했다
+- 2026-12-11 · [주진모♥민혜연, 결혼 7년만 첫 아이 성별 공개…“아들이기를 원해”](https://isplus.com/article/view/isp202612110134)
+  · 배우 주진모가 첫아이의 성별을 공개했다.11일 유튜브 채널 &lsquo;의사 혜연&rsquo;에는 &lsquo;&ldquo;제가 확신의 아들맘상이라고요?&rdquo; 반전의 성별 공개합니다! 홀리 성별은 과연..?&rsquo;이라는 제목의 영상이 게재됐다.이날 민혜연은 &lsquo;젠더리빌&rsquo; 이벤트 중 케이크를
+- 2026-12-11 · [서울 이랜드, 역사상 첫 K리그1 승격 이룰까…12일 광주FC와 승강 PO 2차전](https://isplus.com/article/view/isp202612110115)
+  · 서울 이랜드는 12일 오후 2시 광주월드컵경기장에서 광주FC와 하나은행 K리그 2026 승강 플레이오프(PO) 2차전을 치른다.지난 9일 홈에서 열린 1차전에서는 1-1로 비겼다. 서울 이랜드는 전반 20분 이주혁의 환상적인 발리슛으로 먼저 앞서갔지만, 전반 추가시간 동점골을 허용했다. 승리를 놓쳤지만 K리그1 팀을 상대
+- 2026-12-11 · [[오피셜] 구자국 보낸 삼성, 보상 선수로 박시후 지명](https://isplus.com/article/view/isp202612110127)
+  · 삼성 라이온즈가 구자욱의 자유계약선수(FA) 이적에 따른 보상 선수로 왼손 투수 박시후(25)를 지명했다.삼성은 11일 SSG 랜더스에서 박시후를 보상 선수로 데려온다고 밝혔다.박시후는 2020년 SK 와이번스(현 SSG)에 2차 10라운드 전체 100순위로 입단했다. 2022년 1군 무대를 밟았고, 2025년에는 52경
+- 2026-12-11 · [서은수, 8년 만에 ‘꽃 선물 조작설’ 해명…“전화번호까지 남겨” (‘혤스클럽’)](https://isplus.com/article/view/isp202612110132)
+  · 배우 서은수가 예능 촬영 당시 연출설에 대해 입을 열었다.11일 유튜브 채널 &lsquo;혜리&rsquo;에는 &lsquo;주목하지 말아 주세요.. 아니다 그냥 주목해 주세요.. 죄송합니다 그냥 주목하지 말아 주세요&rsquo;라는 제목의 영상이 게재됐다. 이날 영상에는 tvN 토일드라마 &lsquo;기프트&rsquo;의
+- 2026-12-11 · [전도연, 아역 연기 지도에 롱패딩까지…정섶 母 “마음도 세계 최고”](https://isplus.com/article/view/isp202612110131)
+  · 배우 전도연의 미담이 공개됐다.아역 배우 정섶의 어머니는 11일 자신의 SNS에 &ldquo;촬영 내내 섶이를 항상 끼고 다니셨고, 연기하는 마음가짐이나 자세에 대해서도 아낌없이 알려주셨다&rdquo;는 글과 함께 여러 장의 사진을 게재했다.공개된 사진에는 식당에서 전도연과 정섶이 나란히 앉아 있는 모습이 담겼다. 전도연
+- 2026-12-11 · [“AI로 1등하면 꿈꾸던 어른이겠냐”…저스티스, 머무르 저격했나 [왓IS]](https://isplus.com/article/view/isp202612110130)
+  · 래퍼 저스디스가 인공지능(AI)을 활용한 음원의 음악방송 1위를 연상시키는 랩 가사로 화제다.저스디스는 지난 10일 발매된 식케이와 릴 모쉬핏의 합작 앨범 &lsquo;안티히어로&rsquo;의 수록곡 &lsquo;콜 마이 블러프&rsquo;에 참여했다.저스디스는 이 곡에서 &ldquo;AI로 1등하면 꿈꾸던 어른이겠냐&r
+- 2026-12-11 · [황광희, 또 미담 터졌다…병문안서 깜짝 ‘광희 살롱’](https://isplus.com/article/view/isp202612110129)
+  · 그룹 제국의아이들 출신 방송인 황광희의 미담이 공개됐다.한 네티즌은 지난 10일 자신의 SNS에 &ldquo;병문안 와서 머리를 감겨주는 연예인이 있다?! 광희님 성격은 진짜 최고네요. 덕분에 너무 개운했습니다&rdquo;라는 글과 함께 영상을 게재했다.공개된 영상에는 황광희가 병원 화장실에서 한 남성의 머리를 감겨주고 
+- 2026-12-11 · [[오피셜] 충남아산, 변성환 감독 선임…“경기 주도하는 팀 만들겠다”](https://isplus.com/article/view/isp202612110125)
+  · 변성환 감독이 충남아산FC 지휘봉을 잡고 2027시즌 준비에 돌입했다.충남아산FC는 제6대 사령탑으로 변성환 감독을 선임했다고 11일 밝혔다. 변 감독은 이날 아산시청에서 오세현 구단주(아산시장)에게 2027시즌 운영 계획을 보고하며 공식 업무를 시작했다.충남아산FC는 유소년부터 프로까지 다양한 지도 경험을 쌓은 변성환 
+- 2026-12-11 · [이윤석, 모자 벗고 탈모 공개…30년 만 처음 본 이경규 “가슴이 찡하다”](https://isplus.com/article/view/isp202612110126)
+  · 개그맨 이윤석이 탈모 상태를 최초로 공개했다.10일 유튜브 채널 &lsquo;갓경규&rsquo;에는 &lsquo;이경규가 30년 만에 처음 본 이윤석의 충격적 탈모 실태 (싹 다 벗겨짐..)&rsquo;이라는 제목의 영상이 공개됐다. 이날 이경규는 &ldquo;너가 그동안 모자를 쓰고 다녔다. 모자를 쓰고 다녀서 자세히 
+- 2026-12-11 · [율희, 수술 후 무슨 일…“봉합하는 게 무서운 고통” [IS하이컷]](https://isplus.com/article/view/isp202612110124)
+  · 그룹 라붐 출신 배우 율희가 근황을 전했다.율희는 11일 자신의 SNS에 &ldquo;오늘 드레싱 하고 왔는데 봉합하는 게 무서워지는 고통이었다&rdquo;며 &ldquo;그래도 큰 문제는 아니었어서 다행이다 생각하고 열심히 최대한 아무것도 안하고 있다&rdquo;는 글과 함께 사진 한 장을 공개했다.함께 공개된 사진 속
+- 2026-12-11 · [곽동연, 입대 후 확 달라졌네…군복 입고 상남자 변신 [IS하이컷]](https://isplus.com/article/view/isp202612110123)
+  · 배우 곽동연이 군 복무 중 근황을 전했다.곽동연은 10일 자신의 SNS에 &ldquo;더블랙레이블 X 아미 미&rdquo;라는 글과 함께 여러 장의 사진을 게재했다.공개된 사진 속에는 곽동연이 짧게 자른 머리에 군복을 입은 모습이 담겼다. 함께 공개한 화보 사진에서는 탈색한 머리로 군복 차림과는 또 다른 분위기를 자아냈다
+- 2026-12-11 · [‘조폭 연루설’ 조세호, 악플에 솔직한 심경…”왜 이렇게 날 미워할까”](https://isplus.com/article/view/isp202612110122)
+  · 방송인 조세호가 악플에 대한 생각을 밝혔다.지난 10일 유튜브 채널 &lsquo;모르는데 어떻게 가요&rsquo;에는 &lsquo;모르는 사람 생일파티 참석했습니다 (feat. 하이디라오, 성균관 유생들)&rsquo;이라는 제목의 영상이 게재됐다.공개된 영상에서 조세호는 &ldquo;약간 그런 게 있는 것 같다. 내가 상
