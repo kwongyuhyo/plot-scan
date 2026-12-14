@@ -1,0 +1,762 @@
+{
+  "date": "2026-12-14",
+  "rss": {
+    "pitchfork_reviews": {
+      "label": "Pitchfork 리뷰",
+      "track": "T2-발견",
+      "count": 6,
+      "items": [
+        {
+          "title": "Able Baker",
+          "url": "https://pitchfork.com/reviews/albums/able-baker-able-baker/",
+          "published": "2026-12-14",
+          "summary": "The Midwest band’s debut full-length is one of the year’s best rock albums, spilling over with hooks, harmonies, and feelings that can’t be faked."
+        },
+        {
+          "title": "CITIZEN’S ARREST",
+          "url": "https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/",
+          "published": "2026-12-14",
+          "summary": "Though his music has always had streaks of humor, Cooper B. Handy’s latest album instead emphasizes raw emotion and upsampled acoustic instruments—a showcase of his best impulses as a songwriter."
+        },
+        {
+          "title": "Como agua",
+          "url": "https://pitchfork.com/reviews/albums/yendry-como-agua/",
+          "published": "2026-12-14",
+          "summary": "The Dominican-Italian singer-songwriter’s debut album addresses the paradoxes of migration in a dynamic set of songs fusing bolero, bachata, R&B, and more."
+        },
+        {
+          "title": "Splayed Werks",
+          "url": "https://pitchfork.com/reviews/albums/tyondai-braxton-splayed-werks/",
+          "published": "2026-12-14",
+          "summary": "The former Battles frontman fuses classical composition with mind-bending sound design on an album of unruly laboratory experiments itching to escape containment."
+        },
+        {
+          "title": "Ralf & Florian",
+          "url": "https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/",
+          "published": "2026-12-13",
+          "summary": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the auspicious 1973 album that presented the German artists in a state of motion, touching on new age, minimalism, and exotica, with previews of the pop innovators they would soon become."
+        },
+        {
+          "title": "Firewater (30th Anniversary Edition)",
+          "url": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/",
+          "published": "2026-12-12",
+          "summary": "Full of dazzling guitarwork and murky barfly narratives, the Montana band’s fourth album was the peak of a career-long exploration of indie rock sensibilities and old-school rock’n’roll debauchery."
+        }
+      ]
+    },
+    "pitchfork_news": {
+      "label": "Pitchfork 뉴스",
+      "track": "T1",
+      "count": 3,
+      "items": [
+        {
+          "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+          "url": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+          "published": "2026-12-13",
+          "summary": "The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem"
+        },
+        {
+          "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show",
+          "url": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/",
+          "published": "2026-12-13",
+          "summary": "Trey Anastasio, Derek Trucks, and Susan Tedeschi also popped up at the Smith & Watt Steakhouse gig"
+        },
+        {
+          "title": "Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live",
+          "url": "https://pitchfork.com/story/watch-slayyyter-bring-crank-and-brand-new-chanels-to-saturday-night-live/",
+          "published": "2026-12-13",
+          "summary": "In an episode that also featured Mick Jagger in drag as the Virgin Mary"
+        }
+      ]
+    },
+    "bandcamp_daily": {
+      "label": "Bandcamp Daily",
+      "track": "T2-발견",
+      "count": 0,
+      "items": []
+    },
+    "stereogum": {
+      "label": "Stereogum",
+      "track": "T2-발견",
+      "count": 4,
+      "items": [
+        {
+          "title": "Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim",
+          "url": "https://stereogum.com/2539636/azealia-banks-nyc-concert-postponed-over-comments-about-subway-attack-victim/news/",
+          "published": "2026-12-13",
+          "summary": "The post Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim appeared first on Stereogum ."
+        },
+        {
+          "title": "Killers Guitarist’s Wife And Baby Escape Armed Intruders, Weeks After His Major Stroke",
+          "url": "https://stereogum.com/2539571/killers-guitarists-wife-and-baby-escape-armed-intruders-weeks-after-his-major-stroke/news/",
+          "published": "2026-12-13",
+          "summary": "The post Killers Guitarist’s Wife And Baby Escape Armed Intruders, Weeks After His Major Stroke appeared first on Stereogum ."
+        },
+        {
+          "title": "SNL: Slayyyter Attempts Cleaned-Up “Crank” Lyrics, Mick Jagger Plays Jesus’ Grandma",
+          "url": "https://stereogum.com/2539553/snl-slayyyter-attempts-cleaned-up-crank-lyrics-mick-jagger-plays-jesus-grandma/news/",
+          "published": "2026-12-13",
+          "summary": "The post <em>SNL</em>: Slayyyter Attempts Cleaned-Up “Crank” Lyrics, Mick Jagger Plays Jesus’ Grandma appeared first on Stereogum ."
+        },
+        {
+          "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, Trey Anastasio, & More Play NYC Club Show With Chad Smith & Andrew Watt",
+          "url": "https://stereogum.com/2539483/bruce-springsteen-mick-jagger-michael-stipe-trey-anastasio-more-play-nyc-club-show-with-chad-smith-andrew-watt/news/",
+          "published": "2026-12-13",
+          "summary": "The post Bruce Springsteen, Mick Jagger, Michael Stipe, Trey Anastasio, & More Play NYC Club Show With Chad Smith & Andrew Watt appeared first on Stereogum ."
+        }
+      ]
+    },
+    "consequence": {
+      "label": "Consequence",
+      "track": "T1",
+      "count": 11,
+      "items": [
+        {
+          "title": "Journey Drummer Deen Castronovo Dead at 62 After Collapsing at Private Event",
+          "url": "https://consequence.net/2026/12/journey-drummer-deen-castronovo-dead-at-62/",
+          "published": "2026-12-13",
+          "summary": "Castronovo had recently announced his departure from Journey in order to focus on his health. Journey Drummer Deen Castronovo Dead at 62 After Collapsing at Private Event Alex Young"
+        },
+        {
+          "title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
+          "url": "https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies/",
+          "published": "2026-12-13",
+          "summary": "The singer and his band were highly influential and inspired Nirvana, The White Stripes, and many more. Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82 Travis Bland"
+        },
+        {
+          "title": "Tracy Marander, Ex-Girlfriend of Kurt Cobain Who Took the Photograph on Nirvana’s Bleach, Dead at 61",
+          "url": "https://consequence.net/2026/12/tracy-marander-dies/",
+          "published": "2026-12-13",
+          "summary": "Courtney Love called Marander the \"unsung hero of Nirvana.\" Tracy Marander, Ex-Girlfriend of Kurt Cobain Who Took the Photograph on Nirvana’s Bleach, Dead at 61 Travis Bland"
+        },
+        {
+          "title": "Mick Jagger Plays Jesus’ Grandmother on SNL",
+          "url": "https://consequence.net/2026/12/mick-jagger-jesus-grandmother-snl/",
+          "published": "2026-12-13",
+          "summary": "The Rolling Stones frontman followed up a club show at Irving Plaza by hightailing it to 30 Rock for a surprise cameo on SNL. Mick Jagger Plays Jesus’ Grandmother on SNL Alex Young"
+        },
+        {
+          "title": "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
+          "url": "https://consequence.net/2026/12/springsteen-mick-jagger-michael-stipe-patti-smith-played-a-tiny-nyc-club-show/",
+          "published": "2026-12-13",
+          "summary": "The rock legends teamed up for an all-star jam session at Irving Plaza, backed by Andrew Watt and Chad Smith. Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show Alex Young"
+        },
+        {
+          "title": "Rosie O’Donnell Moving Back to the United States",
+          "url": "https://consequence.net/2026/12/rosie-odonnell-moving-back-to-the-united-states/",
+          "published": "2026-12-12",
+          "summary": "O'Donnell, who relocated to Ireland following Donald Trump's presidential reelection in 2024, says she is returning home to the United States. Rosie O’Donnell Moving Back to the United States Alex Young"
+        },
+        {
+          "title": "The Killers Guitarist Dave Keuning’s Home Burglarized, Wife and Child Flee",
+          "url": "https://consequence.net/2026/12/dave-keuning-home-burglarized/",
+          "published": "2026-12-12",
+          "summary": "At least two intruders reportedly broke into Keuning's Brentwood home on Friday night. The Killers Guitarist Dave Keuning’s Home Burglarized, Wife and Child Flee Alex Young"
+        },
+        {
+          "title": "Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey",
+          "url": "https://consequence.net/2026/12/christopher-nolan-john-leguizamo-the-odyssey-puppies/",
+          "published": "2026-12-12",
+          "summary": "\"I told Chris Nolan, 'I'm going to be the most hated character in the history of cinema, throwing these cute little puppies off a cliff to their death.'\" Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey Alex Young"
+        },
+        {
+          "title": "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
+          "url": "https://consequence.net/2026/12/al-leong-hollywood-bad-guy-dead/",
+          "published": "2026-12-12",
+          "summary": "Beloved for his roles in Die Hard, Lethal Weapon, and Bill & Ted's Excellent Adventure. Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74 Alex Young"
+        },
+        {
+          "title": "Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”",
+          "url": "https://consequence.net/2026/12/carly-simon-parkinsons-health-update/",
+          "published": "2026-12-12",
+          "summary": "The singer-songwriter was diagnosed in 2022 but waited until July of this year to go public with her condition. Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions” Karan Singh"
+        },
+        {
+          "title": "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
+          "url": "https://consequence.net/2026/12/azealia-banks-chinese-chef-concert/",
+          "published": "2026-12-12",
+          "summary": "The rapper's show was removed from Sony Hall's calendar after nearly 30 New York City officials called for its cancellation. Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef Alex Young"
+        }
+      ]
+    },
+    "nme": {
+      "label": "NME",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "John Leguizamo had to throw real puppies off a cliff in ‘The Odyssey’",
+          "url": "https://www.nme.com/news/film/john-leguizamo-the-odyssey-puppy-cliff-scene-argos-christopher-nolan-3978767",
+          "published": "2026-12-14",
+          "summary": "“I was not happy about that” The post John Leguizamo had to throw real puppies off a cliff in ‘The Odyssey’ appeared first on NME ."
+        },
+        {
+          "title": "“The unsung hero of Nirvana”, ‘Bleach’ photographer and Kurt Cobain’s ex-girlfriend Tracy Marander dies, age 61",
+          "url": "https://www.nme.com/news/music/nirvana-bleach-photographer-and-kurt-cobains-ex-tracy-marander-dies-age-61-3978763",
+          "published": "2026-12-14",
+          "summary": "Courtney Love said that she “gave Kurt a home and all the space in the world to make music”, and “believed in him before he believed in himself” The post “The unsung hero of Nirvana”, ‘Bleach’ photographer and Kurt Cobain’s ex-girlfriend Tracy Marander dies, age 61 appeared first on NME ."
+        },
+        {
+          "title": "No Na show us ‘Life On The Island’ in exclusive playlist to accompany The Cover",
+          "url": "https://www.nme.com/news/music/no-na-nme-the-cover-playlist-life-on-the-island-3978738",
+          "published": "2026-12-14",
+          "summary": "The Indonesian girl group’s selections include tracks by FLO, Sabrina Carpenter, Tyla, Earth, Wind & Fire and more The post No Na show us ‘Life On The Island’ in exclusive playlist to accompany The Cover appeared first on NME ."
+        },
+        {
+          "title": "No Na: a little island spirit goes a long way for this fast-rising Indonesian girl group",
+          "url": "https://www.nme.com/the-cover/no-na-14-12-2026-3978401",
+          "published": "2026-12-14",
+          "summary": "Their playful ‘island pop’ and performance chops have made them new stars, with a Coachella debut on the way – but Baila, Christy, Esther and Shaz care, above all, about their “bond of sisterhood” The post No Na: a little island spirit goes a long way for this fast-rising Indonesian girl group appeared first on NME ."
+        },
+        {
+          "title": "14/12/26: No Na",
+          "url": "https://www.nme.com/publications/covers/14-12-26-no-na-3978531",
+          "published": "2026-12-14",
+          "summary": "The post 14/12/26: No Na appeared first on NME ."
+        },
+        {
+          "title": "Today’s Wordle answer and hints for #2004 on December 14",
+          "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+          "published": "2026-12-14",
+          "summary": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2004 on December 14 appeared first on NME ."
+        },
+        {
+          "title": "‘Connections’ answers and hints for today, December 14",
+          "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+          "published": "2026-12-14",
+          "summary": "Here are hints, groups and answers for 'Connections' #1282 The post ‘Connections’ answers and hints for today, December 14 appeared first on NME ."
+        },
+        {
+          "title": "Globle answer today – here’s the answer and hints for December 14",
+          "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+          "published": "2026-12-14",
+          "summary": "Where in the world? The post Globle answer today – here’s the answer and hints for December 14 appeared first on NME ."
+        },
+        {
+          "title": "Framed answer today – here’s the solution for December 14",
+          "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+          "published": "2026-12-14",
+          "summary": "You’ve been framed The post Framed answer today – here’s the solution for December 14 appeared first on NME ."
+        },
+        {
+          "title": "Watch Jamie T bring out Suggs, Kate Nash, Carl Barât and Hugo White at Wembley",
+          "url": "https://www.nme.com/news/music/watch-jamie-t-bring-out-suggs-kate-nash-carl-barat-and-hugo-white-at-wembley-3978718",
+          "published": "2026-12-13",
+          "summary": "Matt Maltese and Connie Constance also made guest appearances across the two nights in London The post Watch Jamie T bring out Suggs, Kate Nash, Carl Barât and Hugo White at Wembley appeared first on NME ."
+        }
+      ]
+    },
+    "billboard": {
+      "label": "Billboard",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
+          "url": "https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/",
+          "published": "2026-12-14",
+          "summary": "The 92-year-old Four Seasons frontman was taken to Cedars-Sinai on Thursday as a precaution."
+        },
+        {
+          "title": "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
+          "url": "https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/",
+          "published": "2026-12-14",
+          "summary": "Patti Smith, Michael Stipe and Trey Anastasio also joined Chad Smith and Andrew Watt’s house band at New York’s Irving Plaza."
+        },
+        {
+          "title": "Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music",
+          "url": "https://www.billboard.com/music/pop/jade-angel-of-my-dreams-222-best-new-music-poll-results-1236405363/",
+          "published": "2026-12-14",
+          "summary": "Her revamped version of the dance-pop banger (featuring KATSEYE’s Lara Raj) earned nearly 87% of the vote."
+        },
+        {
+          "title": "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
+          "url": "https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/",
+          "published": "2026-12-13",
+          "summary": "\"An incredible drummer and inspiration to so many of us,\" the Blink-182 drummer wrote."
+        },
+        {
+          "title": "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
+          "url": "https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/",
+          "published": "2026-12-13",
+          "summary": "The set follows his first leader, OCTANE , in February."
+        },
+        {
+          "title": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
+          "url": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
+          "published": "2026-12-13",
+          "summary": "The actor also sang “Unknown Stuntman,” the country-pop theme song from The Fall Guy ."
+        },
+        {
+          "title": "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
+          "url": "https://www.billboard.com/music/music-news/the-killers-guitarist-wife-jumps-window-burglary-baby-1236405164/",
+          "published": "2026-12-13",
+          "summary": "The incident occurred at Dave Keuning's L.A. home on Dec. 11."
+        },
+        {
+          "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
+          "url": "https://www.billboard.com/music/rock/deen-castronovo-death-journey-drummer-dies-obituary-1236405155/",
+          "published": "2026-12-13",
+          "summary": "He joined Journey in 1998, taking over for Steve Smith, and remained the band’s drummer for nearly 20 years."
+        },
+        {
+          "title": "Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro",
+          "url": "https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/",
+          "published": "2026-12-13",
+          "summary": "The Rolling Stones frontman played the Virgin Mary's mother opposite host Robert De Niro, hours after joining Bruce Springsteen onstage at Irving Plaza."
+        },
+        {
+          "title": "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
+          "url": "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/",
+          "published": "2026-12-13",
+          "summary": "How can she ever top a year like this? Maybe by winning an Oscar and a Golden Globe in 2027."
+        }
+      ]
+    },
+    "mbw": {
+      "label": "Music Business Worldwide",
+      "track": "T2-선점",
+      "count": 0,
+      "items": []
+    },
+    "starnews": {
+      "label": "스타뉴스",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "'CCTV 논란' 박위 아내 송지은, 복귀 후 \"대체 뭘 위해 증명하나\"[스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121418242431098",
+          "published": null,
+          "summary": "유튜버 박위의 아내인 가수 송지은이 '자신을 증명하는 삶'에 대한 생각을 밝혔다. 14일 CBS '새롭게 하소서' 공식 유튜브 채널에는 정현숙 판사가 출연한 영상이 게재된 가운데, MC 송지은도 모습을 비췄다. 이날 송지은은 정 판사의 간증을 듣고 \"저는 오늘 공감 갔던 이야기가 참 많았다. '나를 끊임없이 증명하려고 하셨다'는 판사님의 그 말..."
+        },
+        {
+          "title": "임영웅, '또또' 작사 비화 공개..\"인터넷 검색했는데 뜬 두 단어\"",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121418225615419",
+          "published": null,
+          "summary": "가수 임영웅이 신곡 '또또'의 작사 비하인드를 공개했다. 14일 임영웅의 공식 유튜브 채널에는 신곡 '또또'에 대한 이야기를 나누는 임영웅의 모습이 담긴 영상이 공개됐다. 이날 임영웅은 독특한 곡 제목을 짓게 된 계기에 대해 \"제가 스페인어로 된 라틴 음악을 많이 듣다가 '또'라는 발음이 자꾸 나오길래 재미있겠다고 생각했다. 우리 한국어에도 '..."
+        },
+        {
+          "title": "김연경, '신인감독' 시즌3 제작에 입 열었다..\"프로팀 창단 돼야\" [식빵언니]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121418205135315",
+          "published": null,
+          "summary": "배구선수 출신 김연경이 '신인감독 김연경' 시즌3 제작에 대한 입장을 밝혔다. 13일 유튜브 채널 '식빵언니 김연경'에는 '신인감독 김연경 시즌2 7~8화 리뷰 | 김연경도 몰랐던 원더독스 뒷이야기'라는 제목의 영상이 게재됐다. 공개된 영상에서 김연경은 MBC 예능 프로그램 '신인감독 김연경2'의 연출을 맡은 권락희 PD와 함께 베트남 원정 경기의 비..."
+        },
+        {
+          "title": "김성령, 하정우 결혼식 인증샷 대방출..임영웅·마동석→미코 회동",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121418244829608",
+          "published": null,
+          "summary": "배우 김성령이 하정우, 차정원의 결혼식에서 만난 스타들과의 인증샷을 대방출했다. 김성령은 14일 자신의 SNS에 \"진심 축하해요. 신나서 사진 많이 찍음\"이라는 글과 함께 여러 장의 사진을 공개했다. 공개된 사진 속 김성령은 하정우와 차정원의 결혼식에 하객으로 참석해 두 사람의 새로운 출발을 축하했다. 특히 김성령은 배우 최명길, 황..."
+        },
+        {
+          "title": "한국프로축구선수협회, 제5회 자선경기 성료 \"축구로 받은 사랑 축구로 돌려드릴 것\"",
+          "url": "https://www.starnewskorea.com/sports/2026/12/14/2026121418142598184",
+          "published": null,
+          "summary": "사단법인 한국프로축구선수협회(이하 선수협)가 주최한 연말 자선경기가 팬들의 뜨거운 호응 속에 성황리에 막을 내렸다. 선수협은 11일 오후 7시 경기도 용인시 경희대학교 국제캠퍼스 선승관에서 제5회 한국프로축구선수협회 자선경기를 개최했다. 이날 행사에는 K리그와 WK리그 전·현직 선수 및 초청 게스트 등 80명이 참가해 자리를 빛냈다. 김호곤 선수협 이사..."
+        },
+        {
+          "title": "이혜영, 이상민과 이혼 후 떠안은 빚 40억 청산..\"내가 선택했던 사람\"[남겨서 뭐하게]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121417480710748",
+          "published": null,
+          "summary": "방송인 이혜영이 이혼 후 30~40억 원에 달하는 빚을 갚아야 했던 과거를 털어놨다. 14일 tvN STORY '남겨서 뭐하게' 측은 '\"한때 내가 선택했던 사람\" 원망 대신 책임을 선택한 이혜영'이라는 제목의 선공개 영상을 공개했다. 공개된 영상 속 이영자는 이혜영에게 \"얼마나 빚이 있었는데 김밥만 먹었냐. 그때도 일 많이 ..."
+        },
+        {
+          "title": "'이다해♥' 세븐, 딸 해븐이 얼굴에 놀란 아빠..\"닮???\" 붕어빵 부녀",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121418151463478",
+          "published": null,
+          "summary": "가수 세븐이 딸과의 붕어빵 비주얼을 자랑했다. 세븐은 14일 자신의 인스타그램 스토리에 \"닮???\"이라는 글과 함께 한 장의 사진을 게재했다. 공개된 사진에는 눈을 감고 있는 세븐과 곤히 잠든 딸의 모습이 나란히 담겼다. 특히 두 사람은 눈매부터 콧날, 입매까지 꼭 닮은 모습으로 눈길을 끌었다. 세븐은 자신과 딸의 얼굴을 비교한 사진..."
+        },
+        {
+          "title": "'문무' 이우제, 박미선과 한솥밥..우호엔터 전속계약[공식]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121418150861077",
+          "published": null,
+          "summary": "'문무'에 출연 중인 배우 이우제가 우호엔터테인먼트와 전속계약을 체결했다. 우호엔터테인먼트는 14일 \"이우제와 전속계약을 체결했다\"며 \"다양한 장르의 작품에서 자신만의 개성을 보여온 이우제와 함께 배우로서의 역량과 가능성을 더욱 넓혀갈 계획\"이라고 밝혔다. 이우제는 tvN '여신강림', KBS 2TV '멀리서 보면 푸..."
+        },
+        {
+          "title": "오윤아, '위고비 투약' 발달장애 子 확 달라진 근황..\"살 많이 빠졌네\"",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121418030013440",
+          "published": null,
+          "summary": "배우 오윤아가 한층 날렵해진 아들 송민의 근황을 공개했다. 오윤아는 13일 자신의 SNS에 \"아들 얼굴 보며 힘내기!!!\"라는 글과 함께 여러 장의 사진을 게재했다. 이와 함께 '힐링맨', '오늘도 고생했다'라는 해시태그를 덧붙이며 아들을 향한 애정을 드러냈다. 공개된 사진에는 검은색 민소매 운동복 차림으로 양팔을 들어 올린 송민의 ..."
+        },
+        {
+          "title": "'무려 57연승' 역대급 기록 안세영도 제쳤다... 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위",
+          "url": "https://www.starnewskorea.com/sports/2026/12/14/2026121417073217041",
+          "published": null,
+          "summary": "한국 축구의 살아있는 전설 손흥민(34·LA FC)이 무려 10년 연속 대한민국을 빛낸 최고의 스포츠 스타 자리를 지켰다. 여론조사 전문기관 한국갤럽은 14일 손흥민이 59.2%의 압도적인 지지를 얻어 올해 한국을 가장 빛낸 스포츠 선수 1위에 올랐다고 발표했다. 갤럽은 지난달 12일부터 이달 2일까지 전국(제주 제외) 만 13세 이상 1753명을 대..."
+        },
+        {
+          "title": "황보라·성동일, 하정우♥차정원 결혼식서 제대로 美쳤다..\"환상의 콤비\"[스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121417460197296",
+          "published": null,
+          "summary": "배우 황보라와 성동일이 하정우, 차정원의 결혼식에서 열정적인 춤사위를 자랑했다. 하정우와 차정원은 지난 13일 서울 중구 신라호텔에서 결혼식을 올렸다. 이날 결혼식은 양가 가족과 친지, 연예계 동료 등 가까운 지인들이 참석한 가운데 비공개로 진행됐다. 결혼식 사회는 배우 김남길과 주지훈이 맡았으며, 축가는 가수 성시경과 밴드 잔나비가 맡아 신혼 부부의 ..."
+        },
+        {
+          "title": "김유정, 객석 리액션도 '대상급'…호명 순간까지 담았다 [AAA 2026]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121116133863533",
+          "published": null,
+          "summary": "배우 김유정의 '2026 아시아 아티스트 어워즈(AAA 2026)' 리액션 영상이 스타뉴스 공식 유튜브 채널 '스타뉴스 STARNEWS'에 공개됐다. 지난 6일 가오슝 내셔널 스타디움에서 열린 'AAA 2026' 2일차 시상식 현장에서 촬영한 영상으로, 시상식 시작부터 대상 수상자로 호명되는 순간까지 객석에서의 김유정 모습이 담겼다. 영상 속 김유정은..."
+        },
+        {
+          "title": "'이혼' 정가은, 한의사에 고백받았다..\"임신 얘기 듣고 떨떠름\"[스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121417265557816",
+          "published": null,
+          "summary": "배우 정가은이 친한 한의사에게 고백받은 일화를 전했다. 14일 정가은의 유튜브 채널 '롤코언니 가은이'에는 '추위를 견디는 연예인의 20년 노하우'라는 제목의 영상이 게재됐다. 이날 정가은은 자신의 겨울 아이템을 소개하며 \"내가 옛날에 몸이 너무 차가웠다. 내가 다니던 한의원이 있다. 친한 오빠가 한의사였는데 그 오빠가 '내가 네 손발을 따뜻하..."
+        },
+        {
+          "title": "'신인감독 김연경'세터 츠바키, 일본 매체·팬들도 주목\"용기 있는 도전 응원\"[K-EYES]",
+          "url": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121417285159444",
+          "published": null,
+          "summary": "日 프로 '무관심'에 한국행..'신인감독 김연경' 츠바키, 첫 패배 속 성장에 일본팬 도 응원 김연경 감독이 이끄는 '필승 원더독스'가 시즌2 첫 패배를 당한 날, 일본인 세터 탄야마 츠바키(丹山花椿·19)는 코트 위에서 값진 경험을 쌓았다. 바다 건너 일본에서도 그를 향한 응원이 이어지고 있다. 지난 13일 방송된 MBC 예능 '신인감독 김연경2' ..."
+        },
+        {
+          "title": "김혜윤, 母 이항나 불륜 확인 충격 속..'굿파트너2' 밖에선 다정 투샷",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121417302186910",
+          "published": null,
+          "summary": "배우 이항나가 김혜윤과 극 중 관계와는 사뭇 다른 다정한 모습을 공개했다. 이항나는 14일 자신의 SNS에 별다른 멘트 없이 김혜윤과 함께 찍은 사진을 공개했다. 공개된 사진 속에는 나란히 앉아 브이(V) 포즈를 취하며 환하게 미소 짓고 있는 이항나와 김혜윤의 모습이 담겼다. 두 사람은 얼굴을 가까이 맞댄 채 다정한 셀카를 남기며 화기애애한 분위기를 자..."
+        },
+        {
+          "title": "아들의 응원에 힘 얻고, 둘째 탄생에 우승까지... 서승재에게 더욱 특별했던 왕중왕전 2연패 [인천 현장]",
+          "url": "https://www.starnewskorea.com/sports/2026/12/14/2026121412374341734",
+          "published": null,
+          "summary": "첫째 아들의 응원과 둘째 딸의 탄생, 또 왕중왕전 2연패까지 이뤄냈다. 한국 배드민턴 간판스타 서승재(삼성생명)에게는 더욱 특별한 연말이 됐다. 2026 세계배드민턴연맹(BWF) 월드투어 파이널스 일정을 마친 서승재와 김원호(이상 삼성생명)는 14일 인천국제공항을 통해 금의환향했다. 남자복식 세계랭킹 1위 서승재-김원호 조는 지난 13일 중국 항저우에서..."
+        },
+        {
+          "title": "이통 3사, 생활 속 AI 서비스 경쟁…KT '이음큐브'로 차별화",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/14/2026121417214147563",
+          "published": null,
+          "summary": "SK텔레콤과 KT, 카카오가 대국민 인공지능(AI) 서비스 '모두의 AI'를 공개한 가운데 KT가 TV와 포털, 전화 등 국민에게 익숙한 플랫폼을 기반으로 생활 밀착형 AI 서비스 확대에 나선다. 과학기술정보통신부는 14일 서울 광진구 파이팩토리에서 SK텔레콤, KT, 카카오와 함께 '모두의 AI 출시(Unpack) 행사'를 개최했다. 3사는 오는 15..."
+        },
+        {
+          "title": "이다해♥세븐, 딸 이름은 '해븐'..소유진도 감탄 \"사랑스러운 완성형\"[스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121416542292073",
+          "published": null,
+          "summary": "가수 세븐, 배우 이다해 부부의 딸 해븐 양을 향한 연예계 동료들의 애정 어린 반응이 이어지고 있다. 이다해는 14일 자신의 SNS에 \"저희 해븐이를 정식으로 소개합니다\"라는 글과 함께 생후 14일 된 딸의 사진을 공개했다. 특히 이다해는 \"태명이 해븐이어서 본명은 무엇으로 지어줄까 고민했었는데 아빠 븐의 확고한 의지로 본명도..."
+        },
+        {
+          "title": "방탄소년단 말레이시아 공연, 콜드플레이 기록 넘어 사상 최다 9만2천명 관객[K-EYES]",
+          "url": "https://www.starnewskorea.com/music/2026/12/14/2026121416564433291",
+          "published": null,
+          "summary": "방탄소년단, 말레이시아 콘서트 역대 최다 관객..콜드플레이 8만 넘어 9만2000명 그룹 방탄소년단(BTS)이 11년 만에 찾은 말레이시아에서 콜드플레이를 넘어선 역대 최다 관객 기록을 세웠다. 방탄소년단은 지난 12~13일(현지시간) 말레이시아 쿠알라룸푸르 부킷잘릴 TM 국립경기장에서 월드투어 '아리랑' 공연을 열었다. 2015년 6월 이후 11년 만..."
+        },
+        {
+          "title": "[오피셜] '승격 성공' 대구, 임대생 홍재석 '완전영입' 확정 \"20경기 선발 출전 목표\"",
+          "url": "https://www.starnewskorea.com/sports/2026/12/14/2026121416463355082",
+          "published": null,
+          "summary": "K리그1 승격을 이룬 대구FC가 임대로 활약하며 후반기 수비진을 지탱한 중앙 수비수 홍재석(23)을 완전 영입했다. 대구FC는 14일 FC안양으로부터 임대 영입했던 중앙 수비수 홍재석을 완전 영입하며 2029시즌까지 동행을 이어간다고 공식 발표했다. 지난여름 이적시장을 통해 대구 유니폼을 입은 홍재석은 188cm의 탄탄한 체격 조건과 빠른 스피드를 겸비..."
+        },
+        {
+          "title": "'39세 양의지 55억·37세 김태군 25억' 36세 박동원 얼마가 적정가인가... 홍창기 떠난 LG도 느긋할 수 없다",
+          "url": "https://www.starnewskorea.com/sports/2026/12/14/2026121414513836850",
+          "published": null,
+          "summary": "LG 트윈스 29년 무관의 역사를 끝낸 주역 중 하나인 홍창기(33)가 프리에이전트(FA)로 떠났다. 이제 LG에 남은 내부 FA는 박동원(36)이다. 홍창기는 지난 10일 KIA 타이거즈와 4년 최대 100억 원에 계약하며 11년간 몸담은 LG를 떠났다. LG는 이제 박동원과 협상에 집중하고 있다. 시장 상황만 보면 LG가 조금 유리해진 것처럼 보인..."
+        },
+        {
+          "title": "15점제 시대 맞는 안세영, 워밍업부터 바꾼다... 박주봉 감독도 구체적 해법 제시 \"시간 짧게, 강도 높게\" [인천 현장]",
+          "url": "https://www.starnewskorea.com/sports/2026/12/14/2026121412373972213",
+          "published": null,
+          "summary": "올 시즌 세계 배드민턴을 지배했던 '여제' 안세영(24·삼성생명)이 새로운 도전을 앞두고 있다. 2026 세계배드민턴연맹(BWF) 월드투어 파이널스 일정을 마친 안세영은 14일 인천국제공항을 통해 귀국했다. 올 시즌 안세영은 11차례 우승 트로피를 들어 올리는 등 압도적인 경기력을 보여줬다. 한때 57연승을 질주했고, 시즌 승률 97.3%라는 대기록도 ..."
+        },
+        {
+          "title": "\"'100일의 거짓말' 서사, 모순점 없어\"..日 거장 작가 '찬사' 터졌다 [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121416062143420",
+          "published": null,
+          "summary": "일제 강점기 독립운동을 소재로 한 tvN 드라마 '100일의 거짓말'이 시라이시 가즈후미 작가로부터 극찬을 이끌어 눈길을 끌고 있다. 그는 일본의 권위 있는 대중문학상인 나오키상을 수상한 작가이다. 시라이시 가즈후미는 12일과 13일 자신의 X(옛 트위터) 계정에 넷플릭스를 통해 서비스되고 있는 '100일의 거짓말' 시청 후기를 남겼다. 특히 그는 &q..."
+        },
+        {
+          "title": "[오피셜] '다이렉트 승격 성공' 수원FC, 베스트 11 레프트백 잡았다... 서재민 재계약 체결 완료",
+          "url": "https://www.starnewskorea.com/sports/2026/12/14/2026121416233163116",
+          "published": null,
+          "summary": "2026시즌 K리그2 2위로 K리그1 다이렉트 승격을 이룬 수원FC가 부주장 이재원에 이어 K리그2 베스트11 왼쪽 수비수 서재민까지 붙잡으며 전력 단속에 속도를 내고 있다. 수원FC는 14일 올 시즌 K리그2 베스트11 왼쪽 수비수로 선정된 서재민과 재계약을 체결했다고 공식 발표했다. 서재민은 구단을 통해 \"지난 두 시즌 동안 수원FC 팬들이..."
+        },
+        {
+          "title": "\"北 김정은 결혼 아님\"..'무한도전' 주모 심정은, 웨딩드레스 입었다 [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/14/2026121416192054846",
+          "published": null,
+          "summary": "개그우먼 심정은(39)이 결혼 소식을 직접 전했다. 스타뉴스 취재 결과, 심정은은 오는 20일 오후 서울 영등포구 신길동의 한 웨딩홀에서 결혼식을 올릴 예정이다. 심정은은 최근 자신의 인스타그램을 통해 \"올 연말에 큰 웃음을 드리고자 웨딩드레스를 입기로 했다\"며 예비 신랑과 함께 촬영한 웨딩 화보를 공개했다. 공개된 사진 속 심정은은 ..."
+        }
+      ]
+    },
+    "isplus": {
+      "label": "일간스포츠",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "아이돌 출신 커플 탄생?…뉴이스트 출신 김종현·에이프릴 출신 이현주 열애설",
+          "url": "https://isplus.com/article/view/isp202612140117",
+          "published": "2026-12-14",
+          "summary": "그룹 뉴이스트 출신 가수 겸 배우 김종현과 걸그룹 에이프릴 출신 배우 이현주의 열애설이 제기됐다.최근 온라인 커뮤니티와 SNS를 중심으로 두 사람의 교제를 추측하는 게시물이 확산했다. 누리꾼들은 두 사람이 각각 등장한 영상 속 실내 풍경이 비슷하다는 점, 주방에서 사용하는 식기, 원목 테이블 등이 비슷하다는 점을 열애설 근거로 들었다.또한 이현주가 입었던 네이비색 잠옷이 과거 김종현이 요리 영상에서 착용했던 파자마와 같은 디자인이라는 의혹도 제기됐다.다만 양측은 아직 별도의 공식 입장을 밝히지 않고 있다.김종현은 2012년 뉴이스트 리더 JR로 데뷔했다. Mnet &lsquo;프로듀스 101&rsquo; 시즌2에 참여했으며, SBS 드라마 &lsquo;너의 밤이 되어줄게&rsquo;를 통해 연기자로도 활동 "
+        },
+        {
+          "title": "대권 도전 행보, 일주일간 8명 총 252억 KIA의 폭풍 계약 [IS 포커스]",
+          "url": "https://isplus.com/article/view/isp202612140115",
+          "published": "2026-12-14",
+          "summary": "KIA 타이거즈가 최근 일주일간 '폭풍 계약'으로 대권 도전 행보를 이어 가고 있다.KIA는 지난 13일 간판타자 김도영과 연봉 8억원에 계약했다고 발표했다. KBO리그 6년 차 최고 연봉이다. KIA는 김도영의 상징성을 고려해 일찌감치 계약 내용을 공개했다. KIA가 지난주 계약을 발표한 선수만 무려 8명에 이른다.KIA는 지난 7일 전상현과 4년 총 56억원의 다년 계약을 발표했다. 이번 계약으로 통산 38승 28패 30세이브 124홀드 평균자책점 3.27을 기록한 불펜 핵심 자원을 미리 붙잡았다. 불과 한 시간 뒤에는 베테랑 포수 김태군과의 3년 총 25억원 규모 자유계약선수(FA) 계약도 발표했다.다음 날(8일)에는 일본 출신 아시아쿼터 투수 시라카와 케이쇼와 총액 20만 달러에 재계약했다고 발표했다"
+        },
+        {
+          "title": "‘이혼’ 양홍원·원현주, 나란히 SNS 근황…의미심장 문구 눈길 [IS하이컷]",
+          "url": "https://isplus.com/article/view/isp202612140116",
+          "published": "2026-12-14",
+          "summary": "이혼 소식을 전한 래퍼 양홍원과 모델 원현주가 나란히 일상을 공개해 눈길을 끌고 있다.원현주는 지난 13일 자신의 SNS 스토리에 별다른 문구 없이 딸과 테마파크로 보이는 곳에서 나들이를 즐기는 사진을 게재했다.몇 시간 뒤 양홍원도 SNS 피드에 새 게시물을 업로드했다. 사진에는 캐리어 사진과 커울 셀카, 차량 운전대를 잡은 손, 녹음실 등이 담겼고 &ldquo;Dreams(드림스)&rdquo;라는 의미심장한 글을 남겨 궁금을 자아냈다.한편 양홍원과 원현주는 2023년 혼인신고를 하고, 이듬해 딸 루아 양을 얻었다. 두 사람은 유튜브 채널 &lsquo;양홍원의 육아일기&rsquo;를 통해 가족의 일상을 공개하며 팬들과 활발히 소통해왔다.두 사람은 지난 10월 결혼식을 올렸으나, 그 직후 양홍원의 불륜 논란이"
+        },
+        {
+          "title": "한국에서 가장 맛있는 햄버거는 어디?... 젬스톤이앤엠, 대규모 ‘버거 전쟁’ 연다",
+          "url": "https://isplus.com/article/view/isp202612140113",
+          "published": "2026-12-14",
+          "summary": "종합 엔터테인먼트 기업 젬스톤이앤엠(GEMSTONE E&M)이 &lsquo;코리아 버거 챔피언십(Korea Burger Championship, KBC)&rsquo;의 라이선스를 확보하고 대규모 푸드 서바이벌 예능 제작을 추진한다.2026 코리아 버거 챔피언십에 후원사로 참여해 대회의 성장 가능성과 콘텐츠 경쟁력에 주목해 온 젬스톤이앤엠은 이번 라이선스 확보를 계기로 오프라인 경연대회를 방송 콘텐츠와 스포츠형 중계, 대형 서바이벌 예능으로 확장한다. 나아가 글로벌 시장을 겨냥한 종합 푸드 엔터테인먼트 지식재산권(IP)으로 육성한다는 계획이다.코리아 버거 챔피언십은 국내 수제버거 브랜드와 관련 업체들이 참여해 한국 버거 산업의 경쟁력과 성장 가능성을 확인하는 경연대회다. 특히 &lsquo;멜팅소울(MELTIN"
+        },
+        {
+          "title": "유병재가 만든 아이돌 다큐 ‘죽어도 아이돌2’, 새 멤버 합류에 긴장감",
+          "url": "https://isplus.com/article/view/isp202612140112",
+          "published": "2026-12-14",
+          "summary": "방송인 유병재가 설립한 크리에이티브 아티스트 매니지먼트 블랙페이퍼가 제작한 &lsquo;죽어도 아이돌2&rsquo;에 새로운 연습생이 합류한다.14일 오후 7시 &lsquo;죽어도 아이돌&rsquo; 공식 유튜브 채널과 엠넷 플러스를 통해 공개되는 &lsquo;죽어도 아이돌2&rsquo; 4화에서는 연습생들의 좌충우돌 숙소 생활과 새 멤버의 적응기가 그려진다.앞서 공개된 3화에서는 연습생 매튜, 루카스, 사무엘, 차이진신, 오준희의 미발매곡 &lsquo;유 포 미&rsquo; 뮤직비디오 촬영 현장이 공개됐다. 특히 &lsquo;쌍둥이돌&rsquo; 매튜와 루카스 형제의 캐나다 본가가 방송 최초로 공개되며 훈훈한 가족애를 전해 화제를 모았다.방송 말미에는 한국 숙소로 돌아온 기존 연습생 5명 앞에 새로운 연습"
+        },
+        {
+          "title": "하정우 결혼식에 미스코리아 4인방 뭉쳤다…고현정→염정아 “여전한 미모” [IS하이컷]",
+          "url": "https://isplus.com/article/view/isp202612140111",
+          "published": "2026-12-14",
+          "summary": "미스코리아 출신 배우 고현정, 김성령, 오현경, 염정아가 한자리에 뭉쳤다.14일 염정아는 하트 이모티콘과 함께 사진 한 장을 게재했다.사진 속엔 지난 13일 서울 중구 신라호텔에서 열린 배우 하정우와 차정원의 결혼식에 참석한 네 사람의 모습이 담겼다. 앞 열에 염정아와 고현정이 앉아있고, 오현경과 김성령은 두 사람의 어깨를 붙잡고 뒤에 다정하게 서 있다.네 배우 모두 미스코리아 출신으로 눈길을 끈다. 김성령은 제32회 미스코리아 진, 오현경은 제33회 미스코리아 진, 고현정은 제33회 미스코리아 선, 염정아는 제 35회 미스코리아 선에 당선됐다.연기자의 길을 걸으며 현재도 왕성하게 작품 활동을 하고 있는 이들은 여전한 방부제 미모를 자랑하고 있다.누리꾼들은 &ldquo;역시 미스코리아 언니들&rdquo; &"
+        },
+        {
+          "title": "‘어벤져스’ 두 크리스, 일기예보 이어 ‘출발! 비디오 여행’까지 접수",
+          "url": "https://isplus.com/article/view/isp202612140110",
+          "published": "2026-12-14",
+          "summary": "할리우드 배우 크리스 에반스와 크리스 헴스워스가 &lsquo;출발! 비디오 여행&rsquo;에 깜짝 출연했다.두 사람은 지난 13일 방송된 MBC 영화 소개 프로그램 &lsquo;출발! 비디오 여행&rsquo;의 대표 코너 &lsquo;영화 대 영화&rsquo;에 등장해 김경식과 호흡을 맞췄다.이날 방송은 &lsquo;크리스 대 크리스&rsquo;라는 콘셉트로 꾸며졌다. 크리스 에반스와 크리스 헴스워스는 각각 주연을 맡았던 영화 &lsquo;캡틴 아메리카: 윈터 솔져&rsquo;와 &lsquo;토르: 라그나로크&rsquo;를 소개하고 명장면을 함께 감상했다.크리스 에반스는 &ldquo;새로운 팀 멤버들, 새로운 이야기와 함께 &lsquo;어벤져스: 둠스데이&rsquo;로 돌아온다&rdquo;고 말했다. 크리"
+        },
+        {
+          "title": "윤숲, 크리스마스 에디션 출시…케이크·슈톨렌·딸기 다쿠아즈산도 선봬",
+          "url": "https://isplus.com/article/view/isp202612140108",
+          "published": "2026-12-14",
+          "summary": "-매장별 특색 반영한 시즌 메뉴 구성&hellip;제철 생딸기 활용 겨울 신메뉴도 출시-크리스마스 케이크 23일까지 예약&hellip;2027년 1월 현대백화점 무역센터점 팝업 예정 제철과일 디저트 브랜드 윤숲(공동대표 김용훈&middot;허윤)이 크리스마스를 맞아 시즌 에디션과 겨울 신메뉴를 출시했다고 밝혔다.이번 라인업은 매장별 전문성과 특색을 반영해 기획됐으며, 크리스마스 케이크와 유럽 전통 디저트, 제철 생딸기를 활용한 메뉴 등으로 구성됐다.윤숲 본점에서는 &lsquo;딸기생크림케이크&rsquo;, &lsquo;미니 루돌프(초코딸기)&rsquo;, &lsquo;부쉬드노엘&rsquo; 등 홀케이크 3종을 선보인다.&lsquo;딸기생크림케이크&rsquo;는 제철 생딸기와 생크림을 활용했으며, &lsquo"
+        },
+        {
+          "title": "'내부 FA 최다' KT, 드디어 첫 계약 나왔다…남은 집토끼는 5명",
+          "url": "https://isplus.com/article/view/isp202612140107",
+          "published": "2026-12-14",
+          "summary": "내부 자유계약선수(FA)만 6명이었던 KT 위즈가 마침내 움직이기 시작했다. 시장 개장 후 한 달 가까이 잠잠했던 KT는 베테랑 내야수 김상수의 잔류를 시작으로 '집토끼 단속'에 나설까.KT는 \"김상수와 계약 기간 2+1년, 최대 18억원(계약금 6억원&middot;연봉 총액 9억원&middot;인센티브 3억원)에 FA 계약을 체결했다\"고 14일 밝혔다. 기본 계약은 2년 최대 13억원이며 옵션 달성 여부에 따라 1년 최대 5억원의 계약이 실행된다.KT는 이번 FA 시장에서 가장 많은 FA 신청 선수가 나온 구단이다. A등급 외야수 김민혁과 배정대, B등급 투수 한승혁과 김민수, 내야수 오윤석, C등급 내야수 김상수까지 총 6명이 FA 권리를 행사했다. 지난달 17일 FA 시장이 열린 지 27일 만에 김상수"
+        },
+        {
+          "title": "‘청라 아크원 푸르지오’ 오피스텔 전 타입 청약 마감…14일부터 선착순 계약",
+          "url": "https://isplus.com/article/view/isp202612140106",
+          "published": "2026-12-14",
+          "summary": "-987실 모집에 2,977건 접수, 평균 3.02대 1&hellip;12~13일 정당계약 진행-전용 105~136㎡ 중대형 구성&hellip;청약통장&middot;거주지역 제한 없이 선착순 계약 대우건설이 인천 청라국제업무단지 M5블록에 공급하는 &lsquo;청라 아크원 푸르지오&rsquo; 오피스텔이 전 타입 청약을 마감하고 14일부터 선착순 계약에 들어간다.대우건설에 따르면 지난 7일 진행된 청약에서 987실 모집에 총 2,977건이 접수돼 평균 3.02대 1의 경쟁률을 기록했다. 정당계약은 12일부터 13일까지 진행되며 이후 14일부터 선착순 계약을 진행한다.선착순 계약에는 기존 청약 신청 여부와 관계없이 참여할 수 있으며 청약통장이나 거주지역 제한도 없다. 인천 서해구는 투기과열지구나 조정대상지역에"
+        },
+        {
+          "title": "‘JYP 신인 보이그룹’ 오브더블루, 내년 1월 11일 정식 데뷔…전곡 자작곡 수록",
+          "url": "https://isplus.com/article/view/isp202612140105",
+          "published": "2026-12-14",
+          "summary": "JYP엔터테인먼트(이하 JYP)의 신인 4인조 보이그룹 오브더블루가 전곡 직접 작업한 데뷔 앨범으로 내년 1월 가요계에 출사표를 던진다.14일 JYP 아티스트 본부 스쿼드에 따르면 오브더블루는 내년 1월 11일 오후 6시 첫 번째 미니앨범 &lsquo;아웃 오브 더 블루&rsquo;와 대표곡 &lsquo;100번 바이&rsquo;를 발매하고 정식 데뷔한다. 스쿼드가 걸그룹 엔믹스 이후 약 5년 만에 선보이는 신인 그룹이다.전날 공식 사회관계망서비스(SNS)를 통해 공개된 수록곡 목록에 따르면 이번 앨범에는 대표곡 &lsquo;100번 바이&rsquo;를 비롯해 &lsquo;오브더블루 엠피쓰리&rsquo;, &lsquo;풍선인간&rsquo;, &lsquo;돈 폴겟 스위트&rsquo;, &lsquo;엄지타워&r"
+        },
+        {
+          "title": "‘54세’ 김지수, “포토샵 힘을 빌려야…나이 먹는 게 보여” (‘솔로라서2’)",
+          "url": "https://isplus.com/article/view/isp202612140103",
+          "published": "2026-12-14",
+          "summary": "배우 김지수가 나이 듦에 대한 속상함을 유쾌하게 고백한다. 14일 방송되는 SBS Plus&middot;E채널 &lsquo;솔로라서2&rsquo; 2회에서는 MC 신동엽-조윤희와 &lsquo;솔로 언니&rsquo; 클라라-남유정, &lsquo;스페셜 MC&rsquo; 이이경이 스튜디오에 자리한 가운데, &lsquo;36년 차 배우&rsquo; 김지수가 프라하와 서울을 오가며 &lsquo;여행사 CEO&rsquo;로 살고 있는 일상을 공개한다.이날 방송에서 김지수는 체코 프라하의 집에서 영상 통화로 스튜디오와 인사를 나눈다. 외국에서 사업을 시작하게 된 계기에 대해 그는 &ldquo;드라마 촬영을 마친 뒤 프라하에 여행을 왔다가 이 도시가 너무 좋아졌다. 프라하에서 오래 지내고 싶은데, 놀면서 지낼 수는 없으"
+        },
+        {
+          "title": "잭슨, 건강 문제로 공연 당일 취소에 “진심으로 죄송”…티켓값 환불·항공숙박료 피해도 지원",
+          "url": "https://isplus.com/article/view/isp202612140096",
+          "published": "2026-12-14",
+          "summary": "건강 문제로 공연을 당일 취소한 그룹 갓세븐 잭슨이 팬들에게 사과했다.잭슨은 14일 자신의 SNS에 &ldquo;청두에 와주신 분들께 감사드린다. 첫째 날 여러분과 함께한 시간은 정말 좋았다. 제가 전한 이야기에 여러분도 공감할 수 있기를 바란다. 모두를 사랑한다&rdquo;고 적었다. 둘째 날 공연을 취소한 것에 대해서는 고개를 숙였다. 잭슨은 &ldquo;티켓을 사고, 시간을 내고, 준비를 하고, 공연장까지 찾아와 주셨지만 결국 공연을 보지 못한 채 집으로 돌아가야 했다. 여러분이 들인 시간과 노력을 헛되게 만든 점 진심으로 죄송하다&rdquo;고 사과했다.잭슨은 당초 지난 12일 청두 우량예 문화 체육센터 종합체육관에서 월드투어 &lsquo;매직맨 2&rsquo; 공연을 진행할 예정이었으나 건강상의 이"
+        },
+        {
+          "title": "골망 흔든 김민수, 골대 때린 이강인…두 유럽파 공격포인트 희비",
+          "url": "https://isplus.com/article/view/isp202612140101",
+          "published": "2026-12-14",
+          "summary": "공격포인트가 터지자 존재감도 커졌다. 김민수(20&middot;레인저스)는 최근 득점과 도움을 잇달아 쌓으며 팀의 우승까지 이끌었다. 반면 이강인(25&middot;아틀레티코 마드리드)은 번뜩이는 장면을 만들어도 좀처럼 공격포인트로 연결하지 못하고 있다.김민수는 14일(한국시간) 스코틀랜드 글래스고 햄던 파크에서 열린 하이버니언과의 2026~27 스코틀랜드 리그컵 결승에서 1골 1도움을 기록하며 레인저스의 3-1 승리를 이끌었다. 전반 9분 제디 가사마의 선제골을 도운 데 이어 후반 27분에는 직접 결승골을 터뜨렸다. 김민수는 2022년 유럽 무대 진출 이래 첫 우승 트로피를 들어 올렸다.김민수의 상승세는 최근 들어 더욱 뚜렷해졌다. 경기력에 비해 공격포인트가 뒷받침되지 않는다는 아쉬움이 있었지만, 지난달 "
+        },
+        {
+          "title": "시메오네 감독도 “걱정스럽다”…이강인 “더 좋은 시기 올 것이라 믿는다” 반등 다짐",
+          "url": "https://isplus.com/article/view/isp202612140093",
+          "published": "2026-12-14",
+          "summary": "국가대표 미드필더 이강인(25&middot;아틀레티코 마드리드)이 홈구장 메트로폴리타노에서 열린 발렌시아 CF와의 경기에서 무승부에 그친 뒤 짙은 아쉬움을 숨기지 않으면서도 반등 의지를 다졌다. 홈 팬들 앞에서 승리를 챙기지 못하고 또다시 승점을 놓친 결과에 실망감을 드러냈지만, 실수 분석과 강점 유지를 통해 경기력을 끌어올려야 한다는 냉철한 진단이다. 14일(한국시간) 스페인 매체 문도 데포르티보에 따르면 이강인은 전날(13일) 발렌시아와의 2026~27 라리가 17라운드 홈경기를 마치고 \"홈에서 승리를 거두지 못해 정말 속상하다. 하지만 다음 경기를 바라봐야 한다고 생각한다. 발전하기 위해 우리가 무엇을 잘못했는지 돌아보고, 잘한 점들은 계속 더 발전시켜 나가야 한다. 더 좋은 시기가 올 것이라 믿는다\""
+        },
+        {
+          "title": "K리그2 전남, 제19대 사령탑에 ‘브라질 승격 전문가’ 주니오르 호샤 선임…사무국장제 폐지 등 프런트 대수술",
+          "url": "https://isplus.com/article/view/isp202612140100",
+          "published": "2026-12-14",
+          "summary": "프로축구 K리그2 전남 드래곤즈가 제19대 사령탑으로 브라질 출신 주니오르 호샤(45&middot;등록명 호샤) 감독을 선임하고, 프런트 조직까지 전면 개편하며 2027시즌 재도약에 나선다.전남은 14일 호샤 감독 선임과 함께 기존 사무국장 제도를 폐지하고 실무 중심의 팀&middot;파트 책임 체제로 전환하는 조직혁신안을 발표했다. 최근 수년간 반복된 성적 부진의 고리를 끊고 선수단과 구단 운영 전반의 체질을 바꾸겠다는 구상이다.1981년생인 호샤 감독은 2012년 만 31세의 젊은 나이로 브라질 루베르덴시에서 프로 지휘봉을 잡았다. 이후 산타크루스, CRB, 바라-SC, 이피랑가, 피게이렌시, 인터 지 리메이라, 구아라니, 페호비아리아, 카시아스, 파이산두 등 브라질 다수 구단을 이끌며 풍부한 현장 경험"
+        },
+        {
+          "title": "‘너의 그라운드’ 작가 “한효주♥공명의 로맨스 핵심은 ‘믿음’… 설렘+긴장감 동시에”",
+          "url": "https://isplus.com/article/view/isp202612140097",
+          "published": "2026-12-14",
+          "summary": "배우 한효주와 공명이 서로를 향한 믿음을 바탕으로 새로운 로맨스를 그린다.MBC 새 금토드라마 &lsquo;너의 그라운드&rsquo;의 황해연 작가가 14일 작품의 탄생 비화부터 캐릭터에 담긴 메시지, 첫 방송을 앞둔 소감까지 전했다.오는 25일 첫 방송되는 &lsquo;너의 그라운드&rsquo;는 단 한 번의 좌절로 멈춰버린 야구선수 강해환(공명)이 변호사 출신 에이전트 서희승(한효주)을 만나 다시 꿈을 향해 나아가는 그라운드 힐링 로맨스다. 황해연 작가는 스스로를 &lsquo;베이징 뉴비&rsquo; 출신 야구팬이라고 소개하며 어느덧 20년 가까이 야구를 지켜봤다고 밝혔다. 처음에는 경기 자체에 관심을 가졌지만, 시간이 흐르면서 그라운드 밖에서 경기를 위해 움직이는 사람들의 이야기에 주목하게 됐다는 설명"
+        },
+        {
+          "title": "비시즌도 야구팬은 좋겠다…‘런닝맨’vs‘1박 2일’ 맞대결→김우빈·공명·김래원 릴레이 [왓IS]",
+          "url": "https://isplus.com/article/view/isp202612140095",
+          "published": "2026-12-14",
+          "summary": "프로야구 정규시즌은 끝났지만 방송가가 야구 콘텐츠로 연말연시를 물들인다.14일 일간스포츠 취재에 따르면 SBS 예능 &lsquo;런닝맨&rsquo; 측은 메이저리거 출신 류현진과 이대호가 출연하는 야구 특집을 이날 촬영했다. 국내 프로야구계를 넘어 월드클래스인 류현진과 이대호가 신인이 되고, &lsquo;런닝맨&rsquo; 멤버 유재석, 지석진, 김종국, 하하, 송지효, 양세찬, 지예은이 이들을 영입하기 위해 대결하는 콘셉트로 꾸며진 것으로 알려졌다. 이는 2020년 연말 류현진이 김광현과 함께 출연해 화제를 모았던 &lsquo;신인 드래프트편&rsquo;과도 비슷한 구성으로 &lsquo;런닝맨&rsquo; 팬들에게도 익숙한 재미를 보장한다.이에 앞서 KBS 예능 &lsquo;1박 2일 시즌4&rsquo;("
+        },
+        {
+          "title": "가상 걸그룹 이터니티, 오늘(14일) 새 미니앨범 ‘프롬 제로’ 발매",
+          "url": "https://isplus.com/article/view/isp202612140094",
+          "published": "2026-12-14",
+          "summary": "가상 K팝 걸그룹 이터니티가 인간 가창과 인공지능 기술을 결합한 새 미니앨범으로 돌아온다.소속사 펄스나인에 따르면 이터니티는 14일 정오 미니앨범 &lsquo;프롬 제로&rsquo;를 국내 음원 사이트에 발매하고, 공식 유튜브 채널을 통해 대표곡 &lsquo;영에서&rsquo; 뮤직비디오를 공개했다. 이번 앨범에는 한국어 곡 &lsquo;영에서&rsquo;와 &lsquo;영에서 2026 에디션&rsquo;, 지난달 선공개한 영어 원곡 &lsquo;크레퍼스큘 신드롬&rsquo;까지 총 세 곡이 실렸다.대표곡 &lsquo;영에서&rsquo;는 이름 없는 존재가 누군가의 부름을 듣고 &lsquo;우리&rsquo;가 되는 이야기를 담았으며, 뮤직비디오는 한 폭의 한국화에서 영감을 받은 몽환적인 영상미로 구현됐다.이"
+        },
+        {
+          "title": "한수아, 생일에 축하 대신 악플 세례…카리나와 찍은 사진 지웠다 [왓IS]",
+          "url": "https://isplus.com/article/view/isp202612140092",
+          "published": "2026-12-14",
+          "summary": "배우 한수아가 그룹 에스파 카리나와 함께 찍은 생일 사진을 공개했다가 또다시 악플 세례를 받았다.한수아는 지난 13일 사회관계망서비스(SNS)에 &ldquo;맨날 맨날 생일이었으면 좋겠다&rdquo;는 글과 함께 여러 장의 사진을 게재했다. 전날 생일을 맞은 한수아는 케이크를 앞에 두고 찍은 사진 등 생일을 보낸 일상을 공개했다. 절친한 친구인 카리나와 함께 케이크를 들고 포즈를 취한 사진도 포함됐다.그러나 일부 누리꾼들의 악성 댓글이 이어지자 한수아는 카리나와 찍은 사진을 삭제했다. 14일 현재 해당 게시물은 그대로 남아 있지만 카리나와 함께한 사진은 찾아볼 수 없다. 댓글창 역시 닫힌 상태다.한수아가 카리나와의 친분을 공개한 뒤 악성 댓글에 시달린 것은 이번이 처음이 아니다.앞서 지난달 10일 공개된 유"
+        },
+        {
+          "title": "우지원, 첫째 딸은 미코 진·둘째는 한예종 합격... 딸 농사 제대로 지었네 [IS하이컷]",
+          "url": "https://isplus.com/article/view/isp202612140091",
+          "published": "2026-12-14",
+          "summary": "농구선수 출신 우지원이 둘째 딸의 한국예술종합학교 무용원 합격 소식을 전하며 기쁨을 드러냈다.우지원은 14일 둘째 딸 우나윤 양의 한국예술종합학교 무용원 합격 소식을 알렸다. 그는 &ldquo;12년이라는 긴 시간 동안 오직 발레와 현대무용이라는 꿈 하나만 바라보며 묵묵히, 그리고 쉼 없이 달려온 너의 모든 순간을 아빠는 기억한다&rdquo;고 밝혔다.이어 &ldquo;남들보다 일찍 일어나고 늦게까지 땀 흘리며 스스로와 싸워온 시간들이 얼마나 고되고 치열했을지 알기에, 이 합격 통지서가 더욱 값지고 눈물겹다&rdquo;며 &ldquo;한예종이라는 더 넓은 무대 위에서 네가 가진 열정과 예술혼을 마음껏 펼치길 아빠가 언제나 응원할게&rdquo;라고 애정을 전했다.이와 함께 우나윤 양의 합격 통지서와 스튜디오에"
+        },
+        {
+          "title": "강유정 前청와대 수석대변인, 李 정부 두번째 문체부 장관 됐다",
+          "url": "https://isplus.com/article/view/isp202612140090",
+          "published": "2026-12-14",
+          "summary": "강유정 전 청와대 수석대변인이 이재명 정부의 두 번째 문화체육관광부 장관이 됐다. 이재명 대통령은 미국 순방 중인 14일 강 후보자에 대한 임명안을 재가했다. 국회 상임위원회에서 인사청문경과보고서가 채택된 지 4시간여만이다. 보고서에는 문학&middot;영화평론가 및 교수로서의 경험, 대통령 대변인으로 활동하며 쌓은 경험이 장관 직무 수행에 적합하다는 내용이 담겼다. 전임 장관인 최휘영 문체부 장관의 뒤를 이어 현 정부의 두 번째 문체부 장관으로 임명된 강 장관은 15일 오전 문체부 청사에서 취임식을 열고 임기에 돌입한다. 강 장관은 1975년생으로 한영외국어고등학교 독일어과와 고려대학교 국어교육과를 졸업하고, 동 대학원에서 국어국문학 박사 학위를 취득했다. 2005년에는 동아일보 영화평론 부문과 조선일보&"
+        },
+        {
+          "title": "[영상] 리센느, '등장만으로 공항이 들썩'...대세다운 뜨거운 존재감",
+          "url": "https://isplus.com/article/view/isp202612140089",
+          "published": "2026-12-14",
+          "summary": "그룹 리센느가 14일 오후 &lsquo;2026 뮤직뱅크 글로벌 페스티벌 인 재팬'을 마치고 김포국제공항을 통해 입국하고 있다. 정다이 기자 diana23@edaily.co.kr /2026.12.14"
+        },
+        {
+          "title": "[영상] 스트레이 키즈, ‘다 가려도 아이돌 포스는 못 숨겨’…압도적인 존재감",
+          "url": "https://isplus.com/article/view/isp202612140088",
+          "published": "2026-12-14",
+          "summary": "그룹 스트레이 키즈가 14일 오후 해외 일정을 마치고 김포국제 공항을 통해 일본에서 입국했다. 정다이 기자 diana23@edaily.co.kr /2026.12.14"
+        },
+        {
+          "title": "[영상] 있지, '미모는 감출 수 없어'…꾸안꾸 패션에서도 빛나는 미모",
+          "url": "https://isplus.com/article/view/isp202612140087",
+          "published": "2026-12-14",
+          "summary": "그룹 있지가 14일 오후 &lsquo;2026 뮤직뱅크 글로벌 페스티벌 인 재팬'을 마치고 김포국제공항을 통해 입국하고 있다. 정다이 기자 diana23@edaily.co.kr /2026.12.14"
+        }
+      ]
+    },
+    "yt_waterbomb": {
+      "label": "워터밤 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_pentaport": {
+      "label": "펜타포트 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_gmf": {
+      "label": "GMF 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_mintpaper": {
+      "label": "민트페이퍼",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_busanrock": {
+      "label": "부산국제록페스티벌",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    }
+  },
+  "titles": {
+    "izm": {
+      "label": "IZM",
+      "track": "T2-발견",
+      "total": 12,
+      "new": []
+    },
+    "indistreet": {
+      "label": "인디스트릿",
+      "track": "T2-선점",
+      "total": 40,
+      "new": [
+        "Today SPECTRUM 12월 14일 (월) 오후 7:00 아지토 라이브 홀 코브 유희 리너 + 3",
+        "Today Color It! Ep. Christmas 12월 14일 (월) 오후 7:30 언플러그드 라운지 체츠베리 페이퍼라이프 일갓",
+        "Today SMOOTH GROOVES: AOR & YACHT ROCK SPECIAL 12월 14일 (월) 오후 8:00 펫사운즈",
+        "19:00 SPECTRUM 아지토 라이브 홀 공연",
+        "19:30 Color It! Ep. Christmas 언플러그드 라운지 곧 시작",
+        "20:00 SMOOTH GROOVES: AOR & YACHT ROCK SPECIAL 펫사운즈 곧 시작",
+        "D-1 HIP$TAR VOL.20 12월 15일 (화) 오후 7:00 아지토 라이브 홀 UNTAIN ARTOiS.(아르투아) 재영아이 + 16",
+        "D-1 강허달림 소극장 콘서트: 강허달림, 한 달 (12/15) 12월 15일 (화) 오후 8:00 옵신 스페이스 강허달림",
+        "D-2 싱어송라이터의 밤 (12/16) 12월 16일 (수) 오후 6:00 Club 빵 다소다 뮤지카 윤덕 + 2",
+        "D-2 AZITO PLAY, 데코라 12월 16일 (수) 오후 7:00 아지토 라이브 홀 로그시테 카디널 멧차파티 + 2",
+        "D-2 BOUND RUSH vol.7 12월 16일 (수) 오후 7:10 프리즘홀 BE++ER!! solanin 루시드림",
+        "D-2 이승환 콘서트: Back To Basics (12/16) 12월 16일 (수) 오후 7:30 NOL 씨어터 합정 이승환",
+        "D-2 아시안 팝 스테이지 vol.2 12월 16일 (수) 오후 7:30 무신사개러지 이디오테잎 pasocom music club AZIKAZIN MAGIC WORLD",
+        "D-2 CLUB FREEBIRD LIVE 12월 16일 (수) 오후 7:30 클럽 프리버드 디스맨즈 오피아 소여 + 1",
+        "모든 셋리스트 보기",
+        "SETLIST 10곡 이디어츠 코스모스X루비 Saturday Night Live 1 지금 여기! 2 1억년의 기다림(Remastered) 3 아주 작은 …외 7곡 2026년 12월 12일 코스모스루비",
+        "SETLIST 8곡 이디어츠 2026 라라라온 - 11월 20일 1 지금 여기! 2 1억년의 기다림(Remastered) 3 메아리 …외 5곡 2026년 11월 20일 남온"
+      ]
+    },
+    "ebs_space": {
+      "label": "EBS 스페이스 공감",
+      "track": "T2-발견",
+      "total": 40,
+      "new": []
+    }
+  },
+  "failures": [
+    {
+      "key": "reddit_indieheads",
+      "kind": "rss",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "reddit_hiphopheads",
+      "kind": "rss",
+      "error": "HTTP 429"
+    },
+    {
+      "key": "khan_music",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "khan_ent",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphople",
+      "kind": "titles",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphopplaya",
+      "kind": "titles",
+      "error": "HTTP 429"
+    },
+    {
+      "key": "eyesmag",
+      "kind": "titles",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "glowupmag",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "weiv",
+      "kind": "titles",
+      "error": "fetch failed"
+    },
+    {
+      "key": "visla",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "rhythmer",
+      "kind": "titles",
+      "error": "fetch failed"
+    }
+  ]
+}
