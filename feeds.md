@@ -1,11 +1,11 @@
-# PLOT 피드 수집 — 2026-12-14
+# PLOT 피드 수집 — 2026-12-16
 
 > GitHub Actions가 수집. 브리프는 이 파일을 읽는다(RSS 직접 페치 불가 우회).
 > 트랙 표기는 `셀렉션-기준-정본.md` 의 T1/T2 슬롯과 대응한다.
 
 ## ⚠️ 수집 실패 11건
 - `reddit_indieheads` (rss) — HTTP 404
-- `reddit_hiphopheads` (rss) — HTTP 429
+- `reddit_hiphopheads` (rss) — HTTP 404
 - `khan_music` (rss) — HTTP 403
 - `khan_ent` (rss) — HTTP 403
 - `hiphople` (titles) — HTTP 403
@@ -18,27 +18,27 @@
 
 ## 국내 매체 신규 (제목 diff)
 
-### IZM · T2-발견 — 신규 0 / 전체 12
-_전일 대비 신규 없음_
+### IZM · T2-발견 — 신규 1 / 전체 12
+- I Spy 엔시티 위시 (NCT WISH) by 박시훈
 
 ### 인디스트릿 · T2-선점 — 신규 17 / 전체 40
-- Today SPECTRUM 12월 14일 (월) 오후 7:00 아지토 라이브 홀 코브 유희 리너 + 3
-- Today Color It! Ep. Christmas 12월 14일 (월) 오후 7:30 언플러그드 라운지 체츠베리 페이퍼라이프 일갓
-- Today SMOOTH GROOVES: AOR & YACHT ROCK SPECIAL 12월 14일 (월) 오후 8:00 펫사운즈
-- 19:00 SPECTRUM 아지토 라이브 홀 공연
-- 19:30 Color It! Ep. Christmas 언플러그드 라운지 곧 시작
-- 20:00 SMOOTH GROOVES: AOR & YACHT ROCK SPECIAL 펫사운즈 곧 시작
-- D-1 HIP$TAR VOL.20 12월 15일 (화) 오후 7:00 아지토 라이브 홀 UNTAIN ARTOiS.(아르투아) 재영아이 + 16
-- D-1 강허달림 소극장 콘서트: 강허달림, 한 달 (12/15) 12월 15일 (화) 오후 8:00 옵신 스페이스 강허달림
-- D-2 싱어송라이터의 밤 (12/16) 12월 16일 (수) 오후 6:00 Club 빵 다소다 뮤지카 윤덕 + 2
-- D-2 AZITO PLAY, 데코라 12월 16일 (수) 오후 7:00 아지토 라이브 홀 로그시테 카디널 멧차파티 + 2
-- D-2 BOUND RUSH vol.7 12월 16일 (수) 오후 7:10 프리즘홀 BE++ER!! solanin 루시드림
-- D-2 이승환 콘서트: Back To Basics (12/16) 12월 16일 (수) 오후 7:30 NOL 씨어터 합정 이승환
-- D-2 아시안 팝 스테이지 vol.2 12월 16일 (수) 오후 7:30 무신사개러지 이디오테잎 pasocom music club AZIKAZIN MAGIC WORLD
-- D-2 CLUB FREEBIRD LIVE 12월 16일 (수) 오후 7:30 클럽 프리버드 디스맨즈 오피아 소여 + 1
-- 모든 셋리스트 보기
-- SETLIST 10곡 이디어츠 코스모스X루비 Saturday Night Live 1 지금 여기! 2 1억년의 기다림(Remastered) 3 아주 작은 …외 7곡 2026년 12월 12일 코스모스루비
-- SETLIST 8곡 이디어츠 2026 라라라온 - 11월 20일 1 지금 여기! 2 1억년의 기다림(Remastered) 3 메아리 …외 5곡 2026년 11월 20일 남온
+- Today 싱어송라이터의 밤 (12/16) 12월 16일 (수) 오후 6:00 Club 빵 다소다 뮤지카 윤덕 + 2
+- Today AZITO PLAY, 데코라 12월 16일 (수) 오후 7:00 아지토 라이브 홀 로그시테 카디널 멧차파티 + 2
+- Today BOUND RUSH vol.7 12월 16일 (수) 오후 7:10 프리즘홀 BE++ER!! solanin 루시드림
+- Today 이승환 콘서트: Back To Basics (12/16) 12월 16일 (수) 오후 7:30 NOL 씨어터 합정 이승환
+- Today 아시안 팝 스테이지 vol.2 12월 16일 (수) 오후 7:30 무신사개러지 이디오테잎 pasocom music club AZIKAZIN MAGIC WORLD
+- Today CLUB FREEBIRD LIVE 12월 16일 (수) 오후 7:30 클럽 프리버드 디스맨즈 오피아 소여 + 1
+- Today 먼데이프로젝트 IN 라이브클럽 : WE ARE ALIVE - Siho 단독 콘서트 12월 16일 (수) 오후 8:00 공상온도 Siho WE ARE ALIVE
+- Today 스키틀즈 단독 콘서트 <소음대피소> 12월 16일 (수) 오후 8:00 베이비돌 스키틀즈
+- 18:00 싱어송라이터의 밤 (12/16) Club 빵 공연
+- 19:00 AZITO PLAY, 데코라 아지토 라이브 홀 공연
+- 19:10 BOUND RUSH vol.7 프리즘홀 공연
+- 19:30 이승환 콘서트: Back To Basics (12/16) NOL 씨어터 합정 공연
+- 19:30 아시안 팝 스테이지 vol.2 무신사개러지 공연
+- D-1 IT.SIDE MUSIC 'CHALLENGER'S QUARTET' 12월 17일 (목) 오후 6:00 심심(XIMXIM)
+- D-1 밴드 천국 12월 17일 (목) 오후 6:00 Club 빵 프림 핀치노트 허두시 + 1
+- D-1 Light ON x Thirsty Thursday (12/17) 12월 17일 (목) 오후 7:00 우무지 DAN BLUE WHAILL Aeil + 1
+- D-1 <2026 부산히든트랙> in Seoul 12월 17일 (목) 오후 7:00 KT&G 상상마당 홍대 라이브홀 ddbb 미미크리엑스 야자수 + 1
 
 ### EBS 스페이스 공감 · T2-발견 — 신규 0 / 전체 40
 _전일 대비 신규 없음_
@@ -64,7 +64,13 @@ _최근 3일 내 항목 없음_
 
 ### T2-발견
 
-**Pitchfork 리뷰** (6건)
+**Pitchfork 리뷰** (8건)
+- 2026-12-15 · [In Waves (Original Soundtrack)](https://pitchfork.com/reviews/albums/oklou-rob-in-waves-original-soundtrack/)
+  · The French pop musicians collaborate on a soft and empathetic score for the new animated film, a heartbreaking surfers’ love story based on illustrator AJ Dungo’s memoir.
+- 2026-12-15 · [The Great Ecstasy of Woodcarver Steiner (Original Score & Variations)](https://pitchfork.com/reviews/albums/popol-vuh-the-great-ecstasy-of-woodcarver-steiner-original-score-and-variations/)
+  · Remixes from ML Buch, james k, and Lorenzo Senni round out a handful of atmospheric soundtrack cues that krautrockers Popol Vuh contributed to Werner Herzog’s 1974 film about ski f
+- 2026-12-15 · [Win Win](https://pitchfork.com/reviews/albums/fenne-lily-win-win/)
+  · The singer-songwriter’s fourth album showcases polite-sounding breakup songs. Its best moments puncture the overwhelmingly placid mood with astute lyrical jabs.
 - 2026-12-14 · [Able Baker](https://pitchfork.com/reviews/albums/able-baker-able-baker/)
   · The Midwest band’s debut full-length is one of the year’s best rock albums, spilling over with hooks, harmonies, and feelings that can’t be faked.
 - 2026-12-14 · [CITIZEN’S ARREST](https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/)
@@ -75,30 +81,76 @@ _최근 3일 내 항목 없음_
   · The former Battles frontman fuses classical composition with mind-bending sound design on an album of unruly laboratory experiments itching to escape containment.
 - 2026-12-13 · [Ralf & Florian](https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/)
   · Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the auspicious 1973 album that
-- 2026-12-12 · [Firewater (30th Anniversary Edition)](https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/)
-  · Full of dazzling guitarwork and murky barfly narratives, the Montana band’s fourth album was the peak of a career-long exploration of indie rock sensibilities and old-school rock’n
 
-**Bandcamp Daily** (0건)
-_최근 3일 내 항목 없음_
+**Bandcamp Daily** (2건)
+- 2026-12-14 · [The Best Punk Music of 2026](https://daily.bandcamp.com/best-of-2026/the-best-punk-music-of-2026)
+  · Breaking down the most crucial punk albums and EPs released in 2026. Read full story on the Bandcamp Daily .
+- 2026-12-14 · [The Best Jazz of 2026](https://daily.bandcamp.com/best-of-2026/the-best-jazz-of-2026)
+  · Our guide to the year’s crucial jazz LPs. Read full story on the Bandcamp Daily .
 
-**Stereogum** (4건)
-- 2026-12-13 · [Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim](https://stereogum.com/2539636/azealia-banks-nyc-concert-postponed-over-comments-about-subway-attack-victim/news/)
-  · The post Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim appeared first on Stereogum .
-- 2026-12-13 · [Killers Guitarist’s Wife And Baby Escape Armed Intruders, Weeks After His Major Stroke](https://stereogum.com/2539571/killers-guitarists-wife-and-baby-escape-armed-intruders-weeks-after-his-major-stroke/news/)
-  · The post Killers Guitarist’s Wife And Baby Escape Armed Intruders, Weeks After His Major Stroke appeared first on Stereogum .
-- 2026-12-13 · [SNL: Slayyyter Attempts Cleaned-Up “Crank” Lyrics, Mick Jagger Plays Jesus’ Grandma](https://stereogum.com/2539553/snl-slayyyter-attempts-cleaned-up-crank-lyrics-mick-jagger-plays-jesus-grandma/news/)
-  · The post <em>SNL</em>: Slayyyter Attempts Cleaned-Up “Crank” Lyrics, Mick Jagger Plays Jesus’ Grandma appeared first on Stereogum .
-- 2026-12-13 · [Bruce Springsteen, Mick Jagger, Michael Stipe, Trey Anastasio, & More Play NYC Club Show With Chad Smith & Andrew Watt](https://stereogum.com/2539483/bruce-springsteen-mick-jagger-michael-stipe-trey-anastasio-more-play-nyc-club-show-with-chad-smith-andrew-watt/news/)
-  · The post Bruce Springsteen, Mick Jagger, Michael Stipe, Trey Anastasio, & More Play NYC Club Show With Chad Smith & Andrew Watt appeared first on Stereogum .
+**Stereogum** (23건)
+- 2026-12-15 · [Allison Lorenzen Announces New Album Vessyl: Hear “Half Life”](https://stereogum.com/2541601/allison-lorenzen-announces-new-album-vessyl-hear-half-life/music/)
+  · The post Allison Lorenzen Announces New Album <em>Vessyl</em>: Hear “Half Life” appeared first on Stereogum .
+- 2026-12-15 · [My Wonderful Boyfriend – “White Flag” (Dido Cover)](https://stereogum.com/2541594/my-wonderful-boyfriend-white-flag-dido-cover/music/)
+  · The post My Wonderful Boyfriend – “White Flag” (Dido Cover) appeared first on Stereogum .
+- 2026-12-15 · [Sophia Stel – “Mistletoe” (Justin Bieber Cover)](https://stereogum.com/2541590/sophia-stel-mistletoe-justin-bieber-cover/music/)
+  · The post Sophia Stel – “Mistletoe” (Justin Bieber Cover) appeared first on Stereogum .
+- 2026-12-15 · [Awning – “Play Dumb”](https://stereogum.com/2540877/awning-play-dumb/music/)
+  · The post Awning – “Play Dumb” appeared first on Stereogum .
+- 2026-12-15 · [The 10 Best Country Albums Of 2026](https://stereogum.com/2536594/the-10-best-country-albums-of-2026/lists/year-in-review/2026-in-review/)
+  · The post The 10 Best Country Albums Of 2026 appeared first on Stereogum .
+- 2026-12-14 · [Frankie Cosmos Helps Oobah Butler Scam The Music Industry](https://stereogum.com/2540751/frankie-cosmos-helps-oobah-butler-scam-the-music-industry/news/)
+  · The post Frankie Cosmos Helps Oobah Butler Scam The Music Industry appeared first on Stereogum .
+- 2026-12-14 · [Iceage’s Elias Rønnenfelt Covers “Fairytale Of New York” On Danish TV](https://stereogum.com/2540884/iceages-elias-ronnenfelt-covers-fairytale-of-new-york-on-danish-tv/news/)
+  · The post Iceage’s Elias Rønnenfelt Covers “Fairytale Of New York” On Danish TV appeared first on Stereogum .
+- 2026-12-14 · [Parquet Courts Announce First Show Since 2022](https://stereogum.com/2540869/parquet-courts-announce-first-show-since-2022/news/)
+  · The post Parquet Courts Announce First Show Since 2022 appeared first on Stereogum .
+- 2026-12-14 · [Dutch Uncles – “Chosen”](https://stereogum.com/2540865/dutch-uncles-chosen/music/)
+  · The post Dutch Uncles – “Chosen” appeared first on Stereogum .
+- 2026-12-14 · [Journey Drummer Deen Castronovo Dead At 62](https://stereogum.com/2540735/journey-drummer-deen-castronovo-dead-at-62/news/)
+  · The post Journey Drummer Deen Castronovo Dead At 62 appeared first on Stereogum .
+- 2026-12-14 · [Superdrag Split With Founding Drummer Don Coffey Jr.](https://stereogum.com/2540742/superdrag-split-with-founding-drummer-don-coffey-jr/news/)
+  · The post Superdrag Split With Founding Drummer Don Coffey Jr. appeared first on Stereogum .
+- 2026-12-14 · [Tracy Marander, Who Shot Nirvana’s Bleach Cover And Inspired “About A Girl,” Dead At 61](https://stereogum.com/2540729/tracy-marander-who-shot-nirvanas-bleach-cover-and-inspired-about-a-girl-dead-at-61/news/)
+  · The post Tracy Marander, Who Shot Nirvana’s <em>Bleach</em> Cover And Inspired “About A Girl,” Dead At 61 appeared first on Stereogum .
 
 ### T2-선점
 
-**Music Business Worldwide** (0건)
-_최근 3일 내 항목 없음_
+**Music Business Worldwide** (8건)
+- 2026-12-15 · [Virgin Music Group names Kuroneko founder Nicolas Pinault to lead its French operations, uniting FUGA, Integral, and Kuroneko](https://www.musicbusinessworldwide.com/virgin-music-group-names-kuroneko-founder-nicolas-pinault-to-lead-its-french-operations-uniting-fuga-integral-and-kuroneko/)
+  · Pinault, who started Kuroneko in 2015, will take up the General Manager role on January 1, seven months after VMG acquired his company. Source
+- 2026-12-15 · [Warner Music Group names 10 executives to lead its unified global sync division under Ron Broitman](https://www.musicbusinessworldwide.com/warner-music-group-names-10-executives-to-lead-its-unified-global-sync-division-under-ron-broitman/)
+  · The appointments follow WMG's October merger of its recorded music and publishing sync teams. Source
+- 2026-12-14 · [Gotye sues Doechii, UMG, and Top Dawg for at least $10 million over ‘Anxiety’ sample, claiming he has ‘not received a single dollar’](https://www.musicbusinessworldwide.com/gotye-sues-doechii-umg-and-top-dawg-for-at-least-10-million-over-anxiety-sample-claiming-he-has-not-received-a-single-dollar/)
+  · Capitol's clearance agency first contacted Gotye's label two days before "Anxiety" was released, according to the complaint, and no license was ever finalized. Source
+- 2026-12-14 · [Rancho Humilde asks judge to reverse Fuerza Regida’s ‘seven-year rule’ win, or let it appeal immediately](https://www.musicbusinessworldwide.com/rancho-humilde-asks-judge-to-reverse-fuerza-regidas-seven-year-rule-win-or-let-it-appeal-immediately/)
+  · Rancho also wants a court order stopping the band from taking music it has already recorded to another distributor while the case continues. Source
+- 2026-12-14 · [Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido](https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/)
+  · The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact. Source
+- 2026-12-14 · [HarbourView closes $300m+ securitization backed by film and TV assets – including Saw X and Expend4bles](https://www.musicbusinessworldwide.com/harbourview-closes-300m-securitization-backed-by-film-and-tv-assets-including-saw-x-and-expend4bles/)
+  · The collateral pool is valued at approximately $450 million and includes revenue participation interests in a 20-movie slate that HarbourView recently acquired. Source
+- 2026-12-14 · [UMG’s hospitality arm to unveil UMusic Hotel Tulum and ODEA beach club on December 15](https://www.musicbusinessworldwide.com/umgs-hospitality-arm-to-unveil-umusic-hotel-tulum-and-odea-beach-club-on-december-15/)
+  · The 52-room hotel and 800-capacity beach club will open to the public in late December. They were originally due in the first week of the month. Source
+- 2026-12-14 · [Warner Music hires Universal Music Greater China COO Vivian Xu to lead Warner Music China](https://www.musicbusinessworldwide.com/warner-music-hires-universal-music-greater-china-coo-vivian-xu-to-lead-warner-music-china/)
+  · Beijing-based Xu previously ran Sony's Columbia China label and will report to APAC President Lo Ting-Fai. Source
 
 ### T1
 
-**Pitchfork 뉴스** (3건)
+**Pitchfork 뉴스** (10건)
+- 2026-12-15 · [Alabama Shakes Line Up 2027 Tour](https://pitchfork.com/story/alabama-shakes-line-up-2027-tour/)
+  · Their jaunt across the American South comes with support from Riley Downing
+- 2026-12-15 · [Sophia Stel Covers Justin Bieber’s “Mistletoe”](https://pitchfork.com/story/sophia-stel-covers-justin-biebers-mistletoe/)
+  · Biebs’ reggae-infused Christmas classic gets a crying-in-the-club revamp from the electro-pop artist
+- 2026-12-15 · [Faye Wong Surprise Releases First Record in 23 Years](https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/)
+  · The Cantopop singer and Chungking Express star is back with a new EP
+- 2026-12-14 · [Oklou, MIKE, and More: This Week’s Pitchfork Selects Playlist](https://pitchfork.com/story/oklou-mike-and-more-this-weeks-pitchfork-selects-playlist/)
+  · Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat
+- 2026-12-14 · [Watch Elias Rønnenfelt Cover “Fairytale of New York”](https://pitchfork.com/story/watch-elias-ronnenfelt-cover-fairytale-of-new-york/)
+  · The Iceage frontman channeled Shane MacGowan on Danish national televition
+- 2026-12-14 · [Shygirl Lands First Film Score](https://pitchfork.com/story/shygirl-lands-first-film-score/)
+  · Peaches, from Hong Kong director Jenny Suen, co-stars Sophie Thatcher and Havana Rose Liu
+- 2026-12-14 · [Rosalía Announces Lux Concert Film](https://pitchfork.com/story/rosalia-announces-lux-concert-film/)
+  · Coming on Christmas Eve
 - 2026-12-13 · [Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82](https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/)
   · The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem
 - 2026-12-13 · [Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show](https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/)
@@ -106,122 +158,124 @@ _최근 3일 내 항목 없음_
 - 2026-12-13 · [Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live](https://pitchfork.com/story/watch-slayyyter-bring-crank-and-brand-new-chanels-to-saturday-night-live/)
   · In an episode that also featured Mick Jagger in drag as the Virgin Mary
 
-**Consequence** (11건)
-- 2026-12-13 · [Journey Drummer Deen Castronovo Dead at 62 After Collapsing at Private Event](https://consequence.net/2026/12/journey-drummer-deen-castronovo-dead-at-62/)
-  · Castronovo had recently announced his departure from Journey in order to focus on his health. Journey Drummer Deen Castronovo Dead at 62 After Collapsing at Private Event Alex Youn
-- 2026-12-13 · [Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82](https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies/)
-  · The singer and his band were highly influential and inspired Nirvana, The White Stripes, and many more. Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, D
-- 2026-12-13 · [Tracy Marander, Ex-Girlfriend of Kurt Cobain Who Took the Photograph on Nirvana’s Bleach, Dead at 61](https://consequence.net/2026/12/tracy-marander-dies/)
-  · Courtney Love called Marander the "unsung hero of Nirvana." Tracy Marander, Ex-Girlfriend of Kurt Cobain Who Took the Photograph on Nirvana’s Bleach, Dead at 61 Travis Bland
-- 2026-12-13 · [Mick Jagger Plays Jesus’ Grandmother on SNL](https://consequence.net/2026/12/mick-jagger-jesus-grandmother-snl/)
-  · The Rolling Stones frontman followed up a club show at Irving Plaza by hightailing it to 30 Rock for a surprise cameo on SNL. Mick Jagger Plays Jesus’ Grandmother on SNL Alex Young
-- 2026-12-13 · [Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show](https://consequence.net/2026/12/springsteen-mick-jagger-michael-stipe-patti-smith-played-a-tiny-nyc-club-show/)
-  · The rock legends teamed up for an all-star jam session at Irving Plaza, backed by Andrew Watt and Chad Smith. Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC
-- 2026-12-12 · [Rosie O’Donnell Moving Back to the United States](https://consequence.net/2026/12/rosie-odonnell-moving-back-to-the-united-states/)
-  · O'Donnell, who relocated to Ireland following Donald Trump's presidential reelection in 2024, says she is returning home to the United States. Rosie O’Donnell Moving Back to the Un
-- 2026-12-12 · [The Killers Guitarist Dave Keuning’s Home Burglarized, Wife and Child Flee](https://consequence.net/2026/12/dave-keuning-home-burglarized/)
-  · At least two intruders reportedly broke into Keuning's Brentwood home on Friday night. The Killers Guitarist Dave Keuning’s Home Burglarized, Wife and Child Flee Alex Young
-- 2026-12-12 · [Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey](https://consequence.net/2026/12/christopher-nolan-john-leguizamo-the-odyssey-puppies/)
-  · "I told Chris Nolan, 'I'm going to be the most hated character in the history of cinema, throwing these cute little puppies off a cliff to their death.'" Christopher Nolan Had John
-- 2026-12-12 · [Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74](https://consequence.net/2026/12/al-leong-hollywood-bad-guy-dead/)
-  · Beloved for his roles in Die Hard, Lethal Weapon, and Bill & Ted's Excellent Adventure. Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74 Alex Young
-- 2026-12-12 · [Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”](https://consequence.net/2026/12/carly-simon-parkinsons-health-update/)
-  · The singer-songwriter was diagnosed in 2022 but waited until July of this year to go public with her condition. Carly Simon Opens Up About Living with Parkinson’s Disease: “You and
-- 2026-12-12 · [Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef](https://consequence.net/2026/12/azealia-banks-chinese-chef-concert/)
-  · The rapper's show was removed from Sony Hall's calendar after nearly 30 New York City officials called for its cancellation. Azealia Banks’ NYC Concert Pulled Following Racist Rema
+**Consequence** (15건)
+- 2026-12-15 · [Get Last-Minute Christmas Deals on Music Instruments and Gear at Amazon](https://consequence.net/2026/12/last-minute-christmas-deals-music-instruments-gear-amazon/)
+  · Find sweet deals on guitars, drums, pedals, and accessories. Get Last-Minute Christmas Deals on Music Instruments and Gear at Amazon Langdon Hickman
+- 2026-12-15 · [Billy Joel Plays Classics During Rare Florida Stage Appearance](https://consequence.net/2026/12/billy-joel-plays-classics-rare-performance-florida/)
+  · The selections he played at Florida Atlantic University include "Uptown Girl," "Just the Way You Are," and "New York State of Mind." Billy Joel Plays Classics During Rare Florida S
+- 2026-12-15 · [Axl Rose Irked by Fan During Photo Op: “Don’t F**kin’ Do That S**t”](https://consequence.net/2026/12/axl-rose-fan-photo-op/)
+  · The rock legend had graciously stopped to pose with the fan before something set him off. Axl Rose Irked by Fan During Photo Op: “Don’t F**kin’ Do That S**t” Spencer Kaufman
+- 2026-12-15 · [Alabama Shakes Announce 2027 US Tour Dates](https://consequence.net/2026/12/alabama-shakes-2027-us-tour/)
+  · The eight-date tour takes place across the South in April and May. Alabama Shakes Announce 2027 US Tour Dates Paolo Ragusa
+- 2026-12-15 · [Wu-Tang Clan Make Good on Promise to Latin American Fans with Farewell Tour Dates](https://consequence.net/2026/12/wu-tang-clan-latin-america-farewell-dates/)
+  · The newly inducted Rock & Roll Hall of Famers will bring “The Final Chamber” to four Latin American countries in April 2027. Wu-Tang Clan Make Good on Promise to Latin American Fan
+- 2026-12-15 · [The Killers’ Dave Keuning Seeks Public’s Help in Identifying Armed Intruders Who Broke Into House](https://consequence.net/2026/12/the-killers-dave-keuning-seeks-publics-help-armed-intruders/)
+  · His wife, who jumped with the couple's baby from a second-floor balcony, broke both of her feet and fractured her knee. The Killers’ Dave Keuning Seeks Public’s Help in Identifying
+- 2026-12-14 · [Dionne Warwick Announces Retirement After 66 Years](https://consequence.net/2026/12/dionne-warwick-announces-retirement/)
+  · The legendary singer takes a bow after 66 years. Dionne Warwick Announces Retirement After 66 Years Alex Young
+- 2026-12-14 · [Save Up to 37% on LEGO Star Wars Sets Ahead of Christmas](https://consequence.net/2026/12/lego-star-wars-christmas-deals-2026/)
+  · Sets include Grogu with Hover Pram, R2-D2, and Millennium Falcon. Save Up to 37% on LEGO Star Wars Sets Ahead of Christmas Eddie Fu
+- 2026-12-14 · [Olivia Rodrigo at Golden 1 Center: Set Times, Opener & Last-Minute Ticket Options](https://consequence.net/2026/12/olivia-rodrigo-sacramento-golden-1-center-arena-ticket-deals-set-times-opener/)
+  · The pop star brings "The Unraveled Tour" to Sacramento for two sold-out shows on December 15th and 16th. Olivia Rodrigo at Golden 1 Center: Set Times, Opener & Last-Minute Ticket O
+- 2026-12-14 · [Select LEGO Pokémon Sets Are Up to 25% Off Ahead of Christmas](https://consequence.net/2026/12/select-pokemon-lego-sets-up-to-25-off-ahead-of-christmas/)
+  · Detailed sets for adults and interactive, SMART Play LEGO Pokémon sets are both on sale. Select LEGO Pokémon Sets Are Up to 25% Off Ahead of Christmas Jonah Krueger
+- 2026-12-14 · [The LEGO Fantastic Four H.E.R.B.I.E. Is on Sale for Its Lowest Price Ever, Just in Time for Avengers: Doomsday](https://consequence.net/2026/12/lego-fantastic-four-herbie-sale-lowest-price/)
+  · Get it now before the movie releases and you'll have it well before Christmas. The LEGO Fantastic Four H.E.R.B.I.E. Is on Sale for Its Lowest Price Ever, Just in Time for Avengers:
+- 2026-12-14 · [The B-52s’ Fred Schneider on Fruitcake, the Origins of Love Shack, and the Rock & Roll Hall of Fame: Podcast](https://consequence.net/2026/12/the-b-52s-fred-schneider-fruitcake-mesopotamia/)
+  · The new wave icon also discusses his frustrations with the band's archival releases and his plans for more solo music. The B-52s’ Fred Schneider on Fruitcake, the Origins of Love S
 
 **NME** (10건)
-- 2026-12-14 · [John Leguizamo had to throw real puppies off a cliff in ‘The Odyssey’](https://www.nme.com/news/film/john-leguizamo-the-odyssey-puppy-cliff-scene-argos-christopher-nolan-3978767)
-  · “I was not happy about that” The post John Leguizamo had to throw real puppies off a cliff in ‘The Odyssey’ appeared first on NME .
-- 2026-12-14 · [“The unsung hero of Nirvana”, ‘Bleach’ photographer and Kurt Cobain’s ex-girlfriend Tracy Marander dies, age 61](https://www.nme.com/news/music/nirvana-bleach-photographer-and-kurt-cobains-ex-tracy-marander-dies-age-61-3978763)
-  · Courtney Love said that she “gave Kurt a home and all the space in the world to make music”, and “believed in him before he believed in himself” The post “The unsung hero of Nirvan
-- 2026-12-14 · [No Na show us ‘Life On The Island’ in exclusive playlist to accompany The Cover](https://www.nme.com/news/music/no-na-nme-the-cover-playlist-life-on-the-island-3978738)
-  · The Indonesian girl group’s selections include tracks by FLO, Sabrina Carpenter, Tyla, Earth, Wind & Fire and more The post No Na show us ‘Life On The Island’ in exclusive playlist
-- 2026-12-14 · [No Na: a little island spirit goes a long way for this fast-rising Indonesian girl group](https://www.nme.com/the-cover/no-na-14-12-2026-3978401)
-  · Their playful ‘island pop’ and performance chops have made them new stars, with a Coachella debut on the way – but Baila, Christy, Esther and Shaz care, above all, about their “bon
-- 2026-12-14 · [14/12/26: No Na](https://www.nme.com/publications/covers/14-12-26-no-na-3978531)
-  · The post 14/12/26: No Na appeared first on NME .
-- 2026-12-14 · [Today’s Wordle answer and hints for #2004 on December 14](https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240)
-  · There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2004 on December 14 appeared first on NME .
-- 2026-12-14 · [‘Connections’ answers and hints for today, December 14](https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066)
-  · Here are hints, groups and answers for 'Connections' #1282 The post ‘Connections’ answers and hints for today, December 14 appeared first on NME .
-- 2026-12-14 · [Globle answer today – here’s the answer and hints for December 14](https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991)
-  · Where in the world? The post Globle answer today – here’s the answer and hints for December 14 appeared first on NME .
-- 2026-12-14 · [Framed answer today – here’s the solution for December 14](https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186)
-  · You’ve been framed The post Framed answer today – here’s the solution for December 14 appeared first on NME .
-- 2026-12-13 · [Watch Jamie T bring out Suggs, Kate Nash, Carl Barât and Hugo White at Wembley](https://www.nme.com/news/music/watch-jamie-t-bring-out-suggs-kate-nash-carl-barat-and-hugo-white-at-wembley-3978718)
-  · Matt Maltese and Connie Constance also made guest appearances across the two nights in London The post Watch Jamie T bring out Suggs, Kate Nash, Carl Barât and Hugo White at Wemble
+- 2026-12-15 · [Stanley Donwood to revisit Thom Yorke’s ‘The Eraser’ artwork for BBC Radio 4’s Reith Lectures](https://www.nme.com/news/music/stanley-donwood-to-revisit-thom-yorkes-the-eraser-artwork-for-bbc-radio-4s-reith-lectures-3978953)
+  · "A child embodies hope. If there is hope, it lies with young people, because we haven't made much of a dent in this problem. If anything can hold back the tide, it's her. She's Que
+- 2026-12-15 · [Garbage announce 2027 UK headline tour around Foo Fighters support dates](https://www.nme.com/news/music/garbage-announce-2027-uk-headline-tour-around-foo-fighters-support-dates-3978944)
+  · Tickets go on sale later this week The post Garbage announce 2027 UK headline tour around Foo Fighters support dates appeared first on NME .
+- 2026-12-15 · [‘Saros’ star Rahul Kohli hits out at gamers who hated his casting in the game: “I don’t like the community”](https://www.nme.com/news/gaming-news/saros-star-rahul-kohli-hits-out-at-gamers-who-hated-his-casting-in-the-game-i-dont-like-the-community-3978939)
+  · “It takes the fun out of it when you have to justify your existence” The post ‘Saros’ star Rahul Kohli hits out at gamers who hated his casting in the game: “I don’t like the commu
+- 2026-12-15 · [‘Fortnite’ exec says AI could make ‘Grand Theft Auto 6’ in just a few months](https://www.nme.com/news/gaming-news/fortnite-epic-games-boss-grand-theft-auto-6-remake-ai-gta-astra-3978935)
+  · Rockstar Games spent eight years creating the blockbuster game The post ‘Fortnite’ exec says AI could make ‘Grand Theft Auto 6’ in just a few months appeared first on NME .
+- 2026-12-15 · [Quentin Tarantino says he can’t find “real men who’ve lived life” to cast in Hollywood these days](https://www.nme.com/news/film/quentin-tarantino-real-men-lived-life-actors-hollywood-complain-3978931)
+  · “I could throw rocks all day and I’m not going to get one” The post Quentin Tarantino says he can’t find “real men who’ve lived life” to cast in Hollywood these days appeared first
+- 2026-12-15 · [Phoebe Bridgers postpones intimate UK acoustic shows for second time: “I’ve never been sicker in my life”](https://www.nme.com/news/music/phoebe-bridgers-postpones-intimate-uk-acoustic-shows-again-never-been-sicker-3978924)
+  · The shows were originally set to take place in August, but were pushed back as she had appendicitis The post Phoebe Bridgers postpones intimate UK acoustic shows for second time: “
+- 2026-12-15 · [The Killers’ Dave Keuning shares update and footage after wife breaks both feet and fractures knee while rescuing baby from burglary – asks for public’s help identifying intruders](https://www.nme.com/news/music/dave-keuning-the-killers-shares-update-home-burglary-wife-injuries-3978919)
+  · “Fortunately, our baby was unharmed thanks to the actions of my wife, who is now recovering from her injuries” The post The Killers’ Dave Keuning shares update and footage after wi
+- 2026-12-15 · [‘Avengers: Doomsday’ gets mixed reviews from those who’ve seen it early](https://www.nme.com/news/film/avngers-doomsday-mixed-reviews-chris-evans-robert-downey-hemsworth-3978914)
+  · A “once-in-a-generation triumphant” or the “weakest” Avengers film so far The post ‘Avengers: Doomsday’ gets mixed reviews from those who’ve seen it early appeared first on NME .
+- 2026-12-15 · [Rod Stewart, The Darkness, The Lottery Winners added to line-up for ‘Songs Of Freedom’ Ukraine benefit show](https://www.nme.com/news/music/rod-stewart-the-darkness-lottery-winners-songs-of-freedom-ukraine-benefit-show-3978911)
+  · They join Bob Geldof, The Doobie Brothers, Chrissie Hynde, The Lathums and more on the line-up The post Rod Stewart, The Darkness, The Lottery Winners added to line-up for ‘Songs O
+- 2026-12-15 · [Glastonbury 2027 set for changes, expansion, a new stage and “some huge surprises”](https://www.nme.com/news/music/glastonbury-2027-changes-expansion-new-stage-some-huge-surprises-3978895)
+  · Emily Eavis promised “a lot more” names still set to be added to the bill, as well as plans to support grassroots venues and make the festival site more accessible for punters The 
 
 **Billboard** (10건)
-- 2026-12-14 · [Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’](https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/)
-  · The 92-year-old Four Seasons frontman was taken to Cedars-Sinai on Thursday as a precaution.
-- 2026-12-14 · [Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show](https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/)
-  · Patti Smith, Michael Stipe and Trey Anastasio also joined Chad Smith and Andrew Watt’s house band at New York’s Irving Plaza.
-- 2026-12-14 · [Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music](https://www.billboard.com/music/pop/jade-angel-of-my-dreams-222-best-new-music-poll-results-1236405363/)
-  · Her revamped version of the dance-pop banger (featuring KATSEYE’s Lara Raj) earned nearly 87% of the vote.
-- 2026-12-13 · [Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death](https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/)
-  · "An incredible drummer and inspiration to so many of us," the Blink-182 drummer wrote.
-- 2026-12-13 · [Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’](https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/)
-  · The set follows his first leader, OCTANE , in February.
-- 2026-12-13 · [Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87](https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/)
-  · The actor also sang “Unknown Stuntman,” the country-pop theme song from The Fall Guy .
-- 2026-12-13 · [The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’](https://www.billboard.com/music/music-news/the-killers-guitarist-wife-jumps-window-burglary-baby-1236405164/)
-  · The incident occurred at Dave Keuning's L.A. home on Dec. 11.
-- 2026-12-13 · [Deen Castronovo, Longtime Journey Drummer, Dies at 62](https://www.billboard.com/music/rock/deen-castronovo-death-journey-drummer-dies-obituary-1236405155/)
-  · He joined Journey in 1998, taking over for Steve Smith, and remained the band’s drummer for nearly 20 years.
-- 2026-12-13 · [Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro](https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/)
-  · The Rolling Stones frontman played the Virgin Mary's mother opposite host Robert De Niro, hours after joining Bruce Springsteen onstage at Irving Plaza.
-- 2026-12-13 · [As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months](https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/)
-  · How can she ever top a year like this? Maybe by winning an Oscar and a Golden Globe in 2027.
+- 2026-12-15 · [Meet the Superfans Who Attended All 30 Nights of Harry Styles’ Madison Square Garden Residency](https://www.billboard.com/music/pop/harry-styles-madison-square-garden-residency-fans-30-nights-1236402783/)
+  · Three fans who attended every show of the pop star's historic Together, Together residency share how they pulled it off.
+- 2026-12-15 · [Harry Styles’ ‘Together, Together’ MSG Residency: Photos of the Exclusive Merch](https://www.billboard.com/photos/harry-styles-together-together-msg-residency-merch-photos-1236399286/)
+  · Check out pics of some of the gear from the 30-night residency.
+- 2026-12-15 · [Keke Palmer to Host 2027 Actor Awards Presented by SAG-AFTRA](https://www.billboard.com/music/awards/keke-palmer-host-2027-actor-awards-sag-aftra-1236406816/)
+  · The show will stream live on Netflix in February.
+- 2026-12-15 · [Melissa McCarthy to Receive Golden Globes’ Carol Burnett Award](https://www.billboard.com/music/awards/melissa-mccarthy-golden-globes-carol-burnett-award-2027-1236399521/)
+  · She'll be saluted on the second primetime Golden Eve special, alongside fellow honoree Sylvester Stallone.
+- 2026-12-15 · [Top 10 Highest Grossing R&B Tours of the Year](https://www.billboard.com/lists/top-10-rb-tours-2026/)
+  · Here is a recap of Billboard Boxscore's top 10 R&B tours of 2026, featuring Kehlani, Daniel Caesar and more.
+- 2026-12-15 · [Don Toliver, Mariah Carey, Wham! & More: Highlights of This Week’s Billboard Charts](https://www.billboard.com/lists/don-toliver-mariah-carey-wham-chart-highlights-dec-19-2026/)
+  · All of Billboard ’s charts update each Tuesday.
+- 2026-12-15 · [Slayyyter’s ‘Wor$t Girl in America’ Returns to No. 1 on Top Dance Albums Chart After Deluxe ‘Wor$t Man in America’ Release](https://www.billboard.com/music/chart-beat/slayyyter-worst-girl-in-america-number-1-top-dance-albums-2-1236406801/)
+  · The album also reenters the Billboard 200, while "Brand New Chanel$" reaches a new Hot 100 peak despite the holiday rush.
+- 2026-12-15 · [Vydia Founder/CEO Roy LaManna Announces Exit](https://www.billboard.com/pro/vydia-founder-ceo-roy-lamanna-exit/)
+  · The executive is departing the end-to-end platform after more than a decade.
+- 2026-12-15 · [FKA Twigs, Roy Blair & SAILORR Earn Their First Hot 100 Hits Thanks to Don Toliver Collabs](https://www.billboard.com/music/chart-beat/don-toliver-fka-twigs-roy-blair-sailorr-first-hot-100-hits-1236406799/)
+  · All three acts debut as featured on Toliver’s new Billboard 200 No. 1 album, Nitrous .
+- 2026-12-15 · [The Killers Guitarist Dave Keuning Shares Video of Masked Intruders Invading Home & Details Wife’s Serious Injuries, Says She’s ‘Deeply Traumatized’](https://www.billboard.com/music/rock/killers-guitarist-keuning-video-masked-intruders-robbery-1236406794/)
+  · Keuning said his wife, Emilie, broke both her feet and fractured her knee trying to escape with the couple's baby, who was unharmed.
 
 **스타뉴스** (25건)
-- 날짜없음 · ['CCTV 논란' 박위 아내 송지은, 복귀 후 "대체 뭘 위해 증명하나"[스타이슈]](https://www.starnewskorea.com/star/2026/12/14/2026121418242431098)
-  · 유튜버 박위의 아내인 가수 송지은이 '자신을 증명하는 삶'에 대한 생각을 밝혔다. 14일 CBS '새롭게 하소서' 공식 유튜브 채널에는 정현숙 판사가 출연한 영상이 게재된 가운데, MC 송지은도 모습을 비췄다. 이날 송지은은 정 판사의 간증을 듣고 "저는 오늘 공감 갔던 이야기가 참 많았다. '나를 끊임없이 증명하려고 하
-- 날짜없음 · [임영웅, '또또' 작사 비화 공개.."인터넷 검색했는데 뜬 두 단어"](https://www.starnewskorea.com/star/2026/12/14/2026121418225615419)
-  · 가수 임영웅이 신곡 '또또'의 작사 비하인드를 공개했다. 14일 임영웅의 공식 유튜브 채널에는 신곡 '또또'에 대한 이야기를 나누는 임영웅의 모습이 담긴 영상이 공개됐다. 이날 임영웅은 독특한 곡 제목을 짓게 된 계기에 대해 "제가 스페인어로 된 라틴 음악을 많이 듣다가 '또'라는 발음이 자꾸 나오길래 재미있겠다고 생각했
-- 날짜없음 · [김연경, '신인감독' 시즌3 제작에 입 열었다.."프로팀 창단 돼야" [식빵언니]](https://www.starnewskorea.com/star/2026/12/14/2026121418205135315)
-  · 배구선수 출신 김연경이 '신인감독 김연경' 시즌3 제작에 대한 입장을 밝혔다. 13일 유튜브 채널 '식빵언니 김연경'에는 '신인감독 김연경 시즌2 7~8화 리뷰 | 김연경도 몰랐던 원더독스 뒷이야기'라는 제목의 영상이 게재됐다. 공개된 영상에서 김연경은 MBC 예능 프로그램 '신인감독 김연경2'의 연출을 맡은 권락희 PD
-- 날짜없음 · [김성령, 하정우 결혼식 인증샷 대방출..임영웅·마동석→미코 회동](https://www.starnewskorea.com/star/2026/12/14/2026121418244829608)
-  · 배우 김성령이 하정우, 차정원의 결혼식에서 만난 스타들과의 인증샷을 대방출했다. 김성령은 14일 자신의 SNS에 "진심 축하해요. 신나서 사진 많이 찍음"이라는 글과 함께 여러 장의 사진을 공개했다. 공개된 사진 속 김성령은 하정우와 차정원의 결혼식에 하객으로 참석해 두 사람의 새로운 출발을 축하했다. 특히 김성령은 배우
-- 날짜없음 · [한국프로축구선수협회, 제5회 자선경기 성료 "축구로 받은 사랑 축구로 돌려드릴 것"](https://www.starnewskorea.com/sports/2026/12/14/2026121418142598184)
-  · 사단법인 한국프로축구선수협회(이하 선수협)가 주최한 연말 자선경기가 팬들의 뜨거운 호응 속에 성황리에 막을 내렸다. 선수협은 11일 오후 7시 경기도 용인시 경희대학교 국제캠퍼스 선승관에서 제5회 한국프로축구선수협회 자선경기를 개최했다. 이날 행사에는 K리그와 WK리그 전·현직 선수 및 초청 게스트 등 80명이 참가해 자
-- 날짜없음 · [이혜영, 이상민과 이혼 후 떠안은 빚 40억 청산.."내가 선택했던 사람"[남겨서 뭐하게]](https://www.starnewskorea.com/star/2026/12/14/2026121417480710748)
-  · 방송인 이혜영이 이혼 후 30~40억 원에 달하는 빚을 갚아야 했던 과거를 털어놨다. 14일 tvN STORY '남겨서 뭐하게' 측은 '"한때 내가 선택했던 사람" 원망 대신 책임을 선택한 이혜영'이라는 제목의 선공개 영상을 공개했다. 공개된 영상 속 이영자는 이혜영에게 "얼마나 빚이 있었는데 김밥만 먹었냐. 그때도 일 
-- 날짜없음 · ['이다해♥' 세븐, 딸 해븐이 얼굴에 놀란 아빠.."닮???" 붕어빵 부녀](https://www.starnewskorea.com/star/2026/12/14/2026121418151463478)
-  · 가수 세븐이 딸과의 붕어빵 비주얼을 자랑했다. 세븐은 14일 자신의 인스타그램 스토리에 "닮???"이라는 글과 함께 한 장의 사진을 게재했다. 공개된 사진에는 눈을 감고 있는 세븐과 곤히 잠든 딸의 모습이 나란히 담겼다. 특히 두 사람은 눈매부터 콧날, 입매까지 꼭 닮은 모습으로 눈길을 끌었다. 세븐은 자신과 딸의 얼굴을
-- 날짜없음 · ['문무' 이우제, 박미선과 한솥밥..우호엔터 전속계약[공식]](https://www.starnewskorea.com/star/2026/12/14/2026121418150861077)
-  · '문무'에 출연 중인 배우 이우제가 우호엔터테인먼트와 전속계약을 체결했다. 우호엔터테인먼트는 14일 "이우제와 전속계약을 체결했다"며 "다양한 장르의 작품에서 자신만의 개성을 보여온 이우제와 함께 배우로서의 역량과 가능성을 더욱 넓혀갈 계획"이라고 밝혔다. 이우제는 tvN '여신강림', KBS 2TV '멀리서 보면 푸..
-- 날짜없음 · [오윤아, '위고비 투약' 발달장애 子 확 달라진 근황.."살 많이 빠졌네"](https://www.starnewskorea.com/star/2026/12/14/2026121418030013440)
-  · 배우 오윤아가 한층 날렵해진 아들 송민의 근황을 공개했다. 오윤아는 13일 자신의 SNS에 "아들 얼굴 보며 힘내기!!!"라는 글과 함께 여러 장의 사진을 게재했다. 이와 함께 '힐링맨', '오늘도 고생했다'라는 해시태그를 덧붙이며 아들을 향한 애정을 드러냈다. 공개된 사진에는 검은색 민소매 운동복 차림으로 양팔을 들어 
-- 날짜없음 · ['무려 57연승' 역대급 기록 안세영도 제쳤다... 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위](https://www.starnewskorea.com/sports/2026/12/14/2026121417073217041)
-  · 한국 축구의 살아있는 전설 손흥민(34·LA FC)이 무려 10년 연속 대한민국을 빛낸 최고의 스포츠 스타 자리를 지켰다. 여론조사 전문기관 한국갤럽은 14일 손흥민이 59.2%의 압도적인 지지를 얻어 올해 한국을 가장 빛낸 스포츠 선수 1위에 올랐다고 발표했다. 갤럽은 지난달 12일부터 이달 2일까지 전국(제주 제외) 
-- 날짜없음 · [황보라·성동일, 하정우♥차정원 결혼식서 제대로 美쳤다.."환상의 콤비"[스타이슈]](https://www.starnewskorea.com/star/2026/12/14/2026121417460197296)
-  · 배우 황보라와 성동일이 하정우, 차정원의 결혼식에서 열정적인 춤사위를 자랑했다. 하정우와 차정원은 지난 13일 서울 중구 신라호텔에서 결혼식을 올렸다. 이날 결혼식은 양가 가족과 친지, 연예계 동료 등 가까운 지인들이 참석한 가운데 비공개로 진행됐다. 결혼식 사회는 배우 김남길과 주지훈이 맡았으며, 축가는 가수 성시경과 
-- 날짜없음 · [김유정, 객석 리액션도 '대상급'…호명 순간까지 담았다 [AAA 2026]](https://www.starnewskorea.com/star/2026/12/14/2026121116133863533)
-  · 배우 김유정의 '2026 아시아 아티스트 어워즈(AAA 2026)' 리액션 영상이 스타뉴스 공식 유튜브 채널 '스타뉴스 STARNEWS'에 공개됐다. 지난 6일 가오슝 내셔널 스타디움에서 열린 'AAA 2026' 2일차 시상식 현장에서 촬영한 영상으로, 시상식 시작부터 대상 수상자로 호명되는 순간까지 객석에서의 김유정 모
+- 날짜없음 · ['실사판 춘리' 日 미녀 파이터 또 화제, 이번엔 전례 없던 '화끈' 도발 "고작 당신이 챔피언이라니... 진짜는 바로 나"](https://www.starnewskorea.com/sports/2026/12/16/2026121517195729861)
+  · '실사판 춘리' 열풍을 일으키며 세계적인 화제를 모은 일본 여자 입식격투기 무패 신성이 챔피언을 향해 거침없는 도발을 날렸다. 단순한 실력을 넘어 흥행과 스타성까지 겸비한 자신이야말로 진정한 자격이 있다며 현 챔피언의 자존심을 정면으로 건드렸다. 일본 격투기 전문 매체 '공가쿠'는 15일 "오는 K-1 월드 맥스 2026
+- 날짜없음 · [선글라스+마스크로 민낯 사수..NCT 텐, 반려묘 루이 생일파티 챙기는 근황](https://www.starnewskorea.com/star/2026/12/16/2026121600265117728)
+  · 그룹 NCT 텐이 반려묘 루이를 위한 특별한 생일파티를 예고하며 일상을 공개했다. 무대 위에서는 강렬한 퍼포먼스로 시선을 사로잡는 텐이지만, 일상에서는 반려묘들을 향한 애정을 드러내며 색다른 매력을 전했다. 텐은 15일 자신의 인스타그램에 사진 한 장을 게재했다. 사진과 함께 남긴 문구는 "Louis's LATE BIRT
+- 날짜없음 · ["'성폭력' 유명 스승 고발, 국악계 '매장' 분위기..죽고 싶다" 중학생 피해자, 'PD수첩' 인터뷰 [★밤TV]](https://www.starnewskorea.com/star/2026/12/16/2026121600212561653)
+  · 'PD수첩'에서 A 씨가 국악계 유명 스승 B 씨에게 성폭력 피해를 입으며 극심한 고통을 토로했다. 15일 오후 방송된 MBC 시사교양 프로그램 'PD수첩' 1533회에선 '국악계 성폭력 취재기-침묵을 깬 제자들' 편이 다뤄졌다. 이날 대한문서감정원 원장 김미경은 A 씨가 중학생 시절부터 4년여간 작성한 일기장에 대해 "
+- 날짜없음 · [제이블랙♥마리, 오픈 5개월만 수강생 300명..NEON 안무 직접 코칭 [동상이몽2][★밤TView]](https://www.starnewskorea.com/broadcast-show/2026/12/16/2026121522464711065)
+  · '동상이몽2'에서 댄서 제이블랙과 마리 부부가 직접 운영하는 댄스 학원이 오픈 5개월 만에 수강생 300명을 돌파했다. 15일 방송된 SBS 예능 프로그램 '동상이몽 시즌2-너는 내 운명'에서는 제이블랙과 마리가 댄스 학원을 운영하며 학생들을 지도하는 모습이 공개됐다. 이날 제이블랙은 처음부터 학원을 차릴 계획은 없었다고
+- 날짜없음 · ['KIA 출신' 30세 스승 만나 타격 눈떴다, 타율 0.492→이영민 타격상! LG 5R 진영고 김건 "오지환·구본혁 선배처럼 팀에 도움되는 선수되고파" [인터뷰]](https://www.starnewskorea.com/sports/2026/12/16/2026121516260662180)
+  · 올해 고교야구에서 타율 0.492를 기록한 최고의 타자가 가장 자신하는 건 의외로 수비였다. 2027년 LG 트윈스의 5라운드 신인 김건(18)이 오지환(36)과 구본혁(29)을 바라보며 한국프로야구를 대표하는 유격수로 성장하겠다는 당찬 포부를 밝혔다. 김건은 15일 서울 송파구 방이동 서울올림픽파크텔에서 열린 '2026
+- 날짜없음 · ["'대통령상 수상' 유명 '유부남' 국악인, 중학생 제자 성폭력..수십 차례" [PD수첩]](https://www.starnewskorea.com/star/2026/12/15/2026121523183545095)
+  · 'PD수첩'에서 국악인 A 씨가 유명 스승 B 씨에게 당한 충격적인 성폭력 피해 사실을 터놓았다. 15일 오후 방송된 MBC 시사교양 프로그램 'PD수첩' 1533회에선 '국악계 성폭력 취재기-침묵을 깬 제자들' 편이 다뤄졌다. 이날 피해자 A 씨는 12살 때 처음 만난 첫 스승 B 씨에게 당한 성폭력 피해 사실을 고발했
+- 날짜없음 · [제이블랙♥마리, 첫 만남부터 운명이었다.."반인반수 느낌 좋아"[동상이몽2]](https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520135231593)
+  · '동상이몽2'에서 댄서 제이블랙과 마리가 서로에게 끌린 특별한 이유를 공개했다. 15일 방송된 SBS 예능 프로그램 '동상이몽 시즌2-너는 내 운명'(이하 '동상이몽2'_에서는 월드클래스 댄서 제이블랙과 마리 부부가 새로운 운명부부로 출연해 일상을 공개했다. 이날 제이블랙은 댄서 경력 22년 차, 마리는 19년 차라고 소
+- 날짜없음 · [유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패 [틈만나면][★밤TView]](https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520123526387)
+  · '틈만 나면,'에서 유재석과 출연진이 마지막까지 손에 땀을 쥐게 하는 게임을 펼쳤지만, 아쉽게 최종 상품 획득에는 실패했다. 15일 방송된 SBS 예능 프로그램 '틈만 나면,'에서는 유재석과 유연석이 배우 한효주, 공명과 함께 서울 시민들의 일상 속 틈새 시간을 찾아 나섰다. 이날 두 번째 틈으로 찾은 곳은 서울의 수돗물
+- 날짜없음 · [20여년간 8억 기부..이적, 착한 기부대상 대통령표창 [스타이슈]](https://www.starnewskorea.com/star/2026/12/15/2026121522332368274)
+  · 20년 넘게 어려운 환경의 아동과 청소년을 위해 기부를 이어온 가수 이적이 대한민국 착한 기부대상 대통령표창을 받았다. 14일 뉴스1에 따르면 이날 행정안전부는 백범김구기념관에서 '제6회 대한민국 착한 기부대상' 시상식을 열고 기부문화 확산에 기여한 개인과 기업·단체에 총 26점을 시상했다. 국민훈장 석류장은 2009년부
+- 날짜없음 · [유재석 "이제야 내 주종목 찾았는데"..사장님은 단호히 도전 중단 [틈만나면][별별TV]](https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520120379427)
+  · '틈만 나면,'에서 유재석이 게임에 자신감을 보이며 도전을 이어가려 했지만, 사장님의 단호한 결정에 아쉬움을 드러냈다. 15일 방송된 SBS 예능 프로그램 '틈만 나면,'에는 유재석과 유연석이 출연한 가운데 배우 한효주와 공명이 '틈 친구'로 함께했다. 두 사람은 드라마 '너의 그라운드'를 홍보하기 위해 프로그램을 찾았다
+- 날짜없음 · ['장동건♥' 고소영, 뺑소니 피해 고백 [스타이슈]](https://www.starnewskorea.com/star/2026/12/15/2026121521484045785)
+  · 배우 고소영이 과거 뱅소니 교통사고를 당했던 아찔한 경험을 고백했다. 15일 유튜브 채널 '고소영'에는 '고소영 뺑소니 썰'이 담긴 영상이 게재됐다. 해당 영상에서 고소영은 21세 나이에 면허 취득 후 26~27세 무렵 골목길에서 겪었던 사고를 회상했다. 그는 "골목에서 사고 난 적이 있다. 누가 와서 그냥 꽝 박았다. 
+- 날짜없음 · [유재석·유연석·한효주·공명, 25년 전통 찻집 방문..사장님 우쿨렐레 연주에 폭소[틈만나면]](https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121519595170598)
+  · '틈만나면' 두 MC 유재석과 유연석이 배우 한효주, 공명과 함께 서울 시청역 인근의 25년 전통 찻집을 찾았다. 15일 방송된 SBS 예능 프로그램 '틈만 나면,'에서는 유재석과 유연석이 오늘의 틈 친구 한효주, 공명과 함께 시민들의 일상 속 틈새 시간을 찾아 나선 모습이 그려졌다. 이날 네 사람은 본격적인 일정에 앞서
 
 **일간스포츠** (25건)
-- 2026-12-14 · [아이돌 출신 커플 탄생?…뉴이스트 출신 김종현·에이프릴 출신 이현주 열애설](https://isplus.com/article/view/isp202612140117)
-  · 그룹 뉴이스트 출신 가수 겸 배우 김종현과 걸그룹 에이프릴 출신 배우 이현주의 열애설이 제기됐다.최근 온라인 커뮤니티와 SNS를 중심으로 두 사람의 교제를 추측하는 게시물이 확산했다. 누리꾼들은 두 사람이 각각 등장한 영상 속 실내 풍경이 비슷하다는 점, 주방에서 사용하는 식기, 원목 테이블 등이 비슷하다는 점을 열애설 
-- 2026-12-14 · [대권 도전 행보, 일주일간 8명 총 252억 KIA의 폭풍 계약 [IS 포커스]](https://isplus.com/article/view/isp202612140115)
-  · KIA 타이거즈가 최근 일주일간 '폭풍 계약'으로 대권 도전 행보를 이어 가고 있다.KIA는 지난 13일 간판타자 김도영과 연봉 8억원에 계약했다고 발표했다. KBO리그 6년 차 최고 연봉이다. KIA는 김도영의 상징성을 고려해 일찌감치 계약 내용을 공개했다. KIA가 지난주 계약을 발표한 선수만 무려 8명에 이른다.KI
-- 2026-12-14 · [‘이혼’ 양홍원·원현주, 나란히 SNS 근황…의미심장 문구 눈길 [IS하이컷]](https://isplus.com/article/view/isp202612140116)
-  · 이혼 소식을 전한 래퍼 양홍원과 모델 원현주가 나란히 일상을 공개해 눈길을 끌고 있다.원현주는 지난 13일 자신의 SNS 스토리에 별다른 문구 없이 딸과 테마파크로 보이는 곳에서 나들이를 즐기는 사진을 게재했다.몇 시간 뒤 양홍원도 SNS 피드에 새 게시물을 업로드했다. 사진에는 캐리어 사진과 커울 셀카, 차량 운전대를 
-- 2026-12-14 · [한국에서 가장 맛있는 햄버거는 어디?... 젬스톤이앤엠, 대규모 ‘버거 전쟁’ 연다](https://isplus.com/article/view/isp202612140113)
-  · 종합 엔터테인먼트 기업 젬스톤이앤엠(GEMSTONE E&M)이 &lsquo;코리아 버거 챔피언십(Korea Burger Championship, KBC)&rsquo;의 라이선스를 확보하고 대규모 푸드 서바이벌 예능 제작을 추진한다.2026 코리아 버거 챔피언십에 후원사로 참여해 대회의 성장 가능성과 콘텐츠 경쟁력에 주목해
-- 2026-12-14 · [유병재가 만든 아이돌 다큐 ‘죽어도 아이돌2’, 새 멤버 합류에 긴장감](https://isplus.com/article/view/isp202612140112)
-  · 방송인 유병재가 설립한 크리에이티브 아티스트 매니지먼트 블랙페이퍼가 제작한 &lsquo;죽어도 아이돌2&rsquo;에 새로운 연습생이 합류한다.14일 오후 7시 &lsquo;죽어도 아이돌&rsquo; 공식 유튜브 채널과 엠넷 플러스를 통해 공개되는 &lsquo;죽어도 아이돌2&rsquo; 4화에서는 연습생들의 좌충우돌 숙
-- 2026-12-14 · [하정우 결혼식에 미스코리아 4인방 뭉쳤다…고현정→염정아 “여전한 미모” [IS하이컷]](https://isplus.com/article/view/isp202612140111)
-  · 미스코리아 출신 배우 고현정, 김성령, 오현경, 염정아가 한자리에 뭉쳤다.14일 염정아는 하트 이모티콘과 함께 사진 한 장을 게재했다.사진 속엔 지난 13일 서울 중구 신라호텔에서 열린 배우 하정우와 차정원의 결혼식에 참석한 네 사람의 모습이 담겼다. 앞 열에 염정아와 고현정이 앉아있고, 오현경과 김성령은 두 사람의 어깨
-- 2026-12-14 · [‘어벤져스’ 두 크리스, 일기예보 이어 ‘출발! 비디오 여행’까지 접수](https://isplus.com/article/view/isp202612140110)
-  · 할리우드 배우 크리스 에반스와 크리스 헴스워스가 &lsquo;출발! 비디오 여행&rsquo;에 깜짝 출연했다.두 사람은 지난 13일 방송된 MBC 영화 소개 프로그램 &lsquo;출발! 비디오 여행&rsquo;의 대표 코너 &lsquo;영화 대 영화&rsquo;에 등장해 김경식과 호흡을 맞췄다.이날 방송은 &lsquo;크
-- 2026-12-14 · [윤숲, 크리스마스 에디션 출시…케이크·슈톨렌·딸기 다쿠아즈산도 선봬](https://isplus.com/article/view/isp202612140108)
-  · -매장별 특색 반영한 시즌 메뉴 구성&hellip;제철 생딸기 활용 겨울 신메뉴도 출시-크리스마스 케이크 23일까지 예약&hellip;2027년 1월 현대백화점 무역센터점 팝업 예정 제철과일 디저트 브랜드 윤숲(공동대표 김용훈&middot;허윤)이 크리스마스를 맞아 시즌 에디션과 겨울 신메뉴를 출시했다고 밝혔다.이번 라인
-- 2026-12-14 · ['내부 FA 최다' KT, 드디어 첫 계약 나왔다…남은 집토끼는 5명](https://isplus.com/article/view/isp202612140107)
-  · 내부 자유계약선수(FA)만 6명이었던 KT 위즈가 마침내 움직이기 시작했다. 시장 개장 후 한 달 가까이 잠잠했던 KT는 베테랑 내야수 김상수의 잔류를 시작으로 '집토끼 단속'에 나설까.KT는 "김상수와 계약 기간 2+1년, 최대 18억원(계약금 6억원&middot;연봉 총액 9억원&middot;인센티브 3억원)에 FA 
-- 2026-12-14 · [‘청라 아크원 푸르지오’ 오피스텔 전 타입 청약 마감…14일부터 선착순 계약](https://isplus.com/article/view/isp202612140106)
-  · -987실 모집에 2,977건 접수, 평균 3.02대 1&hellip;12~13일 정당계약 진행-전용 105~136㎡ 중대형 구성&hellip;청약통장&middot;거주지역 제한 없이 선착순 계약 대우건설이 인천 청라국제업무단지 M5블록에 공급하는 &lsquo;청라 아크원 푸르지오&rsquo; 오피스텔이 전 타입 청약을 
-- 2026-12-14 · [‘JYP 신인 보이그룹’ 오브더블루, 내년 1월 11일 정식 데뷔…전곡 자작곡 수록](https://isplus.com/article/view/isp202612140105)
-  · JYP엔터테인먼트(이하 JYP)의 신인 4인조 보이그룹 오브더블루가 전곡 직접 작업한 데뷔 앨범으로 내년 1월 가요계에 출사표를 던진다.14일 JYP 아티스트 본부 스쿼드에 따르면 오브더블루는 내년 1월 11일 오후 6시 첫 번째 미니앨범 &lsquo;아웃 오브 더 블루&rsquo;와 대표곡 &lsquo;100번 바이&r
-- 2026-12-14 · [‘54세’ 김지수, “포토샵 힘을 빌려야…나이 먹는 게 보여” (‘솔로라서2’)](https://isplus.com/article/view/isp202612140103)
-  · 배우 김지수가 나이 듦에 대한 속상함을 유쾌하게 고백한다. 14일 방송되는 SBS Plus&middot;E채널 &lsquo;솔로라서2&rsquo; 2회에서는 MC 신동엽-조윤희와 &lsquo;솔로 언니&rsquo; 클라라-남유정, &lsquo;스페셜 MC&rsquo; 이이경이 스튜디오에 자리한 가운데, &lsquo;36년
+- 2026-12-16 · [조상현 감독 쓴소리 통했다…양준석·양홍석 살아난 LG, 3연승 반등 시동](https://isplus.com/article/view/isp202612150057)
+  · 프로농구 창원 LG가 달라졌다. 조상현 감독의 공개 질책 이후 선수단이 살아났고, 팀은 시즌 첫 3연승을 달렸다. 부상으로 빠졌던 주축 선수들도 돌아오면서 반등의 발판을 마련했다.조상현 감독은 11월 A매치 브레이크를 앞두고 선수단을 공개적으로 질책했다. 특히 그는 대표팀에 가는 선수들에게도 분발을 요구했다. 가드 양준석
+- 2026-12-16 · ['Ma City'로 빚은 'My Team'의 낭만…스포츠 팬들의 이유 있는 '에딧' 열풍](https://isplus.com/article/view/isp202612150150)
+  · 한 도시의 이름을 들으면 자연스레 떠오르는 선수들이 있다. 광주의 양현종(KIA 타이거즈), 대구의 원태인(삼성 라이온즈) 등이 대표적이다. 고향에서 꿈을 키운 소년이 훗날 그 도시의 상징으로 성장하는 이야기. 사람들이 스포츠에 열광하는 이유 중 하나는 '낭만'이 있기 때문일지도 모른다.최근 스포츠 팬들 사이에서는 이러한
+- 2026-12-15 · [[TVis] ‘네온’ 만든 제이블랙, 정작 돈방석 못 앉았다…“안무비 한 번 받으면 끝” (‘동상이몽2’)](https://isplus.com/article/view/isp202612150159)
+  · 안무가 제이블랙이 &lsquo;네온&rsquo; 안무가 폭발적인 인기를 끈 데 반해 수익은 크지 않다고 밝혔다. 15일 방송된 SBS 예능 프로그램 &lsquo;동상이몽 시즌2-너는 내 운명&rsquo;에서는 제이블랙과 마리 부부가 출연했다.이날 서장훈은 제이블랙에게 &ldquo;많은 분들이 A2O 라이트 춤을 추느라고 
+- 2026-12-15 · [‘장동건♥’ 고소영, 과거 아찔했던 뺑소니 피해…“에어백 터지고 기억 안 나”](https://isplus.com/article/view/isp202612150158)
+  · 배우 고소영이 과거 뺑소니 사고를 당했던 일화를 털어놨다. 15일 유튜브 채널 &lsquo;고소영&rsquo;에는 &lsquo;고소영이 손님 많아질까봐 공개 망설인 역대급 인생맛집 최초공개 (+뺑소니 썰)&rsquo;라는 제목의 영상이 공개됐다. 이날 고소영은 &ldquo;골목에서 사고 난 적 있다. 거의 엔진까지 (부딪
+- 2026-12-15 · [‘장동건♥’ 고소영, 51→48kg까지 빼더니…“딱 맞던 바지가 헐렁”](https://isplus.com/article/view/isp202612150157)
+  · 배우 고소영이 체중 감량 후 달라진 옷태를 자랑했다.15일 유튜브 채널 &lsquo;고소영&rsquo;에는 &lsquo;고소영이 손님 많아질까봐 공개 망설인 역대급 인생맛집 최초공개 (+뺑소니 썰)&rsquo;라는 제목의 영상이 공개됐다. 이날 고소영은 코트가 예쁘다는 말에 &ldquo;20년 전 코트다. 옛날 올드 셀린
+- 2026-12-15 · [‘김준호♥’ 김지민, 출산 임박했는데 배가 이 정도?…“4개월인 줄”](https://isplus.com/article/view/isp202612150156)
+  · 방송인 김지민이 출산을 앞둔 근황을 전했다.15일 유튜브 채널 &lsquo;기유TV&rsquo;에는 &lsquo; 준호지민 하원도우미&rsquo;라는 제목의 영상이 올라왔다.이날 이은형은 김지민의 배를 보더니 &ldquo;두릅이가 들어왔어&rdquo;라며 뱃속 아이를 반갑게 맞이했다.김지민은 &ldquo;이제 원피스 지퍼
+- 2026-12-15 · [박보영, 이광수에 버블 메시지 보냈는데…“답장 한 번도 안 해줘”](https://isplus.com/article/view/isp202612150155)
+  · 배우 박보영이 이광수의 팬 소통 플랫폼 버블을 구독 중이라고 밝혔다.박보영은 14일 진행한 라이브 방송에서 이광수의 버블을 구독하고 있담 &ldquo;오빠한테 보냈는데 답장 한 번도 안 보내줬다. 내 건 재미가 없나보다&rdquo;라고 털어놨다.이어 &ldquo;나 광생(팬덤명)이다. 가끔 촬영 중에 &lsquo;지금 밖
+- 2026-12-15 · [하하♥별 막내 딸 송이, 아일릿 못지 않은 춤 실력…父 “이거 오디션이야”](https://isplus.com/article/view/isp202612150154)
+  · 가수 하하, 별의 막내 딸 하송이 남다른 춤 실력을 뽐냈다.15일 SBS 예능 &lsquo;런닝맨&rsquo; 공식 유튜브 채널에는 &lsquo; 위댐 대항마&rsquo;라는 제목의 쇼츠 영상이 공개됐다.해당 영상에는 &lsquo;런닝맨&rsquo; 멤버들이 지예은과 바타의 결혼식에 참석한 모습이 담겼다. 특히 하하와 별
+- 2026-12-15 · [현대캐피탈 21년째 지속, 천안 유소년 배구 발전기금 2200만원 전달](https://isplus.com/article/view/isp202612150153)
+  · 프로배구 남자부 현대캐피탈이 15일 천안 유관순체육관에서 열린 HK 흥국금융 2026~27 V리그 우리카드와의 홈 경기에 앞서 천안시체육회에 유소년 배구 발전기금 2200만원을 전달했다.발전기금은 천안 지역에 연고지를 둔 천안고, 청수고, 쌍용중, 봉서중, 부영초, 쌍용초 등 총 6개 학교 배구부에 전달돼, 유소년 선수들
+- 2026-12-15 · [박하나, 쌍둥이 임신설 해명하더니…뱃속 아기 ‘손 번쩍’ 초음파 공개 [IS하이컷]](https://isplus.com/article/view/isp202612150152)
+  · 배우 박하나가 임신 중인 근황을 전했다.박하나는 15일 자신의 SNS 계정에 &ldquo;엄마 저 찾으셨어요? 쁨쁨이 여깄습니다! Hi 손 번쩍~&rdquo;이라는 글과 함께 초음파 영상을 공개했다.공개된 영상 속에는 박하나의 뱃속에서 자라고 있는 아기 쁨쁨이(태명)의 모습이 선명하게 담겨 있다. 특히 쁨쁨이가 손을 번쩍
+- 2026-12-15 · [아리아나 그란데, 건강 이상 호소…“갈비뼈 튀어나오는 것 같아” [IS해외연예]](https://isplus.com/article/view/isp202612150151)
+  · 팝스타 아리아나 그란데가 건강 이상을 호소했던 사실이 뒤늦게 알려졌다.지난 11일(현지시간) 미국 스트리밍 플랫폼 피콕을 통해 아리아나 그란데의 다큐멘터리 &lsquo;이터널 선샤인 다이어리: 투어 제작기&rsquo;가 공개됐다.해당 다큐멘터리에는 아리아나 그란데가 월드투어 &lsquo;이터널 선샤인&rsquo;의 첫 공
+- 2026-12-15 · [“PHI를 주시하라” 엠비드 내주고 AD 데려올까…르브론과 재회 시나리오 급부상](https://isplus.com/article/view/isp202612150127)
+  · 미국프로농구(NBA) 필라델피아 세븐티식서스가 프랜차이즈 스타 조엘 엠비드(32)를 카드로 활용해 워싱턴 위저즈의 간판 빅맨 앤서니 데이비스(33) 영입전에 뛰어들 가능성이 제기됐다. 최근 4연패 수렁에 빠지며 동부콘퍼런스 선두 자리를 내준 필라델피아의 부진과 엠비드의 야투 난조, 그리고 2월 트레이드 마감시한을 앞두고 
