@@ -1,0 +1,833 @@
+{
+  "date": "2026-12-22",
+  "rss": {
+    "pitchfork_reviews": {
+      "label": "Pitchfork 리뷰",
+      "track": "T2-발견",
+      "count": 2,
+      "items": [
+        {
+          "title": "Mo Control aka Moken Trol EP",
+          "url": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/",
+          "published": "2026-12-21",
+          "summary": "On a brief EP following his major-label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia."
+        },
+        {
+          "title": "Veedon Fleece",
+          "url": "https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/",
+          "published": "2026-12-20",
+          "summary": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical and brokenhearted masterpiece by the Irish singer, working at the peak of his powers."
+        }
+      ]
+    },
+    "pitchfork_news": {
+      "label": "Pitchfork 뉴스",
+      "track": "T1",
+      "count": 6,
+      "items": [
+        {
+          "title": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
+          "url": "https://pitchfork.com/story/the-waitresses-chris-butler-gwen-stefani-ripped-off-christmas-wrapping/",
+          "published": "2026-12-21",
+          "summary": "The artists are currently in the midst of settlement talks around Stefani’s “Shake the Snow Globe”"
+        },
+        {
+          "title": "Faye Wong, a Phoebe Bridgers Remix, and More: This Week’s Pitchfork Selects Playlist",
+          "url": "https://pitchfork.com/story/faye-wong-a-phoebe-bridgers-remix-and-more-this-weeks-pitchfork-selects-playlist/",
+          "published": "2026-12-21",
+          "summary": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat"
+        },
+        {
+          "title": "Fievel Is Glauque Break Up",
+          "url": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
+          "published": "2026-12-21",
+          "summary": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”"
+        },
+        {
+          "title": "Frankie Valli Dies at 92",
+          "url": "https://pitchfork.com/story/frankie-valli-dies-at-92/",
+          "published": "2026-12-21",
+          "summary": "The vaulting Four Seasons singer behind “Sherry,” “Beggin’,” and countless more hits kept touring until last year"
+        },
+        {
+          "title": "Kendrick Lamar’s Movie With the South Park Guys Is No More",
+          "url": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
+          "published": "2026-12-20",
+          "summary": "Lamar and Dave Free’s company pgLang has dropped out of an untitled film with Matt Stone and Trey Parker"
+        },
+        {
+          "title": "Watch Charli XCX Play the Last SNL of the Year",
+          "url": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
+          "published": "2026-12-20",
+          "summary": "With Dev Hynes on cello"
+        }
+      ]
+    },
+    "bandcamp_daily": {
+      "label": "Bandcamp Daily",
+      "track": "T2-발견",
+      "count": 0,
+      "items": []
+    },
+    "stereogum": {
+      "label": "Stereogum",
+      "track": "T2-발견",
+      "count": 13,
+      "items": [
+        {
+          "title": "Chairlift’s Patrick Wimberly Announces New Digital Album Format ALBM",
+          "url": "https://stereogum.com/2575902/chairlifts-patrick-wimberly-announces-new-digital-album-format-albm/news/",
+          "published": "2026-12-21",
+          "summary": "The post Chairlift’s Patrick Wimberly Announces New Digital Album Format ALBM appeared first on Stereogum ."
+        },
+        {
+          "title": "Os Mutantes’ Sérgio Dias Announces Retirement From Performing",
+          "url": "https://stereogum.com/2575644/os-mutantes-sergio-dias-announces-retirement-from-performing/news/",
+          "published": "2026-12-21",
+          "summary": "The post Os Mutantes’ Sérgio Dias Announces Retirement From Performing appeared first on Stereogum ."
+        },
+        {
+          "title": "Bask In The Low-Key Splendor Of Danny Paul Grody’s Furniture Music III",
+          "url": "https://stereogum.com/2575640/bask-in-the-low-key-splendor-of-danny-paul-grodys-furniture-music-iii/music/",
+          "published": "2026-12-21",
+          "summary": "The post Bask In The Low-Key Splendor Of Danny Paul Grody’s <em>Furniture Music III</em> appeared first on Stereogum ."
+        },
+        {
+          "title": "Knifeplay Update Christmas EP With Cover Of “There’s Always Tomorrow” From Rudolph The Red-Nosed Reindeer",
+          "url": "https://stereogum.com/2575573/knifeplay-update-christmas-ep-with-cover-of-theres-always-tomorrow-from-rudolph-the-red-nosed-reindeer/music/",
+          "published": "2026-12-21",
+          "summary": "The post Knifeplay Update Christmas EP With Cover Of “There’s Always Tomorrow” From <em>Rudolph The Red-Nosed Reindeer</em> appeared first on Stereogum ."
+        },
+        {
+          "title": "Frank Carter Reunites With Gallows Following Abbreviated Sex Pistols Farewell",
+          "url": "https://stereogum.com/2575515/frank-carter-reunites-with-gallows-following-abbreviated-sex-pistols-farewell/music/",
+          "published": "2026-12-21",
+          "summary": "The post Frank Carter Reunites With Gallows Following Abbreviated Sex Pistols Farewell appeared first on Stereogum ."
+        },
+        {
+          "title": "How Much Art Announce Debut EP Public Relations: Hear “How Much Art (II)”",
+          "url": "https://stereogum.com/2575508/how-much-art-announce-debut-ep-public-relations-hear-how-much-art-ii/music/",
+          "published": "2026-12-21",
+          "summary": "The post How Much Art Announce Debut EP <em>Public Relations</em>: Hear “How Much Art (II)” appeared first on Stereogum ."
+        },
+        {
+          "title": "The Waitresses’ Chris Butler On “Christmas Wrapping” Copycats, Loving Olivia Rodrigo, And The Royalties That Bought Jeffrey Dahmer’s Childhood Home",
+          "url": "https://stereogum.com/2571379/the-waitresses-chris-butler-on-christmas-wrapping-copycats-loving-olivia-rodrigo-and-the-royalties-that-bought-jeffrey-dahmers-childhood-home/interviews/qa/",
+          "published": "2026-12-21",
+          "summary": "The post The Waitresses’ Chris Butler On “Christmas Wrapping” Copycats, Loving Olivia Rodrigo, And The Royalties That Bought Jeffrey Dahmer’s Childhood Home appeared first on Stereogum ."
+        },
+        {
+          "title": "Frankie Valli Dead At 92",
+          "url": "https://stereogum.com/2575413/frankie-valli-dead-at-92/news/",
+          "published": "2026-12-21",
+          "summary": "The post Frankie Valli Dead At 92 appeared first on Stereogum ."
+        },
+        {
+          "title": "The Number Ones: Nicki Minaj’s “Super Freaky Girl”",
+          "url": "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones/",
+          "published": "2026-12-21",
+          "summary": "The post The Number Ones: Nicki Minaj’s “Super Freaky Girl” appeared first on Stereogum ."
+        },
+        {
+          "title": "Festival Apologizes After Rogue Drone Flies Into Chainsmokers Singer’s Head",
+          "url": "https://stereogum.com/2574164/festival-apologizes-after-rogue-drone-flies-into-chainsmokers-singers-head/news/",
+          "published": "2026-12-20",
+          "summary": "The post Festival Apologizes After Rogue Drone Flies Into Chainsmokers Singer’s Head appeared first on Stereogum ."
+        },
+        {
+          "title": "Fievel Is Glauque Is Done",
+          "url": "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/",
+          "published": "2026-12-20",
+          "summary": "The post Fievel Is Glauque Is Done appeared first on Stereogum ."
+        },
+        {
+          "title": "Eem Triplin Anonymously Appears On Local News Talking About Dunesday",
+          "url": "https://stereogum.com/2573949/eem-triplin-anonymously-appears-on-local-news-talking-about-dunesday/news/",
+          "published": "2026-12-20",
+          "summary": "The post Eem Triplin Anonymously Appears On Local News Talking About Dunesday appeared first on Stereogum ."
+        },
+        {
+          "title": "Charli XCX Returns To SNL With Dev Hynes, Timothée Chalamet Goes Off-Script With AI Safety Speech",
+          "url": "https://stereogum.com/2573824/charli-xcx-returns-to-snl-with-dev-hynes-timothee-chalamet-goes-off-script-with-ai-safety-speech/news/",
+          "published": "2026-12-20",
+          "summary": "The post Charli XCX Returns To <em>SNL</em> With Dev Hynes, Timothée Chalamet Goes Off-Script With AI Safety Speech appeared first on Stereogum ."
+        }
+      ]
+    },
+    "consequence": {
+      "label": "Consequence",
+      "track": "T1",
+      "count": 15,
+      "items": [
+        {
+          "title": "Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi",
+          "url": "https://consequence.net/2026/12/mike-patton-mourns-former-nhl-goalie-antti-niemi/",
+          "published": "2026-12-21",
+          "summary": "The Faith No More frontman befriended the hockey player years ago. Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi Spencer Kaufman"
+        },
+        {
+          "title": "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
+          "url": "https://consequence.net/2026/12/jason-momoa-back-to-the-beginning-greatest-moment/",
+          "published": "2026-12-21",
+          "summary": "The Dune: Part Three star says only the birth of his children top his hosting gig at the final Ozzy and Black Sabbath concert. Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life Langdon Hickman"
+        },
+        {
+          "title": "Jack Black and The Rock Blown Away by “Final Countdown” Flashmob Performance at Jumanji Premiere",
+          "url": "https://consequence.net/2026/12/jack-black-the-rock-final-countdown-flashmob-jumanji-premiere/",
+          "published": "2026-12-21",
+          "summary": "Pianist Julien Cohen and several musicians and singers surprised the A-list actors in Paris. Jack Black and The Rock Blown Away by “Final Countdown” Flashmob Performance at Jumanji Premiere Spencer Kaufman"
+        },
+        {
+          "title": "Taskmaster Announces 2027-2028 North American Live Tour Dates",
+          "url": "https://consequence.net/2026/12/taskmaster-live-tour-dates-north-america/",
+          "published": "2026-12-21",
+          "summary": "After selling out LA and NYC dates, Greg Davies and Alex Horne reveal shows across the US and Canada. Taskmaster Announces 2027-2028 North American Live Tour Dates Alex Young"
+        },
+        {
+          "title": "Smashing Pumpkins to Play Dick Clark’s New Year’s Rockin’ Eve with My Chemical Romance Guitarist",
+          "url": "https://consequence.net/2026/12/smashing-pumpkins-dick-clarks-new-years-rockin-eve-mcr/",
+          "published": "2026-12-21",
+          "summary": "The performance sees Frank Iero stepping in to replace James Iha and Kiki Wong, who each have family commitments for the holidays. Smashing Pumpkins to Play Dick Clark’s New Year’s Rockin’ Eve with My Chemical Romance Guitarist Langdon Hickman"
+        },
+        {
+          "title": "Track Star Has Found Its Ultimate Ringer in a Six-Year-Old Kid Named Jonah",
+          "url": "https://consequence.net/2026/12/track-star-jonah/",
+          "published": "2026-12-21",
+          "summary": "Six-year-old Jonah showed off his encyclopedic music knowledge on Track Star, identifying a record 37 artists and songs across genres and generations. Track Star Has Found Its Ultimate Ringer in a Six-Year-Old Kid Named Jonah Alex Young"
+        },
+        {
+          "title": "Sierra Hull & S.G. Goodman on Dolly Parton, the Butthole Surfers, and Breaking Genre Boundaries: Podcast",
+          "url": "https://consequence.net/2026/12/sierra-hull-sg-goodman-interview-podcast/",
+          "published": "2026-12-21",
+          "summary": "The singer-songwriters talk bluegrass concertos, unlikely covers, and collaborations with Eric Clapton and Tyler Childers. Sierra Hull & S.G. Goodman on Dolly Parton, the Butthole Surfers, and Breaking Genre Boundaries: Podcast Kyle Meredith"
+        },
+        {
+          "title": "Singer James LaBrie Says New Dream Theater Album Arriving in September 2027",
+          "url": "https://consequence.net/2026/12/dream-theater-new-album-september-2027/",
+          "published": "2026-12-21",
+          "summary": "The vocalist also shares choice words about AI and its impact on the music world. Singer James LaBrie Says New Dream Theater Album Arriving in September 2027 Langdon Hickman"
+        },
+        {
+          "title": "Even RUSH Think Angine de Poitrine Are “Addictive to Watch”",
+          "url": "https://consequence.net/2026/12/angine-de-poitrine-rush-interview/",
+          "published": "2026-12-21",
+          "summary": "\"How he can do all that in his bare feet, I don't know,\" said Geddy Lee. Even RUSH Think Angine de Poitrine Are “Addictive to Watch” Ben Kaye"
+        },
+        {
+          "title": "Faith No More Perform 18-Song Set at First Show in More Than a Decade: Setlist",
+          "url": "https://consequence.net/2026/12/faith-no-more-first-show-more-than-a-decade-setlist/",
+          "published": "2026-12-21",
+          "summary": "The reunited band served up a career-spanning set at the hometown gig. Faith No More Perform 18-Song Set at First Show in More Than a Decade: Setlist Spencer Kaufman"
+        },
+        {
+          "title": "Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review",
+          "url": "https://consequence.net/2026/12/rosalia-lux-concert-film-review/",
+          "published": "2026-12-21",
+          "summary": "Arriving on Prime Video this Christmas Eve, the concert film offers a privileged perspective on the meticulous craftsmanship behind Rosalía’s most ambitious tour. Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review Pedro Camacho"
+        },
+        {
+          "title": "Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show",
+          "url": "https://consequence.net/2026/12/gallows-reunite-frank-carter/",
+          "published": "2026-12-21",
+          "summary": "Carter spent the last couple of years as Sex Pistols' frontman. Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show Spencer Kaufman"
+        },
+        {
+          "title": "Ticketmaster’s Holiday Sale Offers Half-Price and Two-for-One Tickets",
+          "url": "https://consequence.net/2026/12/ticketmaster-holiday-ticket-deal-2026/",
+          "published": "2026-12-21",
+          "summary": "Save on select concert tickets with two-for-one deals, half-price offers, and discounted four-packs through December 31st. Ticketmaster’s Holiday Sale Offers Half-Price and Two-for-One Tickets Scoop Harrison"
+        },
+        {
+          "title": "Frankie Valli Dead at 92",
+          "url": "https://consequence.net/2026/12/frankie-valli-dead-at-92/",
+          "published": "2026-12-21",
+          "summary": "The Four Seasons' famous falsetto earned seven Hot 100 chart-toppers throughout his career. Frankie Valli Dead at 92 Bryan Kress"
+        },
+        {
+          "title": "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
+          "url": "https://consequence.net/2026/12/six-sex-buenos-aires-homecoming-review/",
+          "published": "2026-12-20",
+          "summary": "The Argentine club music star and her devoted audience turned C Art Media into a playground for fantasy and self-expression. Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist Jorge Farah"
+        }
+      ]
+    },
+    "nme": {
+      "label": "NME",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "Today’s Wordle answer and hints for #2012 on December 22",
+          "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+          "published": "2026-12-22",
+          "summary": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2012 on December 22 appeared first on NME ."
+        },
+        {
+          "title": "‘Connections’ answers and hints for today, December 22",
+          "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+          "published": "2026-12-22",
+          "summary": "Here are hints, groups and answers for 'Connections' #1290 The post ‘Connections’ answers and hints for today, December 22 appeared first on NME ."
+        },
+        {
+          "title": "Globle answer today – here’s the answer and hints for December 22",
+          "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+          "published": "2026-12-22",
+          "summary": "Where in the world? The post Globle answer today – here’s the answer and hints for December 22 appeared first on NME ."
+        },
+        {
+          "title": "Framed answer today – here’s the solution for December 22",
+          "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+          "published": "2026-12-22",
+          "summary": "You’ve been framed The post Framed answer today – here’s the solution for December 22 appeared first on NME ."
+        },
+        {
+          "title": "The Smashing Pumpkins to perform on ‘Dick Clark’s New Year’s Rockin’ Eve’ – with My Chemical Romance’s Frank Iero on guitar",
+          "url": "https://www.nme.com/news/music/the-smashing-pumpkins-to-perform-on-dick-clarks-new-years-rockin-eve-with-my-chemical-romances-frank-iero-on-guitar-3979551",
+          "published": "2026-12-21",
+          "summary": "Other performers on the night include RAYE, Carly Rae Jepsen, JADE, and Earth, Wind & Fire The post The Smashing Pumpkins to perform on ‘Dick Clark’s New Year’s Rockin’ Eve’ – with My Chemical Romance’s Frank Iero on guitar appeared first on NME ."
+        },
+        {
+          "title": "Kendrick Lamar’s movie with ‘South Park’ creators no longer going ahead",
+          "url": "https://www.nme.com/news/film/kendrick-lamars-movie-with-south-park-creators-no-longer-going-ahead-3979520",
+          "published": "2026-12-21",
+          "summary": "The long-delayed film is still moving forward at Paramount, but without the rapper's involvement as a producer The post Kendrick Lamar’s movie with ‘South Park’ creators no longer going ahead appeared first on NME ."
+        },
+        {
+          "title": "Yacht rock king Michael McDonald on his “validating” ‘GTA 6’ anthem ‘Starting From Zero’",
+          "url": "https://www.nme.com/features/gaming-features/michael-mcdonald-interview-grand-theft-auto-gta6-starting-from-zero-justice-yacht-rock-3979527",
+          "published": "2026-12-21",
+          "summary": "The Doobie Brothers icon talks teaming up with Justice and getting mocked on ‘Family Guy’ The post Yacht rock king Michael McDonald on his “validating” ‘GTA 6’ anthem ‘Starting From Zero’ appeared first on NME ."
+        },
+        {
+          "title": "One in five songs listened to this week will be Christmas songs",
+          "url": "https://www.nme.com/news/music/one-in-five-songs-listened-to-this-week-will-be-christmas-songs-3979521",
+          "published": "2026-12-21",
+          "summary": "New research also suggests that more than half of Gen Z secretly listen to festive music earlier in the year than they admit The post One in five songs listened to this week will be Christmas songs appeared first on NME ."
+        },
+        {
+          "title": "Lily Allen admits she has no desire “to be bigger” as she reflects on “wild ride” of ‘West End Girl’",
+          "url": "https://www.nme.com/news/music/lily-allen-admits-she-has-no-desire-to-be-bigger-as-she-reflects-on-wild-ride-of-west-end-girl-3979499",
+          "published": "2026-12-21",
+          "summary": "The singer said using social media to promote her work made her \"feel like a drug dealer\", as she teased her \"next era\" The post Lily Allen admits she has no desire “to be bigger” as she reflects on “wild ride” of ‘West End Girl’ appeared first on NME ."
+        },
+        {
+          "title": "Oasis fan accused of exaggerating hearing loss after attending reunion gig awarded over £1million in NHS compensation",
+          "url": "https://www.nme.com/news/music/oasis-fan-accused-exaggerating-hearing-loss-reunion-gig-awarded-1million-nhs-3979513",
+          "published": "2026-12-21",
+          "summary": "The judge rejected claims that the man's attendance at concerts undermined the severity of his condition The post Oasis fan accused of exaggerating hearing loss after attending reunion gig awarded over £1million in NHS compensation appeared first on NME ."
+        }
+      ]
+    },
+    "billboard": {
+      "label": "Billboard",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More",
+          "url": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-lele-pons-greeicy-1236411708/",
+          "published": "2026-12-22",
+          "summary": "The couple has yet to publicly confirm their weekend wedding."
+        },
+        {
+          "title": "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online",
+          "url": "https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-for-parents-2026-buy-shop-online-1236374289/",
+          "published": "2026-12-22",
+          "summary": "Cheers to another year of being the best gift giver in the family — we won't take credit."
+        },
+        {
+          "title": "Britney Spears Defends Justin Timberlake & Calls Out Anyone ‘Trying to Make Us Go Head-to-Head’ After His Docuseries",
+          "url": "https://www.billboard.com/music/pop/britney-spears-defends-justin-timberlake-memoir-regrets-1236411685/",
+          "published": "2026-12-22",
+          "summary": "The pop star also expresses regret over some of the \"sensitive topics\" she addressed in her 2023 memoir The Woman in Me ."
+        },
+        {
+          "title": "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’",
+          "url": "https://www.billboard.com/music/latin/sergio-dias-os-mutantes-retires-atypical-parkinsonism-1236411664/",
+          "published": "2026-12-22",
+          "summary": "Sweet Relief Musicians Fund has created a fund to support the Brazilian musician with his medical expenses."
+        },
+        {
+          "title": "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
+          "url": "https://www.billboard.com/music/music-news/womack-sisters-dick-clarks-new-years-rockin-eve-2026-lineup-1236411630/",
+          "published": "2026-12-21",
+          "summary": "The previously announced performers include Hilary Duff, Charlie Puth, Lainey Wilson & more."
+        },
+        {
+          "title": "Frankie Valli’s Cause of Death Revealed",
+          "url": "https://www.billboard.com/music/music-news/frankie-valli-cause-of-death-revealed-1236411545/",
+          "published": "2026-12-21",
+          "summary": "The Four Seasons vocalist died at age 92."
+        },
+        {
+          "title": "Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina",
+          "url": "https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/",
+          "published": "2026-12-21",
+          "summary": "The singer shared some moments from the celebration on his social media."
+        },
+        {
+          "title": "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
+          "url": "https://www.billboard.com/lists/nick-cannon-baby-mamas-women-he-has-kids-with/",
+          "published": "2026-12-21",
+          "summary": "The Masked Singer host has fathered 12 children, nine of which arrived in the span of about two years."
+        },
+        {
+          "title": "The Best Home Saunas To Turn Your Home Into a Relaxing Spa",
+          "url": "https://www.billboard.com/culture/product-recommendations/best-home-saunas-to-buy-1235610169/",
+          "published": "2026-12-21",
+          "summary": "It’s time to put yourself first. Shop the best outdoor, indoor and portable saunas for your home."
+        },
+        {
+          "title": "12 Kids & Counting: A Full List of Nick Cannon’s Children",
+          "url": "https://www.billboard.com/lists/nick-cannon-kids-names-moms/",
+          "published": "2026-12-21",
+          "summary": "Billboard is keeping track so you don't have to."
+        }
+      ]
+    },
+    "mbw": {
+      "label": "Music Business Worldwide",
+      "track": "T2-선점",
+      "count": 0,
+      "items": []
+    },
+    "starnews": {
+      "label": "스타뉴스",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "차인표 \"윤경호, 말 많은 신인인 줄 알았는데..틀면 나와\" [스타현장]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212081895801",
+          "published": null,
+          "summary": "배우 차인표가 영화 '크로스2'로 처음 호흡을 맡은 윤경호에 대한 에피소드를 전했다. 22일 오전 서울 마포구 호텔 나루 엠갤러리에서 넷플릭스 영화 '크로스2' 제작보고회가 열렸다. 이날 행사에는 황정민, 염정아, 정만식, 윤경호, 임성재, 차인표, 김국희, 이명훈 감독이 참석했다. '크로스2'는 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ..."
+        },
+        {
+          "title": "윤경호 '사랑해 준 팬들에게 큰절 올려요'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212112485634",
+          "published": null,
+          "summary": "배우 윤경호가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에서 팬들을 향해 큰절을 하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다...."
+        },
+        {
+          "title": "염정아 '취향저격!'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212082646116",
+          "published": null,
+          "summary": "배우 염정아가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "황정민X염정아, 두 번째 부부 호흡..\"정말 찰떡궁합\" [크로스2][종합]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211440248114",
+          "published": null,
+          "summary": "배우 황정민 염정아가 부부로 다시 돌아왔다. 22일 오전 서울 마포구 호텔 나루 엠갤러리에서 넷플릭스 영화 '크로스2' 제작보고회가 열렸다. 이날 행사에는 황정민, 염정아, 정만식, 윤경호, 임성재, 차인표, 김국희, 이명훈 감독이 참석했다. '크로스2'는 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, '강무'(황정민 분)와 '미선'(염정아 분..."
+        },
+        {
+          "title": "염정아 '카리스마 폭발!'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212073889796",
+          "published": null,
+          "summary": "배우 염정아가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "답변하는 '크로스2' 이명훈 감독[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212062534752",
+          "published": null,
+          "summary": "이명훈 감독이 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 질문에 답하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "황정민-염정아 '크로스2, 사랑해 주세요'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212034585490",
+          "published": null,
+          "summary": "배우 황정민, 염정아가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된..."
+        },
+        {
+          "title": "'전례 없던 EPL 퇴출' 맨시티 대위기, 유죄 판결→최종 징계 확정... '무려 1조 6500억' 허위 계약",
+          "url": "https://www.starnewskorea.com/sports/2026/12/22/2026122210023550871",
+          "published": null,
+          "summary": "잉글랜드 프리미어리그(EPL)의 거함 맨체스터 시티가 구단 역사상 최악의 위기 앞에 섰다. 재정 규정 위반 혐의에 대한 항소 심리가 마무리된 가운데, 항소가 기각될 경우 사실상 강등은 물론이고 최악의 경우 리그 퇴출 가능성까지 제기되고 있다. 영국 매체 'BBC'는 22일(한국시간) \"프리미어리그 재정 규정 위반으로 유죄 판결을 받은 맨시티의 항..."
+        },
+        {
+          "title": "황정민-염정아 '크로스2, 믿고 보세요'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212025380917",
+          "published": null,
+          "summary": "배우 황정민, 염정아가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된..."
+        },
+        {
+          "title": "황정민 '다시 만난 크로스 부부'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212014743633",
+          "published": null,
+          "summary": "배우 황정민, 염정아가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된..."
+        },
+        {
+          "title": "황정민-염정아 '돌아온 크로스'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122212004998753",
+          "published": null,
+          "summary": "배우 황정민, 염정아가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된..."
+        },
+        {
+          "title": "정만식 '여유로운 미소'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211594726378",
+          "published": null,
+          "summary": "배우 정만식이 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "정만식 '크로스2, 믿고 보세요'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211585453306",
+          "published": null,
+          "summary": "배우 정만식이 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "정만식 '깜찍 브이'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211581171901",
+          "published": null,
+          "summary": "배우 정만식이 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "정만식 '크로스2, 기대하세요'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211571546311",
+          "published": null,
+          "summary": "배우 정만식이 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "윤경호 '크로스2, 사랑해 주세요'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211553527405",
+          "published": null,
+          "summary": "배우 윤경호가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "윤경호 '악당의 손하트'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211535163266",
+          "published": null,
+          "summary": "배우 윤경호가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "윤경호 '깜찍한 악당 곰돌이'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211523369401",
+          "published": null,
+          "summary": "배우 윤경호가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "윤경호 '폭발하는 악당 카리스마'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211514858821",
+          "published": null,
+          "summary": "배우 윤경호가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "고개 숙인 이지혜, '자녀 특혜 논란' 인정했다..\"리센느와 무대, 내가 딸에 제안\" [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211472474007",
+          "published": null,
+          "summary": "그룹 샵 출신 방송인 이지혜가 '연예인 자녀 특혜' 논란을 일으켜 뭇매를 맞고 결국 고개를 숙였다. 앞서 15일 방송된 SBS '동상이몽2-너는 내 운명'(이하 '동상이몽2') 466회에선 이지혜가 딸 태리 양과 관련 남다른 행보를 밝혀 시청자들의 이목을 집중시켰다. 무려 '2026 SBS 연예대상' 특별 축하 무대를 준비하고 있다는 것. 특히 이지혜 ..."
+        },
+        {
+          "title": "윤경호 '카리스마 폭발'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211510639712",
+          "published": null,
+          "summary": "배우 윤경호가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "암 투병 겪은 진성 \"지금도 건강한 편은 아냐..수술 고민 중\" 건강 상태 고백 [남겨서]",
+          "url": "https://www.starnewskorea.com/broadcast-show/2026/12/22/2026122211435528107",
+          "published": null,
+          "summary": "가수 진성과 박군이 눈물 없이 들을 수 없는 인생사를 고백했다. 진성과 박군은 지난 21일 방송된 tvN STORY 예능 프로그램 '남겨서 뭐하게' 부산 기장 편에 동반 출연했다. 기장에 도착한 진성은 부산을 대표하는 명곡 '돌아와요 부산항에'를 라이브 무대 선보였다. 진성은 가수이자 농부로 살아가는 근황을 전했다. 그는 \"농촌 출신이라 ..."
+        },
+        {
+          "title": "임성재 '크로스2, 기대하세요'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211502299355",
+          "published": null,
+          "summary": "배우 임성재가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "임성재 '힙쟁이 도굴꾼'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211491929703",
+          "published": null,
+          "summary": "배우 임성재가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        },
+        {
+          "title": "임성재 '도굴 댄스'[★포토]",
+          "url": "https://www.starnewskorea.com/star/2026/12/22/2026122211483567020",
+          "published": null,
+          "summary": "배우 임성재가 22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서 진행된 넷플릭스 영화 '크로스2' 제작발표회에 참석해 포즈를 취하고 있다. 정체불명의 조직으로부터 우리나라의 문화재가 탈취되고, ‘강무’와 ‘미선’ 부부가 문화재 유출을 막기 위한 일생일대의 작전에 뛰어들며 벌어지는 이야기를 그린 오락 액션 영화 '크로스2'는 오는 25일 공개된다. /2..."
+        }
+      ]
+    },
+    "isplus": {
+      "label": "일간스포츠",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "‘크로스2’ 차인표, ‘핑계고 대상’ 윤경호 몰랐다 “신인인 줄 알고 격려 문자해”",
+          "url": "https://isplus.com/article/view/isp202612220066",
+          "published": "2026-12-22",
+          "summary": "배우 차인표가 윤경호의 인기를 몰랐다며 사과했다.22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서는 넷플릭스 영화 &lsquo;크로스2&rsquo; 제작보고회가 진행됐다. 이 자리에는 배우 황정민, 염정아, 정만식, 윤경호, 임성재, 차인표, 김국희와 이명훈 감독이 참석했다.이날 차인표는 &ldquo;이번 작품을 통해 윤경호를 개인적으로 처음 본게 아니라 화면에서도 본 적이 없다&rdquo;고 고백했다.이어 &ldquo;신인인 줄 알았고, 신인 치고는 말이 많으셔서 성격이 굉장히 좋구나 생각했다. 마지막 촬영을 마치고 내게 사진을 찍자고 해서 역시 신인이라고 생각했다&rdquo;고 덧붙여 웃음을 안겼다.그후 윤경호는 차인표에게 둘이 찍은 사진을 보내왔고, 차인표는 &ldquo;앞으로도 지금처럼 좋은 연기"
+        },
+        {
+          "title": "‘핑계고 대상’ 윤경호, ‘크로스2’ 빌런 변신 “러블리함 내려놨다”",
+          "url": "https://isplus.com/article/view/isp202612220062",
+          "published": "2026-12-22",
+          "summary": "배우 윤경호가 &lsquo;러블리&rsquo;를 내려놓고 &lsquo;빌런&rsquo;으로 돌아온다.22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서는 넷플릭스 영화 &lsquo;크로스2&rsquo; 제작보고회가 진행됐다. 이 자리에는 배우 황정민, 염정아, 정만식, 윤경호, 임성재, 차인표, 김국희와 이명훈 감독이 참석했다.이날 윤경호는 &ldquo;&lsquo;핑계고&rsquo; 대상에 대한 이야기를 (하면 되냐)&rdquo;라고 운을 떼며 &ldquo;저도 &lsquo;크로스&rsquo;를 재밌게 본 팬으로서 전 세계적으로 사랑받았단 사실이 반가웠다&rdquo;며 &ldquo;두 선배님(황정민, 염정아)과 영화 속의 대척점에서 무언가를 할 수 있다는 게 설렜다&rdquo;고 출연 계기를 말했다.이어"
+        },
+        {
+          "title": "‘크로스2’ 염정아 “황정민 든든해…참여 당연한 작품”",
+          "url": "https://isplus.com/article/view/isp202612220061",
+          "published": "2026-12-22",
+          "summary": "배우 염정아가 &lsquo;크로스2&rsquo;로 돌아온 소감을 밝혔다.22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서는 넷플릭스 영화 &lsquo;크로스2&rsquo; 제작보고회가 진행됐다. 이 자리에는 배우 황정민, 염정아, 정만식, 윤경호, 임성재, 차인표, 김국희와 이명훈 감독이 참석했다.이날 염정아는 &ldquo;많은 분이 사랑해주신 덕에 &lsquo;크로스2&rsquo;를 다시 만나게 되어 좋다. 대본이 잘 쓰여져있고, 스케일이 커져 읽는 재미가 있었다. 참여하는게 당연한 작품&rdquo;이라고 말했다.이어 &ldquo;어떤 사고로 인해 미선이 시골로 좌천이 되는데, 무료한 생활 중 대통령의 특명을 받고 엄청난 작전에 참여하면서 더 적극적이고 더 거침없는 미선을 볼 수 있을 것&rdquo;이"
+        },
+        {
+          "title": "‘크로스2’ 황정민 “염정아 눈치 봤지만…지금은 찰떡궁합”",
+          "url": "https://isplus.com/article/view/isp202612220060",
+          "published": "2026-12-22",
+          "summary": "배우 황정민이 &lsquo;크로스2&rsquo;가 제작된 소감을 밝혔다.22일 오전 서울 마포구 호텔 나루 서울 엠갤러리에서는 넷플릭스 영화 &lsquo;크로스2&rsquo; 제작보고회가 진행됐다. 이 자리에는 배우 황정민, 염정아, 정만식, 윤경호, 임성재, 차인표, 김국희와 이명훈 감독이 참석했다.이날 황정민은 &ldquo;먼저 &lsquo;진짜?&rsquo;라고 생각했다. 1편 끝나고 나서 2편이 나오면 좋겠단 생각을 개인적으로 했는데 2편을 제작한다는 이야기를 들었다&rdquo;며 &ldquo;2편에서 재밌게 풀어낼 이야기가 많겠구나 너무 기뻐했다&rdquo;고 말했다.이어 &ldquo;1편에서는 베테랑 주부 역할이 많았다면 이번엔 특수요원의 역할이 더욱 많아진다. 훨씬 액션이 디테일 해졌고, (염정"
+        },
+        {
+          "title": "양홍원, 원현주와 이혼 후 팔로워 감소에 분노… “진짜 X같네” [IS하이컷]",
+          "url": "https://isplus.com/article/view/isp202612220065",
+          "published": "2026-12-22",
+          "summary": "래퍼 양홍원이 이혼 후 줄어든 사회관계망서비스(SNS) 팔로워 수에 불쾌감을 드러냈다.양홍원은 22일 자신의 SNS에 &ldquo;팔로우 떨어지는 거 진짜 X같네. 너네가 뭘 안다고 날 떠나고 X랄들이야. 다시 해라&rdquo;라는 글을 올렸다.최근 불거진 사생활 논란 이후 자신을 떠나는 팔로워들을 향해 불만을 표출한 것으로 보인다. 이날 기준 양홍원의 인스타그램 팔로워 수는 약 56만6000명이다.양홍원은 최근 모델 출신 인플루언서 원현주와 합의 이혼했다. 두 사람은 2017년 무렵부터 교제를 이어왔으며 2023년 혼인신고를 마쳤다. 2024년에는 딸을 품에 안았고, 유튜브 채널 &lsquo;양홍원의 육아일기&rsquo;를 통해 육아 일상과 결혼 준비 과정을 공개하며 대중과 소통해왔다.두 사람은 혼인신고 "
+        },
+        {
+          "title": "[영상] ‘크로스2’ 황정민X염정아X정만식X윤경호 외, ‘국보급 문화재를 지켜라!’…한층 업그레이드된 ‘크로스 부부’의 귀환!",
+          "url": "https://isplus.com/article/view/isp202612220064",
+          "published": "2026-12-22",
+          "summary": "배우 황정민, 염정아, 정만식, 윤경호, 임성재, 차인표, 김국희, 이명훈 감독이 22일 오전 서울 마포 호텔 나루에서 열린 넷플릭스 영화 &lsquo;크로스2&rsquo; 제작보고회에 참석했다. &lsquo;크로스 2&rsquo;는 정체불명의 조직에 우리나라 문화재를 빼앗기자 강무(황정민 분)와 미선(염정아 분) 부부가 문화재 유출을 막기 위한 작전에 뛰어들면서 벌어지는 이야기를 그린 오락 액션 영화다. 25일 넷플릭스에서 공개. 정다이 기자 diana23@edaily.co.kr /2026.12.22"
+        },
+        {
+          "title": "김희애 백허그하는 노상현…‘골드디거’ 보는 이들 숨죽이게 할 만남",
+          "url": "https://isplus.com/article/view/isp202612220063",
+          "published": "2026-12-22",
+          "summary": "김희애와 노상현이 서로의 세계를 깊숙이 파고든다.오는 2027년 1월 23일 오후 10시 40분 첫 방송될 JTBC 새 토일드라마 &lsquo;골드디거&rsquo;에서 성공 가도를 달려온 여자 민영주(김희애)와 마성의 매력을 지닌 남자 정재희(노상현)의 미묘한 관계를 엿볼 수 있는 메인 포스터를 공개, 이들의 이야기를 기다려지게 만들고 있다.&lsquo;골드디거&rsquo;는 성공한 중년여자에게 다가온 치명적인 젊은 남자의 미스터리 로맨스를 담은 작품이다. 공개된 포스터 속 민영주는 정재희의 품에 온전히 몸을 맡긴 채 고개를 뒤로 젖히고 있다. 정재희를 거부하지 않는 것일까, 못하는 것일까. 지금 이 순간 민영주의 머릿속을 스치는 생각은 무엇일지 호기심을 자극한다.민영주를 안은 정재희 역시 그녀의 단추를 하"
+        },
+        {
+          "title": "트럼프 자국 우선주의 내세우더니 '이제 대학스포츠도 제한'...골프 유망주들 어쩌나",
+          "url": "https://isplus.com/article/view/isp202612220059",
+          "published": "2026-12-22",
+          "summary": "자국 우선주의를 내세우고 있는 도널드 트럼프 미국 대통령이 대학스포츠보호법(PCSA)을 찬성하고 나섰다. 미국 대학스포츠팀에서 뛰는 외국인 선수를 20% 이하로 제한하는 법안이라 한국의 골프와 테니스 유망주들에게 적지 않은 영향을 미칠 것으로 전망된다. AP 통신 등 미국 현지 언론에 따르면 미국 상원은 20일(현지시간) 대학스포츠보호법을 찬성 71표, 반대 27표로 가결했다. 이 법안은 15일 하원을 통과하는 과정에서 일부 조항이 수정돼 상원으로 넘겨졌다. 법안에는 2029년 7월부터 모든 종목의 대학 스포츠팀 선수 명단에서 외국인 비율이 20%를 넘지 못하도록 하는 내용이 담겼다.트럼프 대통령은 &ldquo;대학 미식축구 플레이오프 경기 중에 서명하면 좋겠다&rdquo;는 발언을 하는 등 법안을 반기고 "
+        },
+        {
+          "title": "‘평균 19.1점’ 굿윈 과감히 보냈다…5연승 LG, 올루조비 택한 배경은",
+          "url": "https://isplus.com/article/view/isp202612220058",
+          "published": "2026-12-22",
+          "summary": "프로농구 창원 LG가 센터 올루페미 올루조비(30&middot;2m7cm)를 영입해 골밑을 보강했다.LG는 22일 오전 \"외국인 선수 아치 굿인(32&middot;1m93cm)을 올루조비로 교체한다\"고 전했다.애초 LG는 새 시즌을 앞두고 가드 굿인과 센터 아셈 마레이로 외국인 선수를 구성했다. 빼어난 수비력을 갖춘 기존 팀 컬러에, 공격형 가드인 굿윈을 활용해 공격력을 극대화하기 위함이었다.하지만 LG는 21일 오전 기준 올 시즌 평균 84.2실점(5위)이라는 평범한 수치에 머물렀다. 2&middot;3쿼터에 한해 외국인 선수가 동시에 뛸 수 있는 올 시즌, 높이 싸움에서 밀리며 어려움을 겪은 탓이다. 굿윈은 23경기 출전해 평균 24분40초 동안 19.1점 4.2리바운드 2.4어시스트를 기록했지만, 높이"
+        },
+        {
+          "title": "[IS 포커스] 키움 광폭 행보에 머쓱한 롯데, '내부 경쟁' 시너지 믿는다",
+          "url": "https://isplus.com/article/view/isp202612220057",
+          "published": "2026-12-22",
+          "summary": "롯데 자이언츠가 올겨울에도 외부 자유계약선수(FA) 시장에서 발을 빼는 모양새다. 내부적으로도 외야 센터라인 보강 필요성을 인정했지만, 대어&middot;준척급 영입은 무산됐다. 지난주 키움 히어로즈와 FA 중견수 김호령과 총액 55억원에 계약했다. KIA 타이거즈에서 11년 동안 뛴 그는 최근 2시즌 공격력 향상을 증명했다. 키움은 2011년 11월 이택근(현 롯데 단장) 이후 15년 만에 외부 FA(1군 공시 기준) 야수를 영입했고, 창단 이후 가장 많은 투자를 단행했다. 21일에는 마지막 남은 중견수 준척 자원 배정대가 사인 앤드 트레이드로 두산 베어스로 이적했다. 2021년 KT 위즈 통합 우승 주역인 그는 기간 3년 총액 14억원에 계약한 뒤 포수 김기연 외야수 천현재와 트레이드됐다. 중견수 수비를"
+        },
+        {
+          "title": "[오피셜] 황선홍의 대전, 9골 터뜨린 디오고와 재계약",
+          "url": "https://isplus.com/article/view/isp202612220056",
+          "published": "2026-12-22",
+          "summary": "국내 프로축구 K리그1(1부) 대전하나시티즌이 올 시즌 팀의 1부 준우승을 이끈 핵심 공격수 디오고(30&middot;브라질)와 재계약했다. 내년 시즌 1부 우승을 노리는 대전은 주축 외국인 공격수와 동행을 이어간다.대전 구단은 22일 이같은 내용의 보도자료를 전달했다. 구단은 &lsquo;올 시즌 대전에 합류한 디오고는 생애 첫 아시아 무대 도전이라는 환경에서도 남다른 적응력을 보이며 K리그에 안착했다. 특히 시즌 후반기 팀이 반등 발판을 마련하고 상승세를 타는 과정에서 결정적인 역할을 수행했다. 대전이 준우승을 달성하는 데 활약했다&rsquo;고 전했다.디오고는 올 시즌 리그 32경기에 출전해 9득점&middot;5도움을 기록했다. 팀 내 최다 득점. 대전은 '큰 키에도 불구하고 빠른 스피드를 보유하고 "
+        },
+        {
+          "title": "김프로·조성하, ‘진콘 어워즈’ 수상…“K콘텐츠 위상 높여”",
+          "url": "https://isplus.com/article/view/isp202612220054",
+          "published": "2026-12-22",
+          "summary": "크리에이터 김프로와 배우 조성하가 &lsquo;진콘 어워즈&rsquo;에서 수상의 영예를 안았다.22일 숏폼 비즈니스 기업 순이엔티에 따르면 김프로와 조성하는 지난 21일 서울 여의도 국회박물관에서 개최된 &lsquo;제43회 진콘 어워즈&rsquo;에서 수상했다.글로벌인플루언서협회(이하 진콘)가 주최하고 문화체육관광부와 서울시가 후원하는 &lsquo;진콘 어워즈&rsquo;는 콘텐츠와 문화&middot;예술 활동을 통해 국내외에 긍정적인 영향력을 전파한 인물을 발굴해 조명하는 시상식이다.유튜브 구독자 1억 3500만 명을 보유한 김프로는 기발하고 유쾌한 코미디 콘텐츠를 통해 언어와 국경의 장벽을 넘어 한국 디지털 콘텐츠의 세계화에 기여한 공로를 인정받았다.조성하는 신인 감독들의 작품에 노개런티로 출연하는 "
+        },
+        {
+          "title": "커리어 첫 4G 연속 두 자릿수 득점...정관장 반등 주역→토종 에이스로 거듭난 '충무 쯔위' 박혜민",
+          "url": "https://isplus.com/article/view/isp202612220048",
+          "published": "2026-12-22",
+          "summary": "이제 외모보다 실력으로 더 빛나고 있다. '충무 쯔위' 박혜민(정관장)이 '토종 에이스'로 거듭났다. 여자 프로배구 정관장은 2026~27시즌 정규리그 첫 10경기에서 3승 7패로 고전했다. GS칼텍스와의 1라운드 6차전부터 SOOP을 상대한 2라운드 4차전까지 5연패를 당하기도 했다. 흔들리던 정관장은 최근 치른 세 경기에서 모두 승리하며 5할 승률에 다가섰다. 지난 13일에는 리그 1위였던 GS칼텍스까지 잡았다. 3연승 주역은 국내 아웃사이드 히터 박혜민이다. 그는 외국인 선수 반야 부키리치, 아시아쿼터 선수 종휘와 함께 '삼각편대' 한 축을 맡아 정관장의 공격력 향상에 기여했다. 16일 흥국생명전에서는 올 시즌 최고 공격 성공률(50%)을 기록했고, 20일 SOOP전에서는서브에이스만 4개 해냈다. 20"
+        },
+        {
+          "title": "LG 떠나는 '우승 포수' 박동원의 작별 편지 \"2년 뒤 은퇴 생각보다 4년 뛰고 싶었다\"",
+          "url": "https://isplus.com/article/view/isp202612220049",
+          "published": "2026-12-22",
+          "summary": "두산 베어스로 이적한 자유계약선수(FA) 박동원이 LG 트윈스 팬들에게 자필 편지로 작별 인사를 남겼다. 두산은 지난 21일 박동원과 계약금 26억원, 연봉 총액 12억원, 인센티브 12억원을 합쳐 총액 50억원에 계약을 체결했다고 밝혔다. 2023년 4년 총 65억원의 FA 계약으로 LG에 합류한 뒤 4년 동안 두 차례 우승을 이끌었던 그는 프로 4번째(히어로즈&rarr;KIA 타이거즈&rarr;LG&rarr;두산) 유니폼을 입는다. 박동원은 21일 아내의 SNS에 직접 쓴 2장 분량의 편지를 공개했다. 박동원은 \"4년 전 LG 트윈스와 계약했을 때 우승을 쉽게 이야기하기 어려운 분위기였지만, 4년이 지난 지금은 달라졌다. 두 번의 우승을 경험하면서 선수들 모두 우승을 당연한 목표로 생각하고 우승하지 못하"
+        },
+        {
+          "title": "칠레 스킨부스터 공식 론칭 에이피알 메디큐브, 중남미 공략 가속",
+          "url": "https://isplus.com/article/view/isp202612220050",
+          "published": "2026-12-22",
+          "summary": "대표 뷰티 브랜드 메디큐브의 스킨부스터를 앞세워 에이피알이 칠레 시장 확대에 속도를 내고 있다.에이피알은 22일 칠레 산티아고에서 지난달 28일 메디큐브 스킨부스터 공식 론칭 세미나를 성황리에 치렀다고 전했다. 현장에는 현지 의사 약 600명이 자리해 높은 관심을 나타냈으며, 지난해 10월 프리 론칭 행사로 제품을 알린 데 이어 이번 공식 세미나로 의료진 접점을 넓히며 본격 진출을 알렸다.세미나에서는 &lsquo;에이지알(AGE-R)&rsquo;과 &lsquo;에이지알 플러스 G(AGE-R PLUS G)&rsquo; 등 스킨부스터 2종의 특성과 활용법이 공유됐다. 연어 DNA 유래 PN(폴리뉴클레오타이드) 소재를 공통 기반으로 하되 분류와 투여 방식에 차이를 뒀다. &lsquo;에이지알&rsquo;은 점착성"
+        },
+        {
+          "title": "수백 년 전통 ‘반덩룽’ 함께 체험한 내외국인 교사·학생들",
+          "url": "https://isplus.com/article/view/isp202612220047",
+          "published": "2026-12-22",
+          "summary": "외국인 교사와 중국인 학생들이 어우러진 &lsquo;국제 반덩룽(板凳龍&middot;긴 의자를 이어 만든 용)&rsquo; 행렬이 안후이(安徽)성 황산(黃山)시 슈닝(休寧)현 유룽(右龍)촌의 옛 골목길에 나섰다. 중국 국가급 무형문화유산인 &lsquo;후이저우(徽州) 반덩룽&rsquo; 민속 체험에 동참하며 후이저우 전통문화의 고유한 색채를 접한 것이다.명나라 시기에 뿌리를 둔 후이저우 반덩룽은 수백 년 이어져 온 옛 후이저우 지역의 전통 민속놀이다. 머리&middot;몸통&middot;꼬리 세 부분으로 구성되는 점이 일반 용춤과 다르며, 몸통은 특별 제작한 나무 긴 의자 앞뒤를 맞물려 만든다. 민속 행사에서 의자 하나는 한 가정을 의미해 온 마을이 의자를 이어 긴 용을 완성하는 과정에는 단결과 화목, 복을"
+        },
+        {
+          "title": "[오피셜] MLB 락아웃 반사이익? KT, '빅리그 57승 투수' 마이클 로렌젠 영입",
+          "url": "https://isplus.com/article/view/isp202612220046",
+          "published": "2026-12-22",
+          "summary": "KT 위즈가 역대급 이력을 갖춘 외국인 투수를 영입했다. 주인공은 메이저리그(MLB)에서 57승을 거둔 마이클 로렌젠이다. KT는 22일 \"새 외국인 투수 마이클 로렌젠과 총액 100만 달러(계약금 20만 달러&middot;연봉 80만 달러)에 계약했다\"라고 발표했다. 2015년 신시내티 레즈 소속으로 빅리그에 데뷔한 로렌젠은 2026시즌까지 총 427경기(144선발)에 등판한 선수다. 2026시즌 LG 트윈스에서 뛰었던 MLB 112승 투수 카를로스 카라스코와 결줄 수 있는 기량과 이력을 갖춨다는 평가다. 2023시즌에는 9승을 거두기도 했다. 2026시즌에도 콜로라도 로키스&middot;토론토 블루제이스 소속으로 뛰며 풀타임 선발 투수 임무를 수행했다는 점이 눈길을 끈다. 통산 성적은 57승 68패 평균"
+        },
+        {
+          "title": "시험관 시술까지 공개했는데…에일리·최시훈, 1년 8개월 만 파경 “누구의 잘못 아냐” [종합]",
+          "url": "https://isplus.com/article/view/isp202612220045",
+          "published": "2026-12-22",
+          "summary": "가수 에일리와 배우 출신 사업가 최시훈이 파경을 맞은 가운데, 각자의 방식으로 심경을 전하며 서로의 앞날을 응원했다.에일리는 지난 21일 팬카페에 자필 편지를 올리며 &ldquo;먼저 이러한 소식을 전하게 되어 조심스러운 마음&rdquo;이라며 &ldquo;저와 최시훈 씨는 최근 부부로서의 인연을 마무리하고 서로의 앞날을 응원하는 관계로 남기로 결정했다&rdquo;고 밝혔다.이어 &ldquo;팬 여러분의 과분한 축복 속에 시작한 결혼인 만큼, 에일리언분들께 가장 먼저 말씀드리는 게 옳다는 생각에 이렇게 글을 남긴다&rdquo;며 &ldquo;서로를 존중하며 원만하게 잘 마무리했다. 앞으로도 가수 에일리로서 변함없이 좋은 음악과 무대로 인사드리겠다&rdquo;고 전했다. 최시훈 역시 22일 SNS를 통해 심경"
+        },
+        {
+          "title": "‘에일리와 파경’ 최시훈, 3개월 전 고백 재조명…“자랑스러운 사람 될 것” [왓IS]",
+          "url": "https://isplus.com/article/view/isp202612220044",
+          "published": "2026-12-22",
+          "summary": "배우 출신 사업가 최시훈이 가수 에일리와 결혼 2년 만에 파경을 맞은 가운데, 그의 과거 발언이 재조명되고 있다. 지난 9월 에일리와 최시훈의 유튜브 채널 &lsquo;일리네 결혼일기&rsquo;에는 &lsquo;여보 나 살 빼는 거지? 토마토 되는 거 아니지?&rsquo;라는 제목의 영상이 공개됐다.당시 최시훈은 &ldquo;자기(에일리)한테 사진 찍자고 할지 말지 고민했는데 누가 쳐다볼까 봐 못 찍었다. 부담스러웠다&rdquo;며 &ldquo;여긴 내가 올 자리가 아닌데라고 생각했다&rdquo;고 털어놨다. 이에 에일리는 &ldquo;이미 자랑스럽다&rdquo;고 위로했지만, 최시훈은 &ldquo;우리 부부 관계에서 난 자랑스러운 남편이겠지만, 누가 봐도 자기 옆에 있는 남자가 이런 자리에 있어도 의아하"
+        },
+        {
+          "title": "힐스코리아, 유기동물 사료 기부부터 입양 후 건강 관리까지 지원",
+          "url": "https://isplus.com/article/view/isp202612220043",
+          "published": "2026-12-22",
+          "summary": "2026년 한 해 유기동물 영양 관리와 복지 증진을 위해 기부한 사료가 약 28.5톤에 이른다고 힐스펫뉴트리션 코리아(이하 힐스코리아)가 밝혔다.지자체 유기동물 보호소 6곳(강릉&middot;양평&middot;남양주&middot;밀양&middot;제주&middot;사천)에는 약 18.6톤을 정기 후원했으며, 나비야사랑해 등 민간 동물보호단체에도 사료를 전달해 돌봄 활동을 뒷받침했다.유기동물 입양 플랫폼 포인핸드와 손잡고 입양 이후 건강 관리도 이어갔다. 이용자 댓글 수에 연동한 용인시동물보호협회 사료 기부와 입양 가정용 &lsquo;입양자 키트&rsquo; 제공이 대표적이며, 지정 병원 검진을 마친 반려동물&middot;보호자에게는 &lsquo;헬스 키트&rsquo;를 지원했다.이달 마무리된 &lsquo;시"
+        },
+        {
+          "title": "최시훈, 에일리와 이혼 후 첫 심경…“서로의 삶 존중” [전문]",
+          "url": "https://isplus.com/article/view/isp202612220042",
+          "published": "2026-12-22",
+          "summary": "배우 출신 사업가 최시훈이 가수 에일리와 이혼 심경을 밝혔다.최시훈은 22일 자신의 SNS에 &ldquo;오늘 전해진 소식으로 놀라셨을 분들께 먼저 죄송한 마음과 그동안 응원해주신 모든 분들께 감사한 마음을 전한다&rdquo;고 말문을 열었다.그는 &ldquo;오랜 시간 신중하게 대화를 나눈 끝에 부부로서의 인연을 마무리하기로 결정했다. 누구의 잘못도 아닌, 서로의 삶을 존중하기 위한 결정이었다&rdquo;며 &ldquo;비록 부부로서의 인연은 여기까지지만 서로의 앞날을 진심으로 응원하는 마음은 변함없다&rdquo;고 전했다.이어 &ldquo;앞으로도 가수 에일리의 음악과 앞날을 진심으로 응원하려고 한다&rdquo;고 덧붙였다.에일리 소속사 A2Z엔터테인먼트는 이날 공식 입장을 통해 &ldquo;에일리와 최"
+        },
+        {
+          "title": "뮤지·조현아, 90년대 명곡 ‘우리 다시’ 리메이크…멜로망스 정동환 편곡",
+          "url": "https://isplus.com/article/view/isp202612220041",
+          "published": "2026-12-22",
+          "summary": "뮤지와 어반자카파 조현아가 호흡을 맞춘 리메이크 싱글 &lsquo;우리 다시&rsquo;가 22일 오후 6시 공개된다.이소라&middot;김민종의 동명 1990년대 듀엣 발라드를 재해석한 곡으로, 원곡의 감성을 유지하면서도 현 감각에 맞춘 편곡을 더했다. &lsquo;널 사랑하지 않아&rsquo;, &lsquo;목요일 밤&rsquo;, &lsquo;그날에 우리&rsquo; 등으로 입지를 다진 조현아의 호소력과 섬세한 감정선의 뮤지가 만나 결이 다른 하모니를 이룬다.멜로망스 정동환이 편곡을 맡아 드라마틱한 스트링 선율로 두 보컬의 매력을 끌어올렸으며, 변치 않는 사랑을 담은 겨울 발라드로 여운을 전할 예정이다.유지희 기자 yjhh@edaily.co.kr"
+        },
+        {
+          "title": "오타니·저지가 멕시코 리그로 간다? MLB '직장폐쇄' 여파→쏟아지는 가상 시나리오",
+          "url": "https://isplus.com/article/view/isp202612220035",
+          "published": "2026-12-22",
+          "summary": "코로나 팬데믹으로 북미 스포츠가 셧다운됐던 2020년. 전 세계에서 유일하게 프로야구 리그를 운영하던 KBO리그는 유독 많은 관심을 받았다. 특유의 응원 문화와 배트 플립 장면이 메이저리그(MLB) 홈페이지에 자주 소개됐다. 다음 시즌은 멕시코 리그가 관심을 받을 것 같다. 현재 MLB가 샐러리캡을 두고 노사 갈등이 심화돼 직장폐쇄(락아웃)에 이르렀다. 스토브리그 초반 타릭 스쿠발이 뉴욕 메츠와 역대 투수 FA 최고액을 경신하는 등 활발한 협상이 이어졌지만, 현재 모든 활동에 브레이크가 걸렸다. 이런 상황에서 멕시코 리그(LMB)는 22일(한국시간) \"MLB 락아웃이 장기화돼 다음 시즌(2027) 개막이 지연될 경우 MLB 40인 로스터에 포함된 선수를 최대 6명까지 수용하기로 결정했다\"고 발표했다.MLB "
+        },
+        {
+          "title": "이현중, G리그 윈터 쇼케이스 최종전 12점·5R…외곽포 침묵 속 일정 마감",
+          "url": "https://isplus.com/article/view/isp202612220038",
+          "published": "2026-12-22",
+          "summary": "미국프로농구(NBA) 진입을 노리는 이현중(26&middot;립시티 리믹스)이 G리그 윈터 쇼케이스 마지막 경기에서 12득점 5리바운드 2어시스트를 기록했다. 다만 두 경기 연속 외곽슛 감각이 살아나지 않으며, 앞선 팁오프 토너먼트에서 뽐냈던 45%대 3점슛 위력을 NBA 스카우트진 앞에서 재현하지 못한 채 쇼케이스 일정을 마무리했다.포틀랜드 트레일블레이저스 산하 립시티는 22일(한국시간) 오전 7시 미국 플로리다주 올랜도 오렌지 카운티 컨벤션 센터에서 열린 윈터 쇼케이스 롱아일랜드 네츠(브루클린 네츠 산하)전에서 93-112로 크게 졌다. 선발로 나선 이현중은 야투 12개 중 3개(25.0%), 3점슛 5개 중 1개(20.0%) 성공에 그쳤다. 1쿼터 종료 10분 36초를 남기고 3점슛으로 첫 득점을 올렸"
+        },
+        {
+          "title": "포체티노 떠나 생긴 美 축구대표팀 사령탑 공석, 마르티네스가 맡는다",
+          "url": "https://isplus.com/article/view/isp202612220040",
+          "published": "2026-12-22",
+          "summary": "미국축구협회(USSF)는 공식 홈페이지를 통해 '세계적으로 풍부한 국제대회 지도 경험을 갖춘 로베르토 마르티네스(53) 감독을 미국 남자 축구대표팀 사령탑으로 선임했다'고 22일(한국시간) 발표했다. 이로써 마르티네스 신임 감독은 잉글랜드 프로축구 프리미어리그(EPL) 맨체스터 유나이티드(맨유) 사령탑으로 부임한 마우리시오 포체티노 감독의 공석을 메우게 됐다.마르티네스 감독의 경력은 화려하다. 2018 국제축구연맹(FIFA) 러시아 월드컵에서 벨기에를 이끌었다. 벨기에의 월드컵 역대 최고 성적은 3위를 기록했다. FIFA 랭킹 1위에 올려놓기도 했다. 2025년에는 포르투갈을 이끌고 스페인과의 결승전에서 승부차기 끝에 유럽축구연맹(UEFA) 네이션스리그 우승했다.클럽팀 경력도 갖고 있다. USSF는 'EPL"
+        }
+      ]
+    },
+    "yt_waterbomb": {
+      "label": "워터밤 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_pentaport": {
+      "label": "펜타포트 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_gmf": {
+      "label": "GMF 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_mintpaper": {
+      "label": "민트페이퍼",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_busanrock": {
+      "label": "부산국제록페스티벌",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    }
+  },
+  "titles": {
+    "izm": {
+      "label": "IZM",
+      "track": "T2-발견",
+      "total": 12,
+      "new": []
+    },
+    "indistreet": {
+      "label": "인디스트릿",
+      "track": "T2-선점",
+      "total": 40,
+      "new": [
+        "Today 산울림 김창훈 & 새로 결성한 록밴드 까망의 시노래 콘서트: 당신, 아프지마 12월 22일 (화) 오후 7:30 구름아래소극장 까망",
+        "Today 12월 4주차 어썸나이트 12월 22일 (화) 오후 7:30 언플러그드 라운지 문병현 소소 이문득 + 1",
+        "Today Moon Byul Fan Meeting [BDAY OFF THE RECORD : 1222] 12월 22일 (화) 오후 8:00 XSCALA(엑스칼라) 문별",
+        "Today 강허달림 소극장 콘서트: 강허달림, 한 달 (12/22) 12월 22일 (화) 오후 8:00 옵신 스페이스 강허달림",
+        "19:30 산울림 김창훈 & 새로 결성한 록밴드 까망의 시노래 콘서트: 당신, 아프지마 구름아래소극장 공연",
+        "19:30 12월 4주차 어썸나이트 언플러그드 라운지 공연",
+        "20:00 Moon Byul Fan Meeting [BDAY OFF THE RECORD : 1222] XSCALA(엑스칼라) 공연",
+        "20:00 강허달림 소극장 콘서트: 강허달림, 한 달 (12/22) 옵신 스페이스 공연",
+        "D-1 AZITO PLAY, 크리스마스 12월 23일 (수) 오후 7:00 아지토 라이브 홀 푸루푸라 순간기록부 세이로 + 3",
+        "D-1 I Wished On The Christmas Moon (12/23) 12월 23일 (수) 오후 7:30 과천시민회관 소극장 문미향 퀸텟 문미향",
+        "D-1 아지트 16번지 12월 23일 (수) 오후 7:30 언플러그드 라운지 한울 서지영",
+        "D-1 YEGNY 단독 콘서트 'Merry YEGNY!' 12월 23일 (수) 오후 8:00 살롱문보우 최예근(YEGNY)",
+        "D-1 오픈마이크 열린회로 12월 23일 (수) 오후 8:00 스페이스 한강 김다혜 천지욱 UROVA + 3",
+        "D-1 강허달림 소극장 콘서트: 강허달림, 한 달 (12/23) 12월 23일 (수) 오후 8:00 옵신 스페이스 강허달림",
+        "D-1 클럽웬즈데이 - 크리스마스 이틀전 12월 23일 (수) 오후 8:00 카페 언플러그드 홍대점 구구 우리",
+        "D-2 It.Side Holiday - CHRISTMAS EVE'n' 12월 24일 (목) 오후 6:00 심심(XIMXIM)"
+      ]
+    },
+    "ebs_space": {
+      "label": "EBS 스페이스 공감",
+      "track": "T2-발견",
+      "total": 40,
+      "new": []
+    }
+  },
+  "failures": [
+    {
+      "key": "reddit_indieheads",
+      "kind": "rss",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "reddit_hiphopheads",
+      "kind": "rss",
+      "error": "HTTP 429"
+    },
+    {
+      "key": "khan_music",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "khan_ent",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphople",
+      "kind": "titles",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphopplaya",
+      "kind": "titles",
+      "error": "HTTP 429"
+    },
+    {
+      "key": "eyesmag",
+      "kind": "titles",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "glowupmag",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "weiv",
+      "kind": "titles",
+      "error": "fetch failed"
+    },
+    {
+      "key": "visla",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "rhythmer",
+      "kind": "titles",
+      "error": "fetch failed"
+    }
+  ]
+}
