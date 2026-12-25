@@ -1,10 +1,10 @@
-# PLOT 데일리 브리프 — 2026-12-24
+# PLOT 데일리 브리프 — 2026-12-25
 
 > 급등 기준: 전일 대비 +15 이상 · 데이터: kworb (24~48h 지연 가능)
 
-> 수집: Spotify KR 200곡 · YouTube KR 20곡 · 비교 기준 2026-12-23
+> 수집: Spotify KR 200곡 · YouTube KR 20곡 · 비교 기준 2026-12-24
 
-> 밀도(Spotify 200 중 워치리스트): 54곡 · 27.0% (2026-12-23 대비 ▼1.5p)
+> 밀도(Spotify 200 중 워치리스트): 54곡 · 27.0% (2026-12-24 대비 =0.0p)
 
 ## 오늘의 노래 후보
 _발견 — 진입 중 신곡·상승 곡·워치리스트 안정 히트_
@@ -190,19 +190,9 @@ _…외 1곡_
 ## 원자료
 
 ### Spotify KR 일간 (200곡)
-_비교 기준: 2026-12-23_
+_비교 기준: 2026-12-24_
 ### 신규 진입
-- **168위** GyeongseoYeji - If you lovingly call my name (w/ Jeon Gunho ) (RE) · Days 554
-- **170위** Jin - Don’t Say You Love Me (RE) · Days 571
-- **178위** ILLIT - I'll Like You (RE) · Days 25
-- **179위** Leessang - 헤어지지 못하는 여자, 떠나가지 못하는 남자 Can't Breakup Girl, Can't Breakaway Boy (w/ Jung In ) (RE) · Days 66
-- **183위** Baek Z Young - 사랑 안해 (RE) · Days 2
-- **193위** Bank - Can't Have You (RE) · Days 150
-- **195위** Justin Bieber - Love Yourself (RE) · Days 1815
-- **196위** Lim Young Woong - Love Always Runs Away RE (RE) · Days 89
-- **198위** Lim Young Woong - Grain of Sand RE (RE) · Days 85
-- **199위** Supreme Team - Then Then Then (w/ Youngjun ) (RE) · Days 50
-- **200위** Standing Egg - O rae dwaen no lae (RE) · Days 44
+없음
 ### 급등 (+15↑)
 - **70위** D-Hack - OHAYO MY NIGHT (w/ PATEKO ) (+19) · Days 758
 - **85위** GOT7 - 하지하지마 (+15) · Days 35
@@ -289,7 +279,7 @@ _비교 기준: 2026-12-23_
 - **200위** Standing Egg - O rae dwaen no lae (RE) · Days 44  ← **스탠딩에그**
 
 ### YouTube KR 일간 (20곡)
-_비교 기준: 2026-12-23_
+_비교 기준: 2026-12-24_
 ### 신규 진입
 없음
 ### 급등 (+15↑)
