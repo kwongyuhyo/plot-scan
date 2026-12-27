@@ -1,11 +1,11 @@
-# PLOT 피드 수집 — 2026-12-26
+# PLOT 피드 수집 — 2026-12-27
 
 > GitHub Actions가 수집. 브리프는 이 파일을 읽는다(RSS 직접 페치 불가 우회).
 > 트랙 표기는 `셀렉션-기준-정본.md` 의 T1/T2 슬롯과 대응한다.
 
 ## ⚠️ 수집 실패 11건
 - `reddit_indieheads` (rss) — HTTP 404
-- `reddit_hiphopheads` (rss) — HTTP 404
+- `reddit_hiphopheads` (rss) — HTTP 429
 - `khan_music` (rss) — HTTP 403
 - `khan_ent` (rss) — HTTP 403
 - `hiphople` (titles) — HTTP 403
@@ -21,27 +21,23 @@
 ### IZM · T2-발견 — 신규 0 / 전체 12
 _전일 대비 신규 없음_
 
-### 인디스트릿 · T2-선점 — 신규 20 / 전체 40
-- D-1 오륜구동 라이브 공연 12월 27일 (일) 오전 12:00 허밋 오륜구동
-- D-1 HANIL FES Vol.9 12월 27일 (일) 오후 12:00 프리즘홀 ハチャして Midnight Syndrome HAKAZE + 5
-- D-1 H: ONE CONCERT (12/27) 12월 27일 (일) 오후 1:00 GB가빈아트홀 HITGS
-- D-1 음악소설집 12월 27일 (일) 오후 3:00 언플러그드 라운지 최수웅 김병연 한성일
-- D-1 두더지 잡기 프로젝트 12월 27일 (일) 오후 3:00 두더지 라이브 홀 스티키 레몬슈거 투파이브 노야
-- D-1 ONE WAY STREET in KOREA (콘서트) 12월 27일 (일) 오후 4:00 스페이스브릭 KOJI MATSUO
-- D-1 < Young > 12월 27일 (일) 오후 4:00 더 락 오하이오블루팁
-- D-1 <Soft archive> Showcase 12월 27일 (일) 오후 4:00 공상온도 이인규
-- 모든 셋리스트 보기
-- SETLIST 10곡 이디어츠 코스모스X루비 Saturday Night Live 1 지금 여기! 2 1억년의 기다림(Remastered) 3 아주 작은 …외 7곡 2026년 12월 12일 코스모스루비
-- SETLIST 8곡 이디어츠 2026 라라라온 - 11월 20일 1 지금 여기! 2 1억년의 기다림(Remastered) 3 메아리 …외 5곡 2026년 11월 20일 남온
-- SETLIST 7곡 이디어츠 SUGAR RUSH 2026 1 지금 여기! 2 1억년의 기다림(Remastered) 3 푸르내(Remastered) …외 4곡 2026년 11월 14일 클럽 프리버드
-- SETLIST 9곡 위닝샷 SUGAR RUSH 2026 1 A tiny war on my board 2 The divine plan 3 Here and now …외 6곡 2026년 11월 14일 클럽 프리버드
-- SETLIST 7곡 이디어츠 『Brain the mosh』 1 지금 여기! 2 1억년의 기다림(Remastered) 3 푸르내(Remastered) …외 4곡 2026년 11월 6일 LOFT X
-- SETLIST 8곡 이디어츠 HAKLO (JPN) KISS OF DEATH TOUR — 한국 DAY 1 1 지금 여기! 2 1억년의 기다림(Remastered) 3 메아리 …외 5곡 2026년 10월 23일 베이비돌
-- Today BOUND RUSH Vol.8 12월 26일 (토) 오후 12:00 프리즘홀 BE++ER!! ポチポチ→ ぷり METSUREI + 8
-- Today NTX ASIA TOUR FINALE: BEYOND SCENE (12/26) 12월 26일 (토) 오후 2:00 쇼킹 케이팝 센터 (ShowKing K-POP Center)
-- Today [교환일기 ep.2] 12월 26일 (토) 오후 3:00 언플러그드 라운지 난파란 Aeil
-- Today LUCKY! 12월 26일 (토) 오후 3:00 카페 언플러그드 홍대점 지애 가영
-- Today 장범준 겨울 공연: 나의 정원 [서울] (12/26) 12월 26일 (토) 오후 3:00 이화여자대학교 삼성홀 JANG BEOM JUNE
+### 인디스트릿 · T2-선점 — 신규 16 / 전체 40
+- Today HANIL FES Vol.9 12월 27일 (일) 오후 12:00 프리즘홀 ハチャして Midnight Syndrome HAKAZE + 5
+- Today H: ONE CONCERT (12/27) 12월 27일 (일) 오후 1:00 GB가빈아트홀 HITGS
+- Today 음악소설집 12월 27일 (일) 오후 3:00 언플러그드 라운지 최수웅 김병연 한성일
+- Today 두더지 잡기 프로젝트 12월 27일 (일) 오후 3:00 두더지 라이브 홀 스티키 레몬슈거 투파이브 노야
+- Today ONE WAY STREET in KOREA (콘서트) 12월 27일 (일) 오후 4:00 스페이스브릭 KOJI MATSUO
+- Today < Young > 12월 27일 (일) 오후 4:00 더 락 오하이오블루팁
+- Today <Soft archive> Showcase 12월 27일 (일) 오후 4:00 공상온도 이인규
+- Today 임한별 연말 콘서트: 크리스마스타 (A Christmas' Star) (12/27) 12월 27일 (일) 오후 4:00 예스24 라이브홀 임한별
+- D-1 재즈, 사상을 노래하다 [부산] 12월 28일 (월) 오후 7:00 제이케이홀(JK HALL) 민주신 조혜운 김대경 + 4
+- D-1 Ready, Set, Go! 12월 28일 (월) 오후 7:30 언플러그드 라운지 소여 E:ON 걸어프레이드
+- D-1 먼데이프로젝트 시즌9 : SHOUT OUT 12월 28일 (월) 오후 7:30 우무지 아토 피싱걸스 화노
+- D-1 불과사이 연말파티 ‘불과 [1년] 사이’ 12월 28일 (월) 오후 8:00 허밋 불과사이
+- D-1 SOHA BIRTHDAY LIVE, 천체: 天体 12월 28일 (월) 오후 8:00 웨스트브릿지 라이브홀 SOHA 네키루
+- D-1 모두를 위한 음악만세 2026 12월 28일 (월) 오후 8:00 공상온도 보람&재준 박장미
+- D-1 오픈마이크 12월 28일 (월) 오후 8:00 카페 언플러그드 홍대점 김대욱 도토 혜울 + 2
+- D-1 2026 BILLBOARD YEAR-END SPECIAL 12월 28일 (월) 오후 8:00 펫사운즈
 
 ### EBS 스페이스 공감 · T2-발견 — 신규 0 / 전체 40
 _전일 대비 신규 없음_
@@ -50,8 +46,8 @@ _전일 대비 신규 없음_
 
 ### 신호-현장
 
-**워터밤 공식** (1건)
-- 2026-12-24 · [다시 봐도 식지 않는 그날의 열기 💦](https://www.youtube.com/shorts/VTX52tl3tpg)
+**워터밤 공식** (0건)
+_최근 3일 내 항목 없음_
 
 **펜타포트 공식** (0건)
 _최근 3일 내 항목 없음_
@@ -59,23 +55,24 @@ _최근 3일 내 항목 없음_
 **GMF 공식** (0건)
 _최근 3일 내 항목 없음_
 
-**민트페이퍼** (3건)
-- 2026-12-24 · [[사이먼 도미닉] 𝗦𝗜𝗠𝗢𝗡 𝗗𝗢𝗠𝗜𝗡𝗜𝗖 𝟭𝗦𝗧 𝗖𝗢𝗡𝗖𝗘𝗥𝗧 ⟨𝗦𝗜𝗠𝗢𝗡 𝗦𝗔𝗬𝗦⟩](https://www.youtube.com/watch?v=lmFV1VhVL3k)
-- 2026-12-24 · [TOTO(토토) 내한공연｜𝐓𝐎𝐓𝐎 𝟓𝟎𝐭𝐡 𝐀𝐧𝐧𝐢𝐯𝐞𝐫𝐬𝐚𝐫𝐲 𝐓𝐨𝐮𝐫 𝐢𝐧 𝐊𝐨𝐫𝐞𝐚](https://www.youtube.com/shorts/KdnKBZMJ8Lw)
-- 2026-12-24 · [TOTO(토토) 내한공연｜𝐓𝐎𝐓𝐎 𝟓𝟎𝐭𝐡 𝐀𝐧𝐧𝐢𝐯𝐞𝐫𝐬𝐚𝐫𝐲 𝐓𝐨𝐮𝐫 𝐢𝐧 𝐊𝐨𝐫𝐞𝐚](https://www.youtube.com/watch?v=GuTtb_zBk2s)
+**민트페이퍼** (0건)
+_최근 3일 내 항목 없음_
 
 **부산국제록페스티벌** (0건)
 _최근 3일 내 항목 없음_
 
 ### T2-발견
 
-**Pitchfork 리뷰** (0건)
-_최근 3일 내 항목 없음_
+**Pitchfork 리뷰** (1건)
+- 2026-12-26 · [Harmacy (30th Anniversary Expanded Edition)](https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/)
+  · Conceived in hope of a mainstream breakthrough, the indie rock band’s intimate and messy 1996 album gets the reissue treatment with a bonus disc of alternative takes and live recor
 
 **Bandcamp Daily** (0건)
 _최근 3일 내 항목 없음_
 
-**Stereogum** (8건)
+**Stereogum** (5건)
+- 2026-12-26 · [Doja Cat Drops Surprise Mixtape GIRLJUNK](https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/)
+  · The post Doja Cat Drops Surprise Mixtape <em>GIRLJUNK</EM> appeared first on Stereogum .
 - 2026-12-25 · [Jane Remover – “Push”](https://stereogum.com/2644808/jane-remover-push/music/)
   · The post Jane Remover – “Push” appeared first on Stereogum .
 - 2026-12-25 · [Califone Surprise-Release Deceleration Three 23 Years After Previous Installment](https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music/)
@@ -84,14 +81,6 @@ _최근 3일 내 항목 없음_
   · The post Cloud Nothings’ Dylan Baldi Shares Demos Comp <em>What Can I Even Do With These</em> appeared first on Stereogum .
 - 2026-12-25 · [Lana Del Rey Previews New Ballad, Promises More On New Year’s Eve](https://stereogum.com/2644697/lana-del-rey-previews-new-ballad-promises-more-on-new-years-eve/news/)
   · The post Lana Del Rey Previews New Ballad, Promises More On New Year’s Eve appeared first on Stereogum .
-- 2026-12-24 · [The Top 40 Pop Songs Of 2026](https://stereogum.com/2640975/the-top-40-pop-songs-of-2026/lists/year-in-review/2026-in-review/)
-  · The post The Top 40 Pop Songs Of 2026 appeared first on Stereogum .
-- 2026-12-24 · [DJ Sabrina The Teenage DJ Releases New Album Mystic](https://stereogum.com/2641804/dj-sabrina-the-teenage-dj-releases-new-album-mystic/music/)
-  · The post DJ Sabrina The Teenage DJ Releases New Album <em>Mystic</em> appeared first on Stereogum .
-- 2026-12-24 · [Dijon Shares Comp Of Unfinished Songs Featuring Mk.gee, Andrew Sarlo, & More](https://stereogum.com/2641793/dijon-shares-comp-of-unfinished-songs-featuring-mk-gee-andrew-sarlo-more/music/)
-  · The post Dijon Shares Comp Of Unfinished Songs Featuring Mk.gee, Andrew Sarlo, & More appeared first on Stereogum .
-- 2026-12-24 · [Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Dispute With Charli XCX](https://stereogum.com/2641614/sky-ferreira-shares-old-justin-raisen-emails-in-ongoing-dispute-with-charli-xcx/news/)
-  · The post Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Dispute With Charli XCX appeared first on Stereogum .
 
 ### T2-선점
 
@@ -100,53 +89,62 @@ _최근 3일 내 항목 없음_
 
 ### T1
 
-**Pitchfork 뉴스** (3건)
-- 2026-12-24 · [The Blue Nile’s Robert Bell Dies at 74](https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/)
-  · The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow
-- 2026-12-24 · [Jungle Brothers’ DJ Sammy B Dies at 59](https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/)
-  · The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound
-- 2026-12-24 · [Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album](https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/)
-  · “I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”
+**Pitchfork 뉴스** (0건)
+_최근 3일 내 항목 없음_
 
-**Consequence** (7건)
+**Consequence** (10건)
+- 2026-12-26 · [Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material](https://consequence.net/2026/12/doja-cat-girljunk-mixtape-unreleased-material/)
+  · A 20-track collection of previously unreleased material spanning her Planet Her, Scarlet, and Vie eras. Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material Alex Young
+- 2026-12-26 · [Beats Headphones Are Still Up to 50% Off After Christmas](https://consequence.net/2026/12/beats-headphones-holiday-deals-2026/)
+  · Both the Beats Studio Pro and Beats Solo 4 are available for half price. Beats Headphones Are Still Up to 50% Off After Christmas Eddie Fu
+- 2026-12-26 · [China Cancels Traveling Production of Hamilton](https://consequence.net/2026/12/china-cancels-traveling-production-of-hamilton/)
+  · The Tony-winning musical's planned tour of China has reportedly been scrapped without explanation China Cancels Traveling Production of Hamilton Alex Young
+- 2026-12-26 · [Best After-Christmas Kindle Deals Still Live on Amazon](https://consequence.net/2026/12/best-holiday-kindle-deals-2026/)
+  · Save $30 on the newest Paperwhite, plus up to 41% off last-gen Kindle models. Best After-Christmas Kindle Deals Still Live on Amazon Eddie Fu
+- 2026-12-26 · [These Are the After-Christmas Deals I’d Actually Buy](https://consequence.net/2026/12/best-holiday-deals-2026-editors-picks/)
+  · AirPods Pro 3, Beats Studio Pro, and LEGO sets are all heavily discounted. These Are the After-Christmas Deals I’d Actually Buy Eddie Fu
+- 2026-12-26 · [Best After-Christmas Bluetooth Speaker Deals: Save on Bose, JBL, and Beats](https://consequence.net/2026/12/best-holiday-bluetooth-speaker-deals-2026/)
+  · Don't miss all-time low discounts on portable Bose and JBL models. Best After-Christmas Bluetooth Speaker Deals: Save on Bose, JBL, and Beats Eddie Fu
+- 2026-12-26 · [Best After-Christmas Headphone Deals on Sony, Bose, and Beats](https://consequence.net/2026/12/best-holiday-headphone-deals-2026/)
+  · Bose QuietComfort, Sony WH-1000XM6, and Beats Studio Pro are all available at major discounts. Best After-Christmas Headphone Deals on Sony, Bose, and Beats Eddie Fu
+- 2026-12-26 · [The Best After-Christmas AirPods Deals Still Live on Amazon](https://consequence.net/2026/12/best-holiday-airpods-deals-2026/)
+  · Save up to $100 on AirPods Pro 3 ($199), AirPods 5 ($99.99) and AirPods Max 2 ($449) with year-end discounts. The Best After-Christmas AirPods Deals Still Live on Amazon Eddie Fu
 - 2026-12-26 · [Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch](https://consequence.net/2026/12/zakk-wylde-shreds-national-anthem-seahawks-rams-game/)
   · The guitar legend brought the shred to "The Star-Spangled Banner" at Lumen Field in Seattle. Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch Spencer Kaufman
 - 2026-12-25 · [Harry Potter the TV Show Is a Poison Pill of Nostalgia](https://consequence.net/2026/12/harry-potter-tv-show-jk-rowling/)
   · J.K. Rowling has made it impossible to embrace the new HBO series. Harry Potter the TV Show Is a Poison Pill of Nostalgia Liz Shannon Miller
-- 2026-12-24 · [Zakk Wylde to Perform National Anthem at Seahawks-Rams Christmas Day Game](https://consequence.net/2026/12/zakk-wylde-national-anthem-seahawks-rams-christmas-day-game/)
-  · The legendary guitarist will play "The Star-Spangled Banner" just before kickoff. Zakk Wylde to Perform National Anthem at Seahawks-Rams Christmas Day Game Spencer Kaufman
-- 2026-12-24 · [Shane MacGowan: The Drunk Poet Who Saved Christmas](https://consequence.net/2026/12/shane-macgowan-fairytale-of-new-york/)
-  · "Fairytale of New York" is a boozy holiday staple that might just be the best Christmas song of all time. Shane MacGowan: The Drunk Poet Who Saved Christmas Jonah Krueger
-- 2026-12-24 · [Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures](https://consequence.net/2026/12/birmingham-airport-rejects-ozzy-osbourne-renaming/)
-  · An airport rep shot down the campaign that was launched shortly after the metal icon's passing. Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures
-- 2026-12-24 · [You Can’t Be Hyperbolic Enough About Clint Eastwood](https://consequence.net/2026/12/clint-eastwood-legacy/)
-  · Few have embodied the possibilities of an American life quite like the iconic actor and filmmaker. You Can’t Be Hyperbolic Enough About Clint Eastwood Michael Roffman
-- 2026-12-24 · [Of Monsters and Men and Angus & Julia Stone on Neil Diamond, Covering Spice Girls, and the Festival Circuit: Podcast](https://consequence.net/2026/12/of-monsters-and-men-angus-julia-stone-interview/)
-  · The indie folk outfits talk recording at Brad Pitt’s studio, solo detours, and the occupational hazards of an eight-minute song. Of Monsters and Men and Angus & Julia Stone on Neil
 
-**NME** (10건)
-- 2026-12-26 · [Today’s Wordle answer and hints for #2016 on December 26](https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240)
-  · There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2016 on December 26 appeared first on NME .
-- 2026-12-26 · [‘Connections’ answers and hints for today, December 26](https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066)
-  · Here are hints, groups and answers for 'Connections' #1294 The post ‘Connections’ answers and hints for today, December 26 appeared first on NME .
-- 2026-12-26 · [Globle answer today – here’s the answer and hints for December 26](https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991)
-  · Where in the world? The post Globle answer today – here’s the answer and hints for December 26 appeared first on NME .
-- 2026-12-26 · [Framed answer today – here’s the solution for December 26](https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186)
-  · You’ve been framed The post Framed answer today – here’s the solution for December 26 appeared first on NME .
+**NME** (8건)
+- 2026-12-27 · [Today’s Wordle answer and hints for #2017 on December 27](https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240)
+  · There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2017 on December 27 appeared first on NME .
+- 2026-12-27 · [‘Connections’ answers and hints for today, December 27](https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066)
+  · Here are hints, groups and answers for 'Connections' #1295 The post ‘Connections’ answers and hints for today, December 27 appeared first on NME .
+- 2026-12-27 · [Globle answer today – here’s the answer and hints for December 27](https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991)
+  · Where in the world? The post Globle answer today – here’s the answer and hints for December 27 appeared first on NME .
+- 2026-12-27 · [Framed answer today – here’s the solution for December 27](https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186)
+  · You’ve been framed The post Framed answer today – here’s the solution for December 27 appeared first on NME .
+- 2026-12-26 · [‘Harry Potter’ fans react to HBO series’ Christmas Day debut: “They exceeded all my expectations”](https://www.nme.com/news/tv/harry-potter-fans-react-hbo-christmas-day-debut-exceeded-all-expectations-3979918)
+  · The new adaptation has also been warmly received by critics, while a new trailer has teased the season's remaining episodes The post ‘Harry Potter’ fans react to HBO series’ Christ
 - 2026-12-25 · [Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One](https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908)
   · The festive classic returns to the top spot on the 10th anniversary of George Michael’s death The post Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One app
 - 2026-12-25 · [Rosalía releases ‘Lux’ world tour concert film for Christmas – here’s how to watch](https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904)
   · The 96-minute film captures the final night of the Spanish singer's sold-out world tour in Miami The post Rosalía releases ‘Lux’ world tour concert film for Christmas – here’s how 
 - 2026-12-25 · [U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard performances](https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900)
   · The film, which also features David Letterman and Imelda May, is raising funds for homelessness charity Dublin Simon Community The post U2’s Bono and The Edge release Christmas spe
-- 2026-12-24 · [Michael Jackson’s nephew hits back at reports of AI dubbing in ‘Michael’ biopic](https://www.nme.com/news/film/michael-jacksons-nephew-hits-back-at-reports-of-ai-dubbing-in-michael-biopic-3979893)
-  · The film reportedly used the technology to alter dialogue following extensive rewrites and reshoots The post Michael Jackson’s nephew hits back at reports of AI dubbing in ‘Michael
-- 2026-12-24 · [Clint Eastwood’s cause of death confirmed](https://www.nme.com/news/film/clint-eastwoods-cause-of-death-confirmed-3979889)
-  · The Oscar-winning actor and director's daughter Alison has also paid tribute to his “tender heart” The post Clint Eastwood’s cause of death confirmed appeared first on NME .
-- 2026-12-24 · [Tributes paid as New York rapper Tragedy Khadafi dies aged 55: “There is no one to take ya place”](https://www.nme.com/news/music/tributes-paid-new-york-rapper-tragedy-khadafi-dies-aged-55-3979885)
-  · The former Juice Crew member helped pave the way for the likes of Nas, Mobb Deep and Capone-N-Noreaga The post Tributes paid as New York rapper Tragedy Khadafi dies aged 55: “There
 
 **Billboard** (10건)
+- 2026-12-27 · [Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve](https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/)
+  · An unreleased ballad plays in her Christmas message to fans.
+- 2026-12-26 · [Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration](https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/)
+  · The lavish event took place Dec. 20 in Los Angeles.
+- 2026-12-26 · [Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here](https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/)
+  · "These are all leaks," she wrote on Instagram.
+- 2026-12-26 · [North Carolina vs. Illinois Livestream: How to Watch the Duke’s Mayo Bowl Streaming Online Free](https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/)
+  · The college bowl season continues with a Boxing Day game airing live on national TV
+- 2026-12-26 · [Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’](https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/)
+  · "#1!! My favorite Christmas song of mine is…," she captioned a video of herself lip-syncing the 1994 classic.
+- 2026-12-26 · [Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time](https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/)
+  · The song has spent 14 non-consecutive weeks at the summit over the years.
 - 2026-12-25 · [Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free](https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/)
   · Livestream the NFL holiday game on Friday, Dec. 25 — watch online free.
 - 2026-12-25 · [Forever No. 1: Frankie Valli, ‘Grease’](https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/)
@@ -155,67 +153,55 @@ _최근 3일 내 항목 없음_
   · From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.
 - 2026-12-25 · [‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free](https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/)
   · Livestream Mickey Mouse, Minnie Mouse, Goofy, Donald Duck and other play basketball with San Antonio Spurs and New York Knicks on Friday, Dec. 25.
-- 2026-12-25 · [Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)](https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/)
-  · This 'Vintage Pop Stardom' episode of the 'Greatest Pop Stars' podcast looks at Mariah in the second half of her 'Daydream' era, making chart history and getting snubbed at award s
-- 2026-12-25 · [NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free](https://www.billboard.com/culture/product-recommendations/nba-on-christmas-day-watch-games-live-espn-online-free-1236411305/)
-  · The NBA holiday games tipoff with San Antonio Spurs vs. New York Knicks — watch live on Dec. 25 online free.
-- 2026-12-25 · [Disney Parks Magical Christmas Day Parade 2026: Here’s Where to Watch Online for Free](https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/)
-  · Celebrate the holidays with Disney on Friday, Dec. 25 — watch performances by Kelly Clarkson, aespa, Madison Beer, Alanis Morissette and others.
-- 2026-12-25 · [How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online](https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/)
-  · HBO Max doesn't offer a free trial, but we found a loophole that lets you watch the new series for free during its premiere on Christmas Day.
-- 2026-12-25 · [Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84](https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/)
-  · He played on recordings by Elvis Presley and produced albums for Joan Baez, Jimmy Buffett, Dan Fogelberg and many others.
-- 2026-12-24 · [From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays](https://www.billboard.com/music/music-news/bing-crosby-white-christmas-history-1236131166/)
-  · Even before "White Christmas" blanketed airwaves, Billboard was covering "insiders whisper[ing]" about the Irving Berlin song.
 
 **스타뉴스** (25건)
-- 날짜없음 · ["문현빈 형이 배트 선물 주셨어요" 포수 1순위 후보 세광고 전영훈, 고2때 아시아 정상→이젠 1R 지명 노린다 [인터뷰]](https://www.starnewskorea.com/sports/2026/12/26/2026122611153264273)
-  · 2학년의 나이에 태극마크를 달고 아시아 정상에 오른 세광고 포수 전영훈(17)이 2028 KBO 신인드래프트에서 포수 중 가장 먼저 호명되는 것을 목표로 잡았다. 지난 23일 충북 청주 세광고에서 스타뉴스와 만난 전영훈은 "고교야구가 1년밖에 안 남았다. 지금부터 후회 없이 준비해서 내년에 내가 원하는 성적도 이루면 좋겠
-- 날짜없음 · ["그 韓 공격수, 멈출 생각이 없다" 튀르키예 현지 난리... '5경기 5골' 미친 페이스 오현규, 시즌 10골 '초읽기'](https://www.starnewskorea.com/sports/2026/12/26/2026122610133636300)
-  · 튀르키예 무대에서 득점포를 가동한 오현규(25)를 향해 현지 매체가 찬사를 쏟아냈다. 튀르키예 '파나틱'은 25일(한국시간) "오현규는 멈출 생각이 없다! 베식타시의 한국인 스타가 최근 5경기에서 5골을 터뜨렸다"는 제목의 기사로 오현규의 활약을 조명했다. 오현규는 이날 튀르키예 이스탄불 튀프라쉬 스타디움에서 열린 에스키
-- 날짜없음 · [[오피셜] '바이에른 뮌헨 월드스쿼드 출신' 장석환, 성남 입단... U-23 대표 출신에 '왼쪽 풀백·센터백' 모두 소화](https://www.starnewskorea.com/sports/2026/12/26/2026122610470175829)
-  · 성남FC가 23세 이하(U-23) 국가대표 출신 멀티 수비수 장석환(22)을 영입하며 수비진을 보강했다. 성남 구단은 26일 "왼쪽 풀백과 중앙 수비를 모두 소화할 수 있는 왼발잡이 수비수 장석환을 영입했다"고 공식 발표했다. 장석환은 고등학교 2학년이던 2021년 독일 FC 바이에른 뮌헨의 글로벌 육성 프로젝트인 'FC
-- 날짜없음 · [앳하트 나현, 허위사실 유포에.."법적 대응 준비"[전문]](https://www.starnewskorea.com/music/2026/12/26/2026122610361597638)
-  · 앳하트 나현에 대한 허위사실 유포에 소속사가 칼을 빼들었다. 26일 타이탄 콘텐츠는 공식입장을 통해 "최근 소속 아티스트 앳하트 나현과 관련하여 온라인상에서 사실관계가 확인되지 않은 내용과 근거 없는 주장, 허위 사실 등이 언급되거나 유포되고 있다"라며 "관련 동향을 지속적으로 살펴온 결과 아티스트의 명예와 권익을 보호하
-- 날짜없음 · [사우디에 알카라스·조코비치 있다면 한국엔 사발렌카·시비옹테크... 외신도 주목한 더 식스 "여자판 식스 킹스 슬램" [인천 현장]](https://www.starnewskorea.com/sports/2026/12/26/2026122515485776871)
-  · 사우디아라비아에 세계적인 남자 테니스 스타들이 모인다면 한국에는 세계 정상급 여자 테니스 스타들이 모였다. 프랑스 테니스 전문매체 테니스 메이저스는 지난 25일 한국 인천에서 열린 '네이버-현대카드 더 식스(THE SIX)'를 조명하며 사우디아라비아의 '식스 킹스 슬램(Six Kings Slam)'에 대응하는 여자 테니스
-- 날짜없음 · [거만한 '2000만 유튜버 복서', 실신 후 병원행에도 은퇴 미루나... 앙숙과 '라스트 댄스' 암시](https://www.starnewskorea.com/sports/2026/12/26/2026122609453089676)
-  · "소파에 앉아 과자나 먹으며 비판하라"며 패배 시 즉각 은퇴를 호언장담했던 유튜버 출신 복서 제이크 폴(29·미국)이 처참한 실신 KO패를 당하고도 링을 떠나지 않을 조짐을 보이고 있다. 경기 직후 앙숙 KSI(33·영국)와 링 위에서 충돌하며 사실상 '최종의 최종전'을 예고했기 때문이다. 제이크 폴은 25일(한국시간) 
-- 날짜없음 · ["날 실망시킨 자들도 감사" 히샬리송, 뼈 있는 토트넘 '작별사'... SON과 일군 '빌바오 우승'도 언급, 아직 앙금 남았나](https://www.starnewskorea.com/sports/2026/12/26/2026122608483951980)
-  · 튀르키예로 떠나는 히샬리송(29)이 4년 반 동안 몸담았던 토트넘 홋스퍼에 작별을 고했다. 영국 '스카이 스포츠'는 25일(한국시간) "히샬리송이 트라브존스포르 이적을 마무리한 뒤 소셜미디어(SNS)를 통해 토트넘 구단과 팬들에게 마지막 인사를 남겼다"고 보도했다. 히샬리송은 오는 1월 1일 튀르키예 쉬페르리그에 공식 합
-- 날짜없음 · ['307억 노시환이냐, 120억 송성문이냐' NC 김주원 310억 다년계약 향한 시선](https://www.starnewskorea.com/sports/2026/12/26/2026122608012677960)
-  · NC 다이노스가 10년 총액 310억원이라는 파격적인 조건으로 슈퍼스타 김주원(24)을 묶어뒀다. 초대형 비FA 다년계약이라는 점에서 야구계의 시선이 쏠리는 가운데 계약서에 명시된 메이저리그(MLB) 포스팅 조항을 두고 김주원의 향후 행보에 대한 관심도 뜨겁다. NC는 지난 23일 김주원과 10년 총액 310억원(연봉 2
-- 날짜없음 · [이정현에게 지고 눈물, 이현중 영상 보며 공부... 무서운 신인 이주영 '3점슛 7개·29점' 폭발, "신인왕보다 가스공사 봄농구 먼저"](https://www.starnewskorea.com/sports/2026/12/26/2026122608383168245)
-  · 패배가 분해 눈물까지 흘렸던 '무서운 신인' 이주영(22·대구 한국가스공사)이 이틀 만에 프로 데뷔 후 최고의 활약을 펼쳤다. 강혁 감독이 이끄는 한국가스공사는 지난 25일 창원체육관에서 열린 2026~2027 KCC 프로농구 정규리그 창원 LG와 원정경기에서 77-72로 승리했다. 이로써 한국가스공사는 시즌 성적 12승
-- 날짜없음 · [싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지](https://www.starnewskorea.com/music/2026/12/26/2026122609160522081)
-  · 싱어송라이터 다인(Dain)이 상반된 분위기의 콘셉트 포토를 공개하며 눈길을 끌었다. 다인의 소속사 카이트엔터테인먼트는 지난 23일과 25일 다인의 첫 번째 미니앨범 '투 더 라이트(to the light)' 콘셉트 포토를 공개했다. 다인의 콘셉트 포토는 블랙(Black)과 화이트(White) 두 가지 버전으로 구성됐으며
-- 날짜없음 · ['♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이 [스타이슈]](https://www.starnewskorea.com/star/2026/12/26/2026122608571480387)
-  · 핑클 멤버 겸 배우 성유리가 쌍둥이 딸들과 나들이에 나선 모습을 자랑했다. 성유리는 25일 자신의 쌍둥이 두 딸과 크리스마스 트리 앞에서 찍은 사진을 게재했다. 공개된 사진 속 성유리는 추운 날씨에도 공주 옷을 입고 나선 두 딸의 손을 양쪽에 잡고 있다. 뒷모습만 봐도 길쭉한 팔다리를 자랑하는 성유리의 두 달은 엄마 붕어
-- 날짜없음 · [판 깔렸다! '한미일 모두 20홈런' 초유의 대기록 나오나? '前 KIA' 외인이 도전→'키움' 데이비슨은 日서 딱 하나 모자랐다](https://www.starnewskorea.com/sports/2026/12/26/2026122522173639134)
-  · 미국 메이저리그(MLB)와 한국 KBO리그를 거친 거포 패트릭 위즈덤(35)이 일본프로야구(NPB) 무대에 입성하며 사상 첫 '한미일 단일 시즌 20홈런' 대기록에 도전한다. 한신 타이거즈는 지난 24일 구단 공식 홈페이지를 통해 "위즈덤과 2027시즌에 대한 외국인 선수 계약을 체결했다. 등번호는 26번으로 결정됐다"고
+- 날짜없음 · ['BTS 샤라웃' 아이쇼스피드, '가요대제전' 출연..롱샷과 컬래버 [공식]](https://www.starnewskorea.com/star/2026/12/27/2026122710271173026)
+  · 인플루언서 아이쇼스피드가 '2026 MBC 가요대제전 : 샤라웃'에 출연한다. 오는 12월 31일 오후 8시 50분 방송되는 '2026 MBC 가요대제전 : 샤라웃'이 2차 컬래버레이션 라인업을 추가 공개, 전 세계 음악 팬들의 이목을 집중시키고 있다. 올해 'MBC 가요대제전'은 자신이 사랑하는 노래와 동경해 온 아티스
+- 날짜없음 · ['1월 결혼' 백진희, ♥헨리와 데이트 "피앙세 대문자 T지만 다정"[지니이즈백]](https://www.starnewskorea.com/star/2026/12/27/2026122710033932746)
+  · 배우 백진희가 결혼을 앞두고 예비 신랑과 함께한 캐나다 여행기를 공개했다. 26일 유튜브 채널 '지니이즈백'에는 '캐나다 몬트리올에서 피앙세를 만났습니다 대문자 T지만 행동은 스윗남 커플 브이로그'라는 제목의 영상이 공개됐다. 공개된 영상 속 백진희는 "토론토에 올 때마다 오빠랑 여행하려고 하는데 이번 도시는 몬트리올과 
+- 날짜없음 · [설현, '천천히 강렬하게' 앨범 멜론 차트인..현실서도 '민희 열풍'](https://www.starnewskorea.com/star/2026/12/27/2026122709535560711)
+  · 배우 김설현이 연기로 불러일으킨 '민희앓이' 열풍을 음원차트까지 이어가고 있다. 넷플릭스 시리즈 '천천히 강렬하게' 속 가수 민희의 음악을 담은 앨범 '천천히 강렬하게 (Soundtrack from Netflix Series)'가 지난 25일 오후 6시 정식 발매된 가운데, 하루 만에 국내 최대 음원 플랫폼 멜론 HOT1
+- 날짜없음 · [1위만 무려 3팀, 꼴찌와도 고작 3경기 차... 하나은행·우리은행 나란히 승리, 여자농구 역대급 순위 경쟁](https://www.starnewskorea.com/sports/2026/12/27/2026122709361912578)
+  · 공동 선두만 무려 3팀인 가운데 최하위와도 불과 3경기 차에 그칠 만큼 여자프로농구 순위 경쟁이 갈수록 뜨거워지고 있다. 부천 하나은행과 아산 우리은행은 지난 26일 열린 2026~2027시즌 여자프로농구 정규리그 경기에서 나란히 원정 승리를 거뒀다. 이로 인해 순위표는 더욱 촘촘해졌다. 먼저 하나은행은 이날 청주체육관에
+- 날짜없음 · [배성재, ♥김다영에 준 신용카드에 열애 발각.."카드 줘야 결혼? 오해"](https://www.starnewskorea.com/star/2026/12/27/2026122709343360239)
+  · 방송인 배성재가 아내 김다영과의 비밀 연애가 발각된 일화부터 결혼식을 생략한 이유까지 밝혔다. 25일 유튜브 채널 '정예인'에는 '사랑하는 사람한테 어디까지 다 줄 수 있어? | 별일은 없고요'라는 제목의 영상이 공개됐다. 이날 배성재는 김다영과의 비밀 연애에 대해 "연애를 속였다기보다는 자연스럽게 만났는데 제가 티를 잘
+- 날짜없음 · ["주문하신 동점골 도착" 엄지성, 택배 크로스→5호 도움 '12월에만 4골 1도움이라니'... 스완지, 울버햄튼과 2-2 무](https://www.starnewskorea.com/sports/2026/12/27/2026122708541026431)
+  · 엄지성(24·스완지 시티)이 시즌 5호 도움을 올리며 3경기 연속 공격포인트를 기록했다. 스완지는 27일(한국시간) 영국 울버햄튼 몰리뉴 스타디움에서 열린 2026~2027 잉글랜드 챔피언십(2부) 23라운드 원정 경기에서 울버햄튼 원더러스와 2-2로 비겼다. 승점 1점을 추가한 스완지(10승 6무 7패·승점 36)는 6
+- 날짜없음 · ['배구는 키로 하는 게 아냐' 열도가 반한 미모의 에이스, 이다현이 놀란 日 배구 특징](https://www.starnewskorea.com/sports/2026/12/27/2026122709002797984)
+  · 화려한 외모와 탄탄한 기량으로 V리그를 누비던 국가대표 미들블로커 이다현이 일본 무대에서 뜨거운 환대 속에 새로운 도전을 이어가고 있다. SV리그 NEC 레드로켓츠 유니폼을 입은 지 두세 달 남짓, 코트 위에서 직접 부딪히며 몸으로 느낀 일본 배구는 숱한 고정관념을 깨뜨릴 만큼 신선한 충격의 연속이었다. 이다현(25·NE
+- 날짜없음 · [이지현, 서인영 재혼에 뭉클..새 신랑에 "듬직하고 기품 있어"](https://www.starnewskorea.com/star/2026/12/27/2026122709234637173)
+  · 그룹 쥬얼리 출신 이지현이 서인영의 재혼을 축하하며 변함없는 우정을 자랑했다. 이지현은 27일 자신의 SNS에 "분명 일찍 도착했는데 주차 때문에 조금 늦어버린 결혼식"이라는 글과 함께 서인영의 결혼식에 참석한 모습을 공개했다. 그는 서인영에 대해 "사랑스러운 미소와 깜찍한 매력으로 보는 사람마저 행복하게 만드는 세상에서
+- 날짜없음 · [허경환, ♥예비 신부에 밝힌 신혼 로망 "아침마다 피아노 쳐줬으면"[미우새]](https://www.starnewskorea.com/star/2026/12/27/2026122708385049176)
+  · 개그맨 허경환이 예비 신부를 향한 남다른 애정을 드러내며 사랑꾼 면모를 뽐냈다. 27일 SBS '미운 우리 새끼'(이하 '미우새')는 '허경환, 도착까지 얼마 안 남은 그녀(?) 위한 소고기 요리'라는 제목의 선공개 영상을 공개했다. 공개된 영상 속 허경환은 예비 신부에게 전화를 걸어 달달한 대화를 나눴다. 허경환은 "피
+- 날짜없음 · ["K팝 걸그룹 같다" 사발렌카·리바키나·시비옹테크, 한국서 반전 매력... 안드레예바의 유쾌한 폭로까지, 해외 팬들도 뜨거운 반응](https://www.starnewskorea.com/sports/2026/12/27/2026122709050781648)
+  · 한국을 찾은 세계적인 여자 테니스 스타들이 코트 밖에서 반전 매력을 뽐내며 해외 팬들의 마음까지 사로잡았다. 지난 25일부터 인천 영종도 네이버 아레나 앳 인스파이어에서 '현대카드 컬처프로젝트 32: 네이버 X 현대카드 더 식스(THE SIX)'가 열리고 있다. 이번 대회에는 여자 테니스 세계랭킹 1위 엘레나 리바키나(카
+- 날짜없음 · [배성재, 늦깎이 아빠의 육아 고충 "잠 못 자..뒤늦게 인생 하드 모드"](https://www.starnewskorea.com/star/2026/12/27/2026122708544123736)
+  · 방송인 배성재가 결혼 후 7kg을 감량한 근황과 늦깎이 아빠가 된 소감을 밝혔다. 25일 유튜브 채널 '정예인'에는 '사랑하는 사람한테 어디까지 다 줄 수 있어? | 별일은 없고요'라는 제목의 영상이 공개됐다. 공개된 영상 속 배성재는 결혼과 출산으로 달라진 일상을 전했다. 그는 "혼자 살 줄 알았지만, 결혼도 했고 아이
+- 날짜없음 · ['두산서 방출' 32세 日투수, '끝내' 캐나다 리그로 향한다! "MLB 파트너리그 전격 입단"](https://www.starnewskorea.com/sports/2026/12/27/2026122620491993206)
+  · 2026시즌 한국 프로야구(KBO) 무대에 도전장을 내밀었다가 아쉽게 짐을 쌌던 두산 베어스 출신 일본인 투수가 새로운 야구 인생을 시작한다. 일본 야구 전문 매체 '풀카운트'는 26일 2026 시즌 두산에서 뛰었던 우완 투수 타무라 이치로(32)가 북미 독립리그인 프런티어리그의 강호 '퀘벡 캐피털스'와 계약을 체결했다고
 
 **일간스포츠** (25건)
-- 2026-12-26 · [덱스, 6개월 만에 유튜브 복귀 “은퇴할 생각 전혀 없다”](https://isplus.com/article/view/isp202612260021)
-  · 방송인 덱스가 유튜브 은퇴설을 부인했다.덱스는 지난 24일 자신의 유튜브 채널 &lsquo;덱스101&rsquo;에 &lsquo;덱스와 UDT 동기들이 준비한 연말 선물&rsquo;이란 제목의 영상을 게재했다. 해당 채널에 새 영상이 업로드된 건 지난 6월 &lsquo;7년 유튜브 여정에 쉼표를 찍겠습니다&rsquo;가 
-- 2026-12-26 · [앳하트 나현, 악성 루머에 “법적 대응 준비” [공식]](https://isplus.com/article/view/isp202612260020)
-  · 그룹 앳하트 나현 측이 악성 루머에 칼을 빼 들었다.소속사 타이탄 콘텐츠는 26일 공식 입장문을 배포하고 &ldquo;최근 나현과 관련해 온라인상에서 근거 없는 주장, 허위 사실 등이 언급되거나 유포되고 있다. 관련 동향을 살펴온 결과 나현의 명예와 권익을 보호하기 위하여 법률적인 대응을 포함한 적극적 조치를 시행하기로 
-- 2026-12-26 · ["놀랐다" 10월 협상 중단하더니…타운스, 670억원 깎고 잔류 뒤 화색](https://isplus.com/article/view/isp202612260019)
-  · 미국프로농구(NBA) 뉴욕 닉스의 주전 센터 칼-앤서니 타운스(31)가 크리스마스이브에 4년 2억 2000만 달러(약 2950억원) 연장 계약을 체결하며 잔류를 확정했다. 지난 10월 구단이 협상 중단을 선언한 뒤 몇 주간 진전이 없던 상황에서 타운스가 최고액보다 5000만 달러(약 670억원)를 양보하고, 구단 역시 최
-- 2026-12-26 · [“시간 참 빠르다”…김민재, 故이선균 3주기 앞두고 ‘먹먹’](https://isplus.com/article/view/isp202612260018)
-  · 배우 김민재가 고(故) 이선균의 사망 3주기를 앞두고 먹먹한 심경을 전했다.김민재는 26일 자신의 사회관계망서비스(SNS)에 고인과 찍은 사진 여러 장을 게재하며 &ldquo;지붕 위에 쌓인 눈이 하얗게 빛난다. 밤이 참 환하다. 바람이 세차게 분다. 이 밤에 내가 눈을 쓸어주고 싶은 곳은 여기서 한참 멀다&rdquo;고
-- 2026-12-26 · [[공식발표] 수원·광주 거친 22세 멀티 수비수 장석환, 성남 유니폼 입었다](https://isplus.com/article/view/isp202612260016)
-  · 프로축구 K리그2 성남FC가 연령별 대표팀을 거친 수비수 장석환(22)을 영입하며 수비진을 보강했다.성남은 26일 보도자료를 통해 장석환을 영입해 후방 전력을 강화했다고 발표했다.2004년생인 장석환은 용인시축구센터 출신으로, 고교 2학년이던 2021년 독일 바이에른 뮌헨의 글로벌 육성 프로젝트 'FC 바이에른 월드스쿼드
-- 2026-12-26 · [에이티즈, 꿈의 무대 오른다…내년 5월 日도쿄돔 입성](https://isplus.com/article/view/isp202612260015)
-  · 그룹 에이티즈(ATEEZ)가 도쿄돔에 입성한다.26일 소속사 KQ엔터테인먼트에 따르면 에이티즈(홍중, 성화, 윤호, 여상, 산, 민기, 우영, 종호)는 2027년 5월 일본 도쿄돔에서 월드 투어 &lsquo;제로 투 올&rsquo;(ZERO TO ALL) 추가 공연을 개최한다.앞서 에에티즈는 내년 2월 도쿄 요요기 국립경
-- 2026-12-26 · ['강등 경험자' 디니의 경고…"맨유 선수들, 위기를 부정하고 있다"](https://isplus.com/article/view/isp202612260006)
-  · 90년 만에 잉글랜드 프리미어리그(EPL) 최하위로 성탄절을 맞은 맨체스터 유나이티드 선수단이 여전히 강등 위기의 심각성을 외면하고 있다는 비판이 제기됐다. 영국 매체 더 선은 26일(한국시간) "전 왓퍼드 주장 트로이 디니가 '최하위로 성탄절을 맞은 맨유 선수들이 자신들이 처한 위기를 부정하고 있다'며 '강등 시 가장 
-- 2026-12-26 · [김원효, 추모 셀카 논란에 “단체 사진 퍼트리뿌까” [왓IS]](https://isplus.com/article/view/isp202612260014)
-  · 개그맨 김원효가 추모 사진 논란 속 심경을 전했다.김원효는 25일 자신의 사회관계망서비스(SNS)에 &ldquo;네 덕분에 또 기사에 많이 났다. 영정사진 놔두고 사진 찍었다고 욕 많이 먹고 있다. 단체 사진 퍼트리 뿌까&rdquo;라는 글을 올리며 억울함을 내비쳤다.이어 고인을 향해 &ldquo;언제 다시 만나게 되면 
-- 2026-12-26 · [‘친정 방문’ 르브론 더블더블·사상 첫 부자 맞대결 성사…PHI, LAL에 126-104 완승](https://isplus.com/article/view/isp202612260013)
-  · '킹' 르브론 제임스(41&middot;필라델피아 세븐티식서스)와 아들 브로니 제임스(22&middot;LA 레이커스)가 코트 위에서 적으로 만나는 이색적인 장면이 연출됐다. 경기에선 아버지 르브론 제임스가 웃었다.필라델피아는 26일(한국시간) 미국 캘리포니아주 로스앤젤레스(LA)의 크립토닷컴 아레나에서 열린 2026~2
-- 2026-12-26 · [서인영, 오늘(26일) 엔피 최지훈 대표와 재혼…쥬얼리·린 참석](https://isplus.com/article/view/isp202612260012)
-  · 그룹 쥬얼리 출신 가수 서인영이 재혼한다.26일 연예계에 따르면 서인영은 이날 오후 한 교회에서 6세 연상의 콘텐츠 크리에이티브 기업 엔피 최지훈 대표와 결혼식을 올린다. 두 사람은 지인의 소개로 만났으며, 지난 6월 결혼 발표 후 이미 혼인신고를 마친 상태다. 서인영은 최근 자신의 유튜브 채널 &lsquo;개과천선 서인
-- 2026-12-26 · [한효주·공명 ‘너의 그라운드’, 시청률 1%대로 출발…반등할 수 있을까 [IS차트]](https://isplus.com/article/view/isp202612260011)
-  · 배우 한효주, 공명 주연의 &lsquo;너의 그라운드&rsquo;가 시청률 1%대로 출발했다.26일 시청률 조사회사 닐슨코리아에 따르면 전날 방송된 MBC 금토드라마 &lsquo;너의 그라운드&rsquo; 1회는 전국 가구 기준 1.6%의 시청률을 기록했다. 이는 전작 &lsquo;라이어&rsquo; 첫 회(1.9%)보다
-- 2026-12-26 · [“행복하게 해주겠다”…이문재, 10세 연하 일본인과 결혼](https://isplus.com/article/view/isp202612260010)
-  · 개그맨 이문재가 유부남 대열에 합류한다.26일 연예계에 따르면 이문재는 이날 오후 6시 서울 영등포구 여의도동 여의도웨딩컨벤션에서 결혼식을 올린다. 예비 신부는 10세 연하의 일본인으로, 결혼식은 양가 가족과 친지, 가까운 지인들이 참석한 가운데 진행될 예정이다. 앞서 이문재는 지난 22일 자신의 사회관계망서비스(SNS)
+- 2026-12-27 · [‘JYP 신인’ 오브더블루, 데뷔 전부터 파격 행보…수록곡 MV 깜짝 선공개](https://isplus.com/article/view/isp202612270026)
+  · JYP엔터테인먼트(이하 JYP) 신인 보이그룹 오브더블루가 데뷔 앨범 수록곡 &lsquo;돈 폴겟 스위트&rsquo; 뮤직비디오를 선공개했다.오브더블루는 내달 11일 오후 6시 미니 1집 &lsquo;아웃 오브 더 블루&rsquo;와 타이틀곡 &lsquo;100번 바이&rsquo;를 발매하고 정식 데뷔한다. 이에 앞서 2
+- 2026-12-27 · [‘임신 18주’ 가비, 킬힐 신고 무대 오르다 휘청…아찔한 해프닝](https://isplus.com/article/view/isp202612270025)
+  · 댄서 가비가 임신 중 킬힐을 신고 시상식에 참석했다가 넘어질 뻔했다. 가비는 지난 26일 서울 여의도 KBS홀에서 열린 &lsquo;2026 KBS 연예대상&rsquo;에서 &lsquo;가비의 슈퍼라디오&rsquo;로 &lsquo;올해의 DJ상&rsquo;을 받았다.이날 임신 중에도 킬힐을 신고 참석한 가비는 수상자로 호
+- 2026-12-27 · [‘2027 쇼! 음악중심 in JAPAN’, 3년 전 인기 넘어서나…1차 선예매 티켓 오픈 동시 접속 폭주](https://isplus.com/article/view/isp202612270024)
+  · MBC &lsquo;2027 쇼! 음악중심 in JAPAN&rsquo;이 3년 전의 인기를 넘어설지 주목된다.&lsquo;2027 쇼! 음악중심 in JAPAN&rsquo; 오피셜 1차 선예매부터 심상치 않은 흥행 조짐을 보이고 있다.&lsquo;2027 쇼! 음악중심 in JAPAN&rsquo; 1차 선예매(추첨)는 &
+- 2026-12-27 · [이지현, 서인영 결혼식 참석 인증…“세상에서 가장 사랑스러운 신부” [IS하이컷]](https://isplus.com/article/view/isp202612270023)
+  · 그룹 쥬얼리 출신 이지현이 서인영 결혼식에 참석했다.이지현은 27일 &ldquo;분명 일찍 도착했는데 주차 때문에 조금 늦어버린 결혼식&rdquo;이라는 글과 함께 여러 장의 사진을 게재했다.그는 &ldquo;사랑스러운 미소와 깜찍한 매력으로 보는 사람마저 행복하게 만드는 세상에서 가장 사랑스러운 신부 인영이. 그리고 듬
+- 2026-12-27 · ["드디어..." 삼성이 놓친 '250만 달러' 우승 청부사, 日 롯데 감독 "오래전부터 눈독, 우리도 우승 이끌어줬으면"](https://isplus.com/article/view/isp202612270016)
+  · 삼성 라이온즈의 12년 만의 한국시리즈(KS) 우승을 이끈 크리스 페덱이 일본에서도 &lsquo;우승 청부사&rsquo;로 기대를 한 몸에 받고 있다. 새 소속팀 사령탑은 오래전부터 페덱의 영입을 원했다고 밝혔다.일본 닛칸스포츠 등 현지 매체는 27일 일본 프로야구(NPB) 지바롯데 마린스에 입단한 페덱의 근황과 그를 향
+- 2026-12-27 · [김설현, 연기도 노래도 통했다…‘천천히 강렬하게’ OST 전곡 멜론 핫100 진입](https://isplus.com/article/view/isp202612270020)
+  · 배우 김설현이 음원 차트까지 접수했다.27일 소속사 더프레젠트컴퍼니에 따르면 넷플릭스 시리즈 &lsquo;천천히 강렬하게&rsquo; 속 가수 민희의 음악을 담은 앨범 &lsquo;천천히 강렬하게 (Soundtrack from Netflix Series)&rsquo;는 발매 하루 만에 국내 멜론 핫100(발매 30일&mi
+- 2026-12-27 · [류다인, 창문에 비친 남성 누구…♥이채민 추측 속 사진 삭제 [왓IS]](https://isplus.com/article/view/isp202612270019)
+  · 배우 류다인 크리스마스 근황을 공개한 가운데, 남성의 모습이 포착된 사진을 삭제해 눈길을 끈다.류다인은 26일 &ldquo;늦은 메리크리스마스&rdquo;라는 글과 함께 여러 장의 사진을 게재했다.공개된 사진 속 류다인은 갈색 코트에 머리를 뒤로 깔끔하게 넘긴 채 세련된 비주얼을 자랑했다.이 가운데 눈길을 끈 것은 창문에
+- 2026-12-27 · [이정현, 오늘(27일) ♥비연예인과 결혼…신작 개봉까지 겹경사](https://isplus.com/article/view/isp202612270018)
+  · 배우 이정현이 품절남 대열에 합류한다.이정현은 27일 서울 강남구 모처에서 비연예인 여성과 백년가약을 맺는다. 예식은 양가 가족과 친지, 가까운 지인들만 참석한 가운데 비공개로 진행된다.앞서 이정현은 지난달 방송된 KBS2 &lsquo;말자쇼&rsquo;에 출연해 &ldquo;다음 달이면 장가를 간다&rdquo;고 결혼 
+- 2026-12-27 · ["더 많은 것을 갈망한다"…김민수, 절정의 골 감각→최근 5G 4득점](https://isplus.com/article/view/isp202612270017)
+  · 스코틀랜드 프로축구 레인저스FC에서 공격형 미드필더로 활약하는 김민수(20)가 또다시 득점포를 터뜨렸다. 데뷔골 이후 한 달도 지나지 않은 시점에서 3경기 연속 득점을 터뜨렸다. 왕성한 활동량과 번뜩이는 결정력으로 팀 공격의 핵심으로 떠오르는 모양새다. 김민수는 "더 많은 것을 갈망한다"라며 성장 욕구를 드러냈다.김민수는
+- 2026-12-27 · [허경환, ♥예비 신부 얼마나 예쁘길래…서장훈 “그 배우 닮아” (‘미우새’)](https://isplus.com/article/view/isp202612270015)
+  · 방송인 허경환이 결혼 발표 비하인드와 함께 예비 신부를 향한 애정을 드러낸다.27일 방송되는 SBS &lsquo;미운 우리 새끼&rsquo;(이하 &lsquo;미우새&rsquo;)에서는 결혼 발표 하루 전 허경환의 일상이 최초로 공개된다.이날 허경환은 예비 신부를 위한 선물을 사러 간다. 예비 신부를 떠올리며 신중하고 꼼
+- 2026-12-27 · ['5686번이나 뒤집혔다' 챌린지 성공률 53.9%…KBO와 다른 MLB ABS 첫 해 성적표는?](https://isplus.com/article/view/isp202612270014)
+  · 자동 투구 판정 시스템(ABS)을 도입했더니 심판들의 판정 정확도까지 올라갔다. KBO리그와 다른 방식으로 ABS를 활용한 미국 메이저리그(MLB)의 시행 첫해 성적표가 나왔다.미국 매체 보스턴 글로브와 메사추세츠 익스프레스는 26일(현지시간) 미국 보스턴대학교 연구진의 연구 결과를 토대로 MLB의 ABS 챌린지 시스템 
+- 2026-12-27 · [‘제2의 박해민’에서 ‘제2의 구자욱’으로? 이제는 ‘제1의 박승규’가 될 시간 [IS 스타]](https://isplus.com/article/view/isp202612270001)
+  · 구자욱(SSG 랜더스)이 떠난 삼성 라이온즈 외야의 한 자리는 누가 채울까. 여러 후보가 거론되지만, 올해 공수에서 한층 성장한 모습을 보이며 팀의 한국시리즈(KS) 우승을 이끈 박승규(26)가 가장 앞서 있다.구자욱의 이탈로 삼성은 주전 외야수와 중심타자를 한꺼번에 잃었다. 올해 타율(0.371)과 출루율(0.458) 
