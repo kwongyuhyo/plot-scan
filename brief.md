@@ -1,150 +1,176 @@
-# PLOT 데일리 브리프 — 2026-12-28
+# PLOT 데일리 브리프 — 2026-12-29
 
 > 급등 기준: 전일 대비 +15 이상 · 데이터: kworb (24~48h 지연 가능)
 
-> 수집: Spotify KR 200곡 · YouTube KR 20곡 · 비교 기준 2026-12-27
+> 수집: Spotify KR 200곡 · YouTube KR 20곡 · 비교 기준 2026-12-28
 
-> 밀도(Spotify 200 중 워치리스트): 52곡 · 26.0% (2026-12-27 대비 ▲4.0p)
+> 밀도(Spotify 200 중 워치리스트): 53곡 · 26.5% (2026-12-28 대비 ▲0.5p)
 
 ## 오늘의 노래 후보
 _발견 — 진입 중 신곡·상승 곡·워치리스트 안정 히트_
 
-- **7위** SIENNA SPIRO - The End Of The World (+15) · Days 11
+- **64위** Kim Jin Pyo - Romantic winter (w/ Kim Jin Ho ) (+28) · Days 17
   ▸ 상승 중 (정점 미도달)
   ▸ 워치리스트 ✗ · 카탈로그 단독
-- **43위** Tim - 사랑한 만큼 (+17) · Days 60
-  ▸ 상승 중 (정점 미도달)
-  ▸ 워치리스트 ✗ · 카탈로그 2곡 동시
-- **62위** Choi Jung Chul - 사랑은 왜 해 (+28) · Days 28
+- **95위** Kim Hyung Joong - She's laughing (+26) · Days 55
   ▸ 상승 중 (정점 미도달)
   ▸ 워치리스트 ✗ · 카탈로그 단독
-- **78위** Park Hyo Shin - 눈의 꽃 - 미안하다, 사랑한다 (Original Television Soundtrack) (+86) · Days 54
-  ▸ 상승 중 (정점 미도달)
-  ▸ 워치리스트 ✗ · 카탈로그 단독
-- **118위** ERU - 흰눈 (RE) · Days 4
+- **97위** MINHUI - The Stars Are Falling (NEW) · Days 1
   ▸ 상승 중 (정점 미도달)
   ▸ 신곡
   ▸ 워치리스트 ✗ · 카탈로그 단독
-- **189위** Lee Ki-chan - 미인 (NEW) · Days 1
+- **151위** Lil tachi - Snow (Prod. by GIRIBOY) (w/ HOTCHKISS ) (NEW) · Days 1
   ▸ 상승 중 (정점 미도달)
   ▸ 신곡
-  ▸ 워치리스트 ✗ · 카탈로그 단독
-- **190위** BUZZ - 은인 (NEW) · Days 1
-  ▸ 상승 중 (정점 미도달)
-  ▸ 신곡
-  ▸ 워치리스트 ✗ · 카탈로그 2곡 동시
-- **6위** CODE KUNST - Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook ) (+5) · Days 24
-  ▸ 하락 (한때 3위, −3)
+  ▸ 기리보이 · 카탈로그 단독
+- **5위** CODE KUNST - Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook ) (+1) · Days 25
+  ▸ 하락 (한때 3위, −2)
   ▸ 코드쿤스트 · 카탈로그 2곡 동시
-- **17위** LEE MU JIN - When it snows(Feat.Heize) (w/ Heize ) (+4) · Days 218
-  ▸ 상승 중 (정점 미도달)
-  ▸ 헤이즈 · 카탈로그 3곡 동시
+- **13위** Nerd Connection - If I have you only (My love X Nerd Connection) (=) · Days 1138
+  ▸ 하락 (한때 9위, −4)
+  ▸ 롱테일 (약 38개월)
+  ▸ 너드커넥션 · 카탈로그 2곡 동시
+- **20위** Choi Yu Ree - When I stop thinking (+4) · Days 174
+  ▸ 하락 (한때 12위, −8)
+  ▸ 최유리 · 카탈로그 단독
+- **21위** HANRORO - 0+0 (=) · Days 466
+  ▸ 하락 (한때 1위, −20)
+  ▸ 롱테일 (약 16개월)
+  ▸ 한로로 · 카탈로그 3곡 동시
+- **22위** Redoor - Forever Has Always Been (+1) · Days 589
+  ▸ 하락 (한때 5위, −17)
+  ▸ 롱테일 (약 20개월)
+  ▸ Redoor · 카탈로그 단독
+- **25위** The Black Skirts - Ling Ling (+1) · Days 417
+  ▸ 하락 (한때 21위, −4)
+  ▸ 롱테일 (약 14개월)
+  ▸ 검정치마 · 카탈로그 5곡 동시
+- **29위** HANRORO - Let Me Love My Youth (+2) · Days 534
+  ▸ 하락 (한때 6위, −23)
+  ▸ 롱테일 (약 18개월)
+  ▸ 한로로 · 카탈로그 3곡 동시
+- **30위** HANRORO - Landing in Love (-5) · Days 531
+  ▸ 하락 (한때 1위, −29)
+  ▸ 롱테일 (약 18개월)
+  ▸ 한로로 · 카탈로그 3곡 동시
+- **39위** 데이먼스 이어 Damons year - yours (+1) · Days 1522
+  ▸ 하락 (한때 6위, −33)
+  ▸ 롱테일 (약 51개월)
+  ▸ 데이먼스 이어 · 카탈로그 단독
+- **46위** JANNABI - for lovers who hesitate (-1) · Days 1952
+  ▸ 하락 (한때 21위, −25)
+  ▸ 롱테일 (약 65개월)
+  ▸ 잔나비 · 카탈로그 단독
+- **53위** Woo - We Are (w/ Loco , GRAY ) (-3) · Days 740
+  ▸ 하락 (한때 15위, −38)
+  ▸ 롱테일 (약 25개월)
+  ▸ GRAY · 카탈로그 단독
+_…외 13건 (원자료 참조)_
 
 ## 오음소 소재
 _소식 — 급등·재진입·오래된 곡의 이변_
 
-- **78위** Park Hyo Shin - 눈의 꽃 - 미안하다, 사랑한다 (Original Television Soundtrack) (+86) · Days 54
+- **149위** GyeongseoYeji - If you lovingly call my name (w/ Jeon Gunho ) (+47) · Days 557
+  ▸ 하락 (한때 67위, −82)
+  ▸ 롱테일 (약 19개월)
+  ▸ 워치리스트 ✗ · 카탈로그 단독
+- **80위** Car, the garden - 나무 (+40) · Days 620
+  ▸ 하락 (한때 47위, −33)
+  ▸ 롱테일 (약 21개월)
+  ▸ 카더가든 · 카탈로그 3곡 동시
+- **104위** Car, the garden - Closely Far Away (+38) · Days 841
+  ▸ 하락 (한때 11위, −93)
+  ▸ 롱테일 (약 28개월)
+  ▸ 카더가든 · 카탈로그 3곡 동시
+- **99위** Lim Young Woong - Please Be Happy (+37) · Days 110
+  ▸ 하락 (한때 48위, −51)
+  ▸ 워치리스트 ✗ · 카탈로그 9곡 동시
+- **142위** ALLDAY PROJECT - CRASH (+31) · Days 90
+  ▸ 하락 (한때 3위, −139)
+  ▸ 워치리스트 ✗ · 카탈로그 단독
+- **64위** Kim Jin Pyo - Romantic winter (w/ Kim Jin Ho ) (+28) · Days 17
   ▸ 상승 중 (정점 미도달)
   ▸ 워치리스트 ✗ · 카탈로그 단독
-- **113위** Sung Si Kyung - Fije (+82) · Days 95
-  ▸ 하락 (한때 51위, −62)
-  ▸ 워치리스트 ✗ · 카탈로그 4곡 동시
-- **110위** Yoon Jong Shin - Like it (+74) · Days 84
-  ▸ 하락 (한때 79위, −31)
-  ▸ 워치리스트 ✗ · 카탈로그 단독
-- **133위** Roy Kim - If You Ask Me What Love Is (+66) · Days 271
-  ▸ 하락 (한때 81위, −52)
-  ▸ 워치리스트 ✗ · 카탈로그 단독
-- **83위** Tim - 사랑합니다... (+65) · Days 277
-  ▸ 하락 (한때 59위, −24)
-  ▸ 워치리스트 ✗ · 카탈로그 2곡 동시
-- **109위** AKMU - Joy, Sorrow, A Beautiful Heart (+61) · Days 264
-  ▸ 하락 (한때 3위, −106)
-  ▸ 워치리스트 ✗ · 카탈로그 4곡 동시
-- **126위** YANGHONGWON - ROSE (w/ Skinny Brown , Homeboy ) (+61) · Days 132
-  ▸ 하락 (한때 42위, −84)
-  ▸ 워치리스트 ✗ · 카탈로그 2곡 동시
-- **135위** Car, the garden - My whole world (+61) · Days 358
-  ▸ 하락 (한때 3위, −132)
-  ▸ 롱테일 (약 12개월)
-  ▸ 카더가든 · 카탈로그 3곡 동시
-- **122위** RESCENE - Runaway (+57) · Days 211
-  ▸ 하락 (한때 17위, −105)
-  ▸ 워치리스트 ✗ · 카탈로그 7곡 동시
-- **128위** Primary - Johnny (w/ Dynamicduo ) (+55) · Days 571
-  ▸ 하락 (한때 60위, −68)
-  ▸ 롱테일 (약 19개월)
-  ▸ 프라이머리 · 카탈로그 2곡 동시
-- **90위** 10CM - To Reach You (+53) · Days 432
-  ▸ 하락 (한때 8위, −82)
-  ▸ 롱테일 (약 14개월)
-  ▸ 10CM · 카탈로그 단독
-- **114위** VINXEN - FLYING HIGH WITH U (+53) · Days 313
-  ▸ 하락 (한때 21위, −93)
-  ▸ 롱테일 (약 10개월)
-  ▸ 빈첸 · 카탈로그 단독
-- **76위** Hearts2Hearts - STYLE (+52) · Days 557
-  ▸ 하락 (한때 8위, −68)
-  ▸ 롱테일 (약 19개월)
-  ▸ 워치리스트 ✗ · 카탈로그 5곡 동시
-- **97위** BOL4 - Eternal love (+52) · Days 198
-  ▸ 하락 (한때 68위, −29)
-  ▸ 볼빨간사춘기 · 카탈로그 단독
-- **117위** ILLIT - Billyeoon Goyangi (Do the Dance) (+52) · Days 548
-  ▸ 하락 (한때 4위, −113)
-  ▸ 롱테일 (약 18개월)
+- **156위** Hearts2Hearts - ICONIC HEART (+27) · Days 133
+  ▸ 하락 (한때 19위, −137)
   ▸ 워치리스트 ✗ · 카탈로그 6곡 동시
-_…외 124건 (원자료 참조)_
+- **95위** Kim Hyung Joong - She's laughing (+26) · Days 55
+  ▸ 상승 중 (정점 미도달)
+  ▸ 워치리스트 ✗ · 카탈로그 단독
+- **137위** M.C the Max - No matter where (+25) · Days 108
+  ▸ 하락 (한때 66위, −71)
+  ▸ 워치리스트 ✗ · 카탈로그 2곡 동시
+- **167위** M.C the Max - 행복하지 말아요 (+25) · Days 131
+  ▸ 하락 (한때 72위, −95)
+  ▸ 워치리스트 ✗ · 카탈로그 2곡 동시
+- **83위** Yoon Do Hyun - I Guess I Loved You (+24) · Days 1245
+  ▸ 하락 (한때 48위, −35)
+  ▸ 롱테일 (약 42개월)
+  ▸ 윤도현 · 카탈로그 단독
+- **124위** Heize - And July (w/ DEAN , dj friz ) (+23) · Days 222
+  ▸ 하락 (한때 52위, −72)
+  ▸ DEAN · 카탈로그 단독
+- **132위** LEE CHANHYUK - Endangered Love (+23) · Days 521
+  ▸ 하락 (한때 11위, −121)
+  ▸ 롱테일 (약 17개월)
+  ▸ 워치리스트 ✗ · 카탈로그 단독
+- **178위** CHAERYEONG - Lovesick (+22) · Days 23
+  ▸ 하락 (한때 76위, −102)
+  ▸ 워치리스트 ✗ · 카탈로그 단독
+- **110위** Bank - Can't Have You (+19) · Days 155
+  ▸ 하락 (한때 64위, −46)
+  ▸ 워치리스트 ✗ · 카탈로그 단독
+_…외 29건 (원자료 참조)_
 
 ## 특집 신호
 _맥락 — 카탈로그 다곡·플랫폼 괴리_
 
-- **The Black Skirts** — 카탈로그 5곡 동시 차트인 (26위·55위·64위·81위·89위)  ← **워치리스트**
+- **The Black Skirts** — 카탈로그 5곡 동시 차트인 (25위·57위·60위·78위·91위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **LEE MU JIN** — 카탈로그 3곡 동시 차트인 (17위·116위·181위)  ← **워치리스트**
+- **LEE MU JIN** — 카탈로그 3곡 동시 차트인 (11위·120위·200위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **HANRORO** — 카탈로그 3곡 동시 차트인 (21위·25위·31위)  ← **워치리스트**
+- **HANRORO** — 카탈로그 3곡 동시 차트인 (21위·29위·30위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **Car, the garden** — 카탈로그 3곡 동시 차트인 (120위·135위·142위)  ← **워치리스트**
+- **Sik-K** — 카탈로그 3곡 동시 차트인 (58위·106위·198위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **CODE KUNST** — 카탈로그 2곡 동시 차트인 (6위·198위)  ← **워치리스트**
+- **BIG Naughty** — 카탈로그 3곡 동시 차트인 (67위·77위·179위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **Nerd Connection** — 카탈로그 2곡 동시 차트인 (13위·27위)  ← **워치리스트**
+- **Car, the garden** — 카탈로그 3곡 동시 차트인 (80위·104위·154위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **데이먼스 이어 Damons year** — 카탈로그 2곡 동시 차트인 (40위·180위)  ← **워치리스트**
+- **CODE KUNST** — 카탈로그 2곡 동시 차트인 (5위·190위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **JANNABI** — 카탈로그 2곡 동시 차트인 (45위·194위)  ← **워치리스트**
+- **Nerd Connection** — 카탈로그 2곡 동시 차트인 (13위·33위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **Sik-K** — 카탈로그 2곡 동시 차트인 (54위·111위)  ← **워치리스트**
+- **Epik High** — 카탈로그 2곡 동시 차트인 (54위·131위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **BIG Naughty** — 카탈로그 2곡 동시 차트인 (58위·77위)  ← **워치리스트**
+- **wave to earth** — 카탈로그 2곡 동시 차트인 (68위·196위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **Epik High** — 카탈로그 2곡 동시 차트인 (63위·95위)  ← **워치리스트**
+- **Primary** — 카탈로그 2곡 동시 차트인 (129위·150위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **YANGHONGWON** — 카탈로그 2곡 동시 차트인 (126위·161위)  ← **워치리스트**
+- **Loco** — 카탈로그 2곡 동시 차트인 (147위·155위)  ← **워치리스트**
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **Primary** — 카탈로그 2곡 동시 차트인 (128위·159위)  ← **워치리스트**
+- **Lim Young Woong** — 카탈로그 9곡 동시 차트인 (73위·99위·122위·126위·139위·153위·175위·184위·187위)
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **Loco** — 카탈로그 2곡 동시 차트인 (149위·163위)  ← **워치리스트**
+- **RESCENE** — 카탈로그 7곡 동시 차트인 (8위·9위·27위·34위·36위·134위·173위)
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-- **RESCENE** — 카탈로그 7곡 동시 차트인 (8위·9위·29위·33위·34위·122위·165위)
+- **ILLIT** — 카탈로그 6곡 동시 차트인 (2위·17위·72위·90위·113위·172위)
   ▸ 히트곡 하나 아닌 카탈로그 소비 = 팬덤 아닌 취향의 증거
-_…외 21곡군: Lim Young Woong(7) · ILLIT(6) · Hearts2Hearts(5) · AKMU(4) · Sung Si Kyung(4) · aespa(3) · BIGBANG(3) · NewJeans(3) · Jimin(2) · CORTIS(2) · NMIXX(2) · ATEEZ(2) · IVE(2) · YENA(2) · Jung Kook(2) · Tim(2) · KiiiKiii(2) · Justin Bieber(2) · BUZZ(2) · G-DRAGON(2) · M.C the Max(2)_
+_…외 16곡군: Hearts2Hearts(6) · AKMU(4) · NewJeans(4) · aespa(3) · BIGBANG(3) · Sung Si Kyung(3) · Jimin(2) · CORTIS(2) · NMIXX(2) · ATEEZ(2) · YENA(2) · Tim(2) · Jung Kook(2) · KiiiKiii(2) · M.C the Max(2) · Justin Bieber(2)_
 
 _조인: YouTube 20곡 중 13곡 Spotify 매칭(정확 13·제목폴백 0) · 미매칭 7곡은 아래 'YouTube 선행'_
 
 **플랫폼 동반 (Spotify＋YouTube · 진짜 확산 → 특집)**
-- **ILLIT - 체포하겠어** — SP 1위 · YT 4위
+- **ILLIT - 체포하겠어** — SP 2위 · YT 4위
 - **A2O - NEON (w/ A2O LITE )** — SP 3위 · YT 2위
 - **RESCENE - With** — SP 8위 · YT 5위
 - **RESCENE - LOVE ATTACK** — SP 9위 · YT 11위
 - **CORTIS - REDRED** — SP 10위 · YT 17위
-- **ILLIT - It's Me** — SP 19위 · YT 15위
-- **Hearts2Hearts - RUDE!** — SP 20위 · YT 14위
-- **ATEEZ - BAD** — SP 22위 · YT 9위
-- **RESCENE - Inside Out** — SP 29위 · YT 10위
-- **IVE - Looks Can Kill** — SP 32위 · YT 12위
-- **RESCENE - Pretty Girl** — SP 33위 · YT 16위
+- **ILLIT - It's Me** — SP 17위 · YT 15위
+- **Hearts2Hearts - RUDE!** — SP 18위 · YT 14위
+- **ATEEZ - BAD** — SP 23위 · YT 9위
+- **RESCENE - Inside Out** — SP 27위 · YT 10위
+- **IVE - Looks Can Kill** — SP 28위 · YT 12위
+- **RESCENE - Pretty Girl** — SP 34위 · YT 16위
 - **WOODZ - Drowning** — SP 35위 · YT 18위
 _…외 1곡_
 
@@ -161,117 +187,109 @@ _…외 1곡_
 ## 원자료
 
 ### Spotify KR 일간 (200곡)
-_비교 기준: 2026-12-27_
+_비교 기준: 2026-12-28_
 ### 신규 진입
-- **107위** Yoon Do Hyun - I Guess I Loved You (RE) · Days 1244
-- **118위** ERU - 흰눈 (RE) · Days 4
-- **145위** freestyle - Y (Please Tell Me Why) (RE) · Days 171
-- **148위** aespa - Whiplash (RE) · Days 782
-- **158위** NewJeans - Hype Boy (RE) · Days 1608
-- **159위** Primary - question mark (Feat. CHOIZA Of Dynamicduo, Zion.T) (w/ CHOIZA , Zion.T ) (RE) · Days 397
-- **160위** Woody - Sadder Than Yesterday (RE) · Days 394
-- **163위** Loco - Say Yes (w/ Punch ) (RE) · Days 549
-- **164위** Younha - Event Horizon (RE) · Days 488
-- **165위** RESCENE - Pinball (RE) · Days 174
-- **166위** ILLIT - Cherish (My Love) (RE) · Days 543
-- **167위** SYSTEM SEOUL - 너 (w/ ycs ) (RE) · Days 293
-- **168위** Zion.T - No Make Up (RE) · Days 616
-- **169위** ATEEZ - Drip (RE) · Days 63
-- **171위** The Kid LAROI - Stay (w/ Justin Bieber ) (RE) · Days 1607
+- **97위** MINHUI - The Stars Are Falling (NEW) · Days 1
+- **127위** BOOHWAL - Never Ending Story (RE) · Days 450
+- **151위** Lil tachi - Snow (Prod. by GIRIBOY) (w/ HOTCHKISS ) (NEW) · Days 1
+- **175위** Lim Young Woong - Eternal Moment (RE) · Days 464
+- **179위** BIG Naughty - Beyond Love (Feat. 10CM) (w/ 10CM ) (RE) · Days 662
+- **184위** Lim Young Woong - Grain of Sand RE (RE) · Days 86
+- **185위** Dhruv - double take (RE) · Days 1828
+- **186위** george - Boat (RE) · Days 665
+- **187위** Lim Young Woong - I Hate You RE (RE) · Days 92
+- **189위** Geeks - Officially Missing You (RE) · Days 729
+- **192위** Sandeul - Slightly Tipsy (She is My Type♡ X SANDEUL) (RE) · Days 242
+- **195위** NewJeans - Supernatural (RE) · Days 838
+- **196위** wave to earth - seasons (RE) · Days 294
+- **198위** Sik-K - LOV3 (Feat. Bryan Chase, Okasian) (w/ Lil Moshpit , Bryan Chase , Okasian ) (RE) · Days 404
+- **199위** Hearts2Hearts - The Chase (RE) · Days 640
 ### 급등 (+15↑)
-- **7위** SIENNA SPIRO - The End Of The World (+15) · Days 11
-- **34위** RESCENE - Deja Vu (+17) · Days 209
-- **36위** aespa - LEMONADE (+17) · Days 212
-- **37위** YENA - Catch Catch (+15) · Days 285
-- **38위** AKMU - How can I love the heartbreak, you're the one I love (+16) · Days 1205
-- **40위** 데이먼스 이어 Damons year - yours (+18) · Days 1521
-- **41위** Jung Seung Hwan - The Snowman (+16) · Days 372
-- **43위** Tim - 사랑한 만큼 (+17) · Days 60
-- **45위** JANNABI - for lovers who hesitate (+18) · Days 1951
-- **47위** BIGBANG - GiiiRIP (+15) · Days 37
-- **48위** KiiiKiii - 404 (New Era) (+19) · Days 335
-- **49위** Crush - seesaw (Feat. IU) (w/ IU ) (+24) · Days 67
-- **50위** Woo - We Are (w/ Loco , GRAY ) (+25) · Days 739
-- **51위** The NuTs - 사랑의 바보 (+21) · Days 729
-- **52위** NewJeans - Ditto (+27) · Days 1469
+- **15위** EXO - The First Snow (+15) · Days 297
+- **26위** Jung Seung Hwan - The Snowman (+15) · Days 373
+- **64위** Kim Jin Pyo - Romantic winter (w/ Kim Jin Ho ) (+28) · Days 17
+- **70위** fromis_9 - White Memories (+15) · Days 114
+- **79위** BOL4 - Eternal love (+18) · Days 199
+- **80위** Car, the garden - 나무 (+40) · Days 620
+- **83위** Yoon Do Hyun - I Guess I Loved You (+24) · Days 1245
+- **95위** Kim Hyung Joong - She's laughing (+26) · Days 55
+- **99위** Lim Young Woong - Please Be Happy (+37) · Days 110
+- **104위** Car, the garden - Closely Far Away (+38) · Days 841
+- **109위** GOT7 - 하지하지마 (+18) · Days 40
+- **110위** Bank - Can't Have You (+19) · Days 155
+- **121위** Don Toliver - VOGUE (w/ Tame Impala , FKA twigs ) (+16) · Days 21
+- **124위** Heize - And July (w/ DEAN , dj friz ) (+23) · Days 222
+- **126위** Lim Young Woong - Baila (+15) · Days 110
 ### 재진입 (RE)
-- **107위** Yoon Do Hyun - I Guess I Loved You (RE) · Days 1244
-- **118위** ERU - 흰눈 (RE) · Days 4
-- **145위** freestyle - Y (Please Tell Me Why) (RE) · Days 171
-- **148위** aespa - Whiplash (RE) · Days 782
-- **158위** NewJeans - Hype Boy (RE) · Days 1608
-- **159위** Primary - question mark (Feat. CHOIZA Of Dynamicduo, Zion.T) (w/ CHOIZA , Zion.T ) (RE) · Days 397
-- **160위** Woody - Sadder Than Yesterday (RE) · Days 394
-- **163위** Loco - Say Yes (w/ Punch ) (RE) · Days 549
-- **164위** Younha - Event Horizon (RE) · Days 488
-- **165위** RESCENE - Pinball (RE) · Days 174
+- **127위** BOOHWAL - Never Ending Story (RE) · Days 450
+- **175위** Lim Young Woong - Eternal Moment (RE) · Days 464
+- **179위** BIG Naughty - Beyond Love (Feat. 10CM) (w/ 10CM ) (RE) · Days 662
+- **184위** Lim Young Woong - Grain of Sand RE (RE) · Days 86
+- **185위** Dhruv - double take (RE) · Days 1828
+- **186위** george - Boat (RE) · Days 665
+- **187위** Lim Young Woong - I Hate You RE (RE) · Days 92
+- **189위** Geeks - Officially Missing You (RE) · Days 729
+- **192위** Sandeul - Slightly Tipsy (She is My Type♡ X SANDEUL) (RE) · Days 242
+- **195위** NewJeans - Supernatural (RE) · Days 838
 ### 이탈 (전일 100위 내)
-- **42위** Dean Martin - Let It Snow! Let It Snow! Let It Snow! (+15) · Days 100
-- **45위** Gwen Stefani - You Make It Feel Like Christmas (w/ Blake Shelton ) (+18) · Days 32
-- **47위** Michael Bublé - Holly Jolly Christmas (+15) · Days 77
-- **48위** Andy Williams - It's the Most Wonderful Time of the Year (+16) · Days 70
-- **50위** Ava Max - Christmas Without You (+16) · Days 58
-- **59위** Kelly Clarkson - Santa, Can’t You Hear Me (w/ Ariana Grande ) (+14) · Days 30
-- **65위** Lukas Graham - HERE (For Christmas) (+18) · Days 11
-- **66위** Ariana Grande - Last Christmas (+22) · Days 69
-- **69위** Straight No Chaser - Text Me Merry Christmas (w/ Kristen Bell ) (+12) · Days 20
-- **70위** Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999 (+8) · Days 2
-### 워치리스트 히트 (52)
-- **6위** CODE KUNST - Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook ) (+5) · Days 24  ← **코드쿤스트**
-- **13위** Nerd Connection - If I have you only (My love X Nerd Connection) (+12) · Days 1137  ← **너드커넥션**
-- **17위** LEE MU JIN - When it snows(Feat.Heize) (w/ Heize ) (+4) · Days 218  ← **헤이즈**
-- **21위** HANRORO - 0+0 (+10) · Days 465  ← **한로로**
-- **23위** Redoor - Forever Has Always Been (+9) · Days 588  ← **Redoor**
-- **24위** Choi Yu Ree - When I stop thinking (+12) · Days 173  ← **최유리**
-- **25위** HANRORO - Landing in Love (+8) · Days 530  ← **한로로**
-- **26위** The Black Skirts - Ling Ling (+8) · Days 416  ← **검정치마**
-- **27위** Nerd Connection - ‎Good Night Good Dream (+11) · Days 922  ← **너드커넥션**
-- **31위** HANRORO - Let Me Love My Youth (+10) · Days 533  ← **한로로**
-- **40위** 데이먼스 이어 Damons year - yours (+18) · Days 1521  ← **데이먼스 이어**
-- **45위** JANNABI - for lovers who hesitate (+18) · Days 1951  ← **잔나비**
-- **50위** Woo - We Are (w/ Loco , GRAY ) (+25) · Days 739  ← **GRAY**
-- **54위** Sik-K - NO FUCKERY (Feat. YANGHONGWON, ARAHEUN) (w/ Lil Moshpit , YANGHONGWON , ARAHEUN ) (+10) · Days 17  ← **식케이**
-- **55위** The Black Skirts - Antifreeze (+27) · Days 356  ← **검정치마**
-- **56위** Leellamarz - On the street (Feat. ASH ISLAND) (w/ ASH ISLAND ) (+29) · Days 161  ← **릴러말즈**
-- **58위** BIG Naughty - Vancouver (+20) · Days 1339  ← **빅나티**
-- **59위** DELISPICE - 고백 (+37) · Days 277  ← **델리스파이스**
-- **63위** Epik High - Love Love Love (+18) · Days 410  ← **에픽하이**
-- **64위** The Black Skirts - 1:05 (+30) · Days 619  ← **검정치마**
-- **70위** wave to earth - love. (+29) · Days 421  ← **wave to earth**
-- **71위** Jinyoung - One-sided love (w/ Choi Yu Ree ) (+33) · Days 48  ← **최유리**
-- **77위** BIG Naughty - Nostalgia (+46) · Days 118  ← **빅나티**
-- **81위** The Black Skirts - Till The End of Time (+32) · Days 395  ← **검정치마**
-- **82위** NELL - The time of walking on remembrance (+24) · Days 193  ← **넬**
-- **89위** The Black Skirts - EVERYTHING (+40) · Days 1391  ← **검정치마**
-- **90위** 10CM - To Reach You (+53) · Days 432  ← **10CM**
-- **95위** Epik High - 우산 (w/ Younha ) (+19) · Days 326  ← **에픽하이**
-- **97위** BOL4 - Eternal love (+52) · Days 198  ← **볼빨간사춘기**
-- **102위** Yerin Baek - Antifreeze (+45) · Days 807  ← **백예린**
-- **107위** Yoon Do Hyun - I Guess I Loved You (RE) · Days 1244  ← **윤도현**
-- **111위** Sik-K - OK OK OK (Feat. ZICO) (w/ Lil Moshpit , ZICO ) (-13) · Days 17  ← **식케이**
-- **114위** VINXEN - FLYING HIGH WITH U (+53) · Days 313  ← **빈첸**
-- **120위** Car, the garden - 나무 (-8) · Days 619  ← **카더가든**
-- **128위** Primary - Johnny (w/ Dynamicduo ) (+55) · Days 571  ← **프라이머리**
-- **130위** Standing Egg - O rae dwaen no lae (+50) · Days 48  ← **스탠딩에그**
-- **132위** Dynamicduo - Guilty (+42) · Days 450  ← **다이나믹듀오**
-- **135위** Car, the garden - My whole world (+61) · Days 358  ← **카더가든**
-- **142위** Car, the garden - Closely Far Away (+17) · Days 840  ← **카더가든**
-- **143위** HAON - Skrr (w/ GISELLE ) (+15) · Days 639  ← **하온**
-- **147위** Heize - And July (w/ DEAN , dj friz ) (+28) · Days 221  ← **DEAN**
-- **149위** Loco - Spring Is Gone by chance (w/ YUJU ) (+41) · Days 234  ← **로꼬**
-- **159위** Primary - question mark (Feat. CHOIZA Of Dynamicduo, Zion.T) (w/ CHOIZA , Zion.T ) (RE) · Days 397  ← **Zion.T**
-- **161위** YANGHONGWON - Number Five (w/ Panda Gomm , BIG 9ULPO , Leellamarz ) (-70) · Days 2  ← **릴러말즈**
-- **163위** Loco - Say Yes (w/ Punch ) (RE) · Days 549  ← **로꼬**
-- **168위** Zion.T - No Make Up (RE) · Days 616  ← **Zion.T**
-- **177위** ZICO - actually (RE) · Days 160  ← **ZICO**
-- **180위** 데이먼스 이어 Damons year - Mondegreen (RE) · Days 39  ← **데이먼스 이어**
-- **194위** JANNABI - Baby I need you (RE) · Days 330  ← **잔나비**
-- **195위** DPR LIVE - Jasmine (RE) · Days 575  ← **DPR LIVE**
-- **197위** DAY6 - You Were Beautiful (RE) · Days 1203  ← **데이식스**
-- **198위** CODE KUNST - Prankstar (Feat. DPR IAN) (w/ DPR IAN ) (RE) · Days 22  ← **코드쿤스트**
+없음
+### 워치리스트 히트 (53)
+- **5위** CODE KUNST - Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook ) (+1) · Days 25  ← **코드쿤스트**
+- **11위** LEE MU JIN - When it snows(Feat.Heize) (w/ Heize ) (+6) · Days 219  ← **헤이즈**
+- **13위** Nerd Connection - If I have you only (My love X Nerd Connection) (=) · Days 1138  ← **너드커넥션**
+- **20위** Choi Yu Ree - When I stop thinking (+4) · Days 174  ← **최유리**
+- **21위** HANRORO - 0+0 (=) · Days 466  ← **한로로**
+- **22위** Redoor - Forever Has Always Been (+1) · Days 589  ← **Redoor**
+- **25위** The Black Skirts - Ling Ling (+1) · Days 417  ← **검정치마**
+- **29위** HANRORO - Let Me Love My Youth (+2) · Days 534  ← **한로로**
+- **30위** HANRORO - Landing in Love (-5) · Days 531  ← **한로로**
+- **33위** Nerd Connection - ‎Good Night Good Dream (-6) · Days 923  ← **너드커넥션**
+- **39위** 데이먼스 이어 Damons year - yours (+1) · Days 1522  ← **데이먼스 이어**
+- **46위** JANNABI - for lovers who hesitate (-1) · Days 1952  ← **잔나비**
+- **50위** Leellamarz - On the street (Feat. ASH ISLAND) (w/ ASH ISLAND ) (+6) · Days 162  ← **릴러말즈**
+- **53위** Woo - We Are (w/ Loco , GRAY ) (-3) · Days 740  ← **GRAY**
+- **54위** Epik High - Love Love Love (+9) · Days 411  ← **에픽하이**
+- **57위** The Black Skirts - Antifreeze (-2) · Days 357  ← **검정치마**
+- **58위** Sik-K - NO FUCKERY (Feat. YANGHONGWON, ARAHEUN) (w/ Lil Moshpit , YANGHONGWON , ARAHEUN ) (-4) · Days 18  ← **식케이**
+- **59위** Jinyoung - One-sided love (w/ Choi Yu Ree ) (+12) · Days 49  ← **최유리**
+- **60위** The Black Skirts - 1:05 (+4) · Days 620  ← **검정치마**
+- **65위** DELISPICE - 고백 (-6) · Days 278  ← **델리스파이스**
+- **67위** BIG Naughty - Vancouver (-9) · Days 1340  ← **빅나티**
+- **68위** wave to earth - love. (+2) · Days 422  ← **wave to earth**
+- **77위** BIG Naughty - Nostalgia (=) · Days 119  ← **빅나티**
+- **78위** The Black Skirts - Till The End of Time (+3) · Days 396  ← **검정치마**
+- **79위** BOL4 - Eternal love (+18) · Days 199  ← **볼빨간사춘기**
+- **80위** Car, the garden - 나무 (+40) · Days 620  ← **카더가든**
+- **83위** Yoon Do Hyun - I Guess I Loved You (+24) · Days 1245  ← **윤도현**
+- **87위** NELL - The time of walking on remembrance (-5) · Days 194  ← **넬**
+- **91위** The Black Skirts - EVERYTHING (-2) · Days 1392  ← **검정치마**
+- **104위** Car, the garden - Closely Far Away (+38) · Days 841  ← **카더가든**
+- **105위** 10CM - To Reach You (-15) · Days 433  ← **10CM**
+- **106위** Sik-K - OK OK OK (Feat. ZICO) (w/ Lil Moshpit , ZICO ) (+5) · Days 18  ← **식케이**
+- **115위** VINXEN - FLYING HIGH WITH U (-1) · Days 314  ← **빈첸**
+- **116위** Yerin Baek - Antifreeze (-14) · Days 808  ← **백예린**
+- **124위** Heize - And July (w/ DEAN , dj friz ) (+23) · Days 222  ← **DEAN**
+- **129위** Primary - Johnny (w/ Dynamicduo ) (-1) · Days 572  ← **프라이머리**
+- **131위** Epik High - 우산 (w/ Younha ) (-36) · Days 327  ← **에픽하이**
+- **138위** HAON - Skrr (w/ GISELLE ) (+5) · Days 640  ← **하온**
+- **141위** Dynamicduo - Guilty (-9) · Days 451  ← **다이나믹듀오**
+- **147위** Loco - Say Yes (w/ Punch ) (+16) · Days 550  ← **로꼬**
+- **150위** Primary - question mark (Feat. CHOIZA Of Dynamicduo, Zion.T) (w/ CHOIZA , Zion.T ) (+9) · Days 398  ← **Zion.T**
+- **151위** Lil tachi - Snow (Prod. by GIRIBOY) (w/ HOTCHKISS ) (NEW) · Days 1  ← **기리보이**
+- **154위** Car, the garden - My whole world (-19) · Days 359  ← **카더가든**
+- **155위** Loco - Spring Is Gone by chance (w/ YUJU ) (-6) · Days 235  ← **로꼬**
+- **160위** ZICO - actually (+17) · Days 161  ← **ZICO**
+- **162위** Zion.T - No Make Up (+6) · Days 617  ← **Zion.T**
+- **168위** Standing Egg - O rae dwaen no lae (-38) · Days 49  ← **스탠딩에그**
+- **179위** BIG Naughty - Beyond Love (Feat. 10CM) (w/ 10CM ) (RE) · Days 662  ← **10CM**
+- **186위** george - Boat (RE) · Days 665  ← **george**
+- **190위** CODE KUNST - Prankstar (Feat. DPR IAN) (w/ DPR IAN ) (+8) · Days 23  ← **코드쿤스트**
+- **196위** wave to earth - seasons (RE) · Days 294  ← **wave to earth**
+- **197위** DPR LIVE - Jasmine (-2) · Days 576  ← **DPR LIVE**
+- **198위** Sik-K - LOV3 (Feat. Bryan Chase, Okasian) (w/ Lil Moshpit , Bryan Chase , Okasian ) (RE) · Days 404  ← **식케이**
 
 ### YouTube KR 일간 (20곡)
-_비교 기준: 2026-12-27_
+_비교 기준: 2026-12-28_
 ### 신규 진입
 없음
 ### 급등 (+15↑)
