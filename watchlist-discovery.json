@@ -1,6 +1,6 @@
 {
   "_comment": "발굴 풀 — promote.js가 자동 관리. 차트에서 급등/신규 진입했는데 코어·커버리지 어디에도 없는 아티스트. 밀도 지표 계산에는 절대 넣지 않는다. 관찰하다 확실해지면 사람이 watchlist-coverage.json으로 옮긴다.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "count": 199,
   "artists": [
     {
@@ -40,9 +40,9 @@
       "eng": "",
       "spotifyId": "1rp5HzWaNwgauM5W5YmZ3U",
       "firstSeen": "2026-07-28",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-30",
       "bestRank": 14,
-      "hits": 30,
+      "hits": 31,
       "note": "자동 승격 — spotify 148위 +24"
     },
     {
@@ -130,9 +130,9 @@
       "eng": "",
       "spotifyId": "1ZLU77nRzQIaP23mVSYpCQ",
       "firstSeen": "2026-08-03",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 11,
-      "hits": 98,
+      "hits": 99,
       "note": "자동 승격 — spotify 92위 +44"
     },
     {
@@ -245,9 +245,9 @@
       "eng": "",
       "spotifyId": "5deOsjuFTKrNMJW3rKuL8S",
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 3,
-      "hits": 81,
+      "hits": 82,
       "note": "자동 승격 — spotify 64위 +15"
     },
     {
@@ -340,9 +340,9 @@
       "eng": "",
       "spotifyId": "36cgvBn0aadzOijnjjwqMN",
       "firstSeen": "2026-08-08",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 2,
-      "hits": 87,
+      "hits": 88,
       "note": "자동 승격 — spotify 59위 +18"
     },
     {
@@ -423,9 +423,9 @@
       "eng": "",
       "spotifyId": "4z6yrDz5GfKXkeQZjOaZdq",
       "firstSeen": "2026-08-09",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-30",
       "bestRank": 107,
-      "hits": 18,
+      "hits": 19,
       "note": "자동 승격 — spotify 122위 +26"
     },
     {
@@ -454,9 +454,9 @@
       "eng": "",
       "spotifyId": "1uNFoZAHBGtllmzznpCI3s",
       "firstSeen": "2026-08-09",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-30",
       "bestRank": 30,
-      "hits": 39,
+      "hits": 40,
       "note": "자동 승격 — spotify 161위 +31"
     },
     {
@@ -506,9 +506,9 @@
       "eng": "",
       "spotifyId": "7qUALZhWSQIwqTw1auwwCc",
       "firstSeen": "2026-08-13",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-30",
       "bestRank": 86,
-      "hits": 8,
+      "hits": 9,
       "note": "자동 승격 — spotify 86위 +17"
     },
     {
@@ -621,9 +621,9 @@
       "eng": "",
       "spotifyId": "7kXQtwn3ZRTBc8JYNyGwQy",
       "firstSeen": "2026-08-21",
-      "lastSeen": "2026-12-28",
-      "bestRank": 79,
-      "hits": 32,
+      "lastSeen": "2026-12-30",
+      "bestRank": 63,
+      "hits": 33,
       "note": "자동 승격 — spotify 113위 +66"
     },
     {
@@ -775,9 +775,9 @@
       "eng": "",
       "spotifyId": "6Ycj4hhpz2nOfsYCU1gHqR",
       "firstSeen": "2026-08-30",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-30",
       "bestRank": 67,
-      "hits": 31,
+      "hits": 32,
       "note": "자동 승격 — spotify 155위 +32"
     },
     {
@@ -850,9 +850,9 @@
       "eng": "",
       "spotifyId": "7l8rOFwZFQ3G0sgZ7gjGng",
       "firstSeen": "2026-09-01",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 19,
-      "hits": 54,
+      "hits": 55,
       "note": "자동 승격 — spotify 145위 +31"
     },
     {
@@ -881,9 +881,9 @@
       "eng": "",
       "spotifyId": "1HiZjIv6iLp9cs5vX0AJKo",
       "firstSeen": "2026-09-05",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 6,
-      "hits": 45,
+      "hits": 46,
       "note": "자동 승격 — spotify 125위 +16"
     },
     {
@@ -952,9 +952,9 @@
       "eng": "",
       "spotifyId": "",
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 1,
-      "hits": 77,
+      "hits": 78,
       "note": "자동 승격 — youtube 17위 NEW"
     },
     {
@@ -1035,9 +1035,9 @@
       "eng": "",
       "spotifyId": "",
       "firstSeen": "2026-09-12",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 2,
-      "hits": 78,
+      "hits": 79,
       "note": "자동 승격 — youtube 2위 NEW"
     },
     {
@@ -1065,9 +1065,9 @@
       "eng": "",
       "spotifyId": "",
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-30",
       "bestRank": 19,
-      "hits": 18,
+      "hits": 19,
       "note": "자동 승격 — youtube 20위 NEW"
     },
     {
@@ -1086,9 +1086,9 @@
       "eng": "",
       "spotifyId": "",
       "firstSeen": "2026-09-16",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-30",
       "bestRank": 10,
-      "hits": 25,
+      "hits": 26,
       "note": "자동 승격 — youtube 11위 NEW"
     },
     {
@@ -1138,9 +1138,9 @@
       "eng": "",
       "spotifyId": "",
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 13,
-      "hits": 78,
+      "hits": 79,
       "note": "자동 승격 — youtube 20위 NEW"
     },
     {
@@ -1241,9 +1241,9 @@
       "eng": "",
       "spotifyId": "6EB5QC7lGAu7bSuWQ416d4",
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 60,
-      "hits": 19,
+      "hits": 20,
       "note": "자동 승격 — spotify 162위 +34"
     },
     {
@@ -1316,9 +1316,9 @@
       "eng": "",
       "spotifyId": "7rBQch7KtqQNQjV5AxdHlE",
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 1,
-      "hits": 74,
+      "hits": 75,
       "note": "자동 승격 — spotify 14위 NEW"
     },
     {
@@ -1326,9 +1326,9 @@
       "eng": "",
       "spotifyId": "",
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 2,
-      "hits": 75,
+      "hits": 76,
       "note": "자동 승격 — youtube 2위 NEW"
     },
     {
@@ -1400,9 +1400,9 @@
       "eng": "",
       "spotifyId": "4gOc8TsQed9eqnqJct2c5v",
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 8,
-      "hits": 57,
+      "hits": 58,
       "note": "자동 승격 — spotify 58위 NEW"
     },
     {
@@ -1410,9 +1410,9 @@
       "eng": "",
       "spotifyId": "6aLdhHUqgdKE86xbtNmY8g",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 3,
-      "hits": 65,
+      "hits": 66,
       "note": "자동 승격 — spotify 80위 NEW"
     },
     {
@@ -1593,9 +1593,9 @@
       "eng": "",
       "spotifyId": "73nPXEFs9tGCNmSOcqFHPs",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 49,
-      "hits": 6,
+      "hits": 7,
       "note": "자동 승격 — spotify 49위 +22"
     },
     {
@@ -1603,9 +1603,9 @@
       "eng": "",
       "spotifyId": "0ghlgldX5Dd6720Q3qFyQB",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-30",
       "bestRank": 43,
-      "hits": 3,
+      "hits": 4,
       "note": "자동 승격 — spotify 84위 NEW"
     },
     {
@@ -1623,9 +1623,9 @@
       "eng": "",
       "spotifyId": "",
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 20,
-      "hits": 40,
+      "hits": 41,
       "note": "자동 승격 — youtube 20위 NEW"
     },
     {
@@ -1733,9 +1733,9 @@
       "eng": "",
       "spotifyId": "4Gso3d4CscCijv0lmajZWs",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "bestRank": 78,
-      "hits": 6,
+      "hits": 7,
       "note": "자동 승격 — spotify 82위 NEW"
     },
     {
@@ -2043,9 +2043,9 @@
       "eng": "",
       "spotifyId": "5EM095P1iiamURyxOVh64u",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-29",
-      "bestRank": 97,
-      "hits": 1,
+      "lastSeen": "2026-12-30",
+      "bestRank": 47,
+      "hits": 2,
       "note": "자동 승격 — spotify 97위 NEW"
     }
   ]
