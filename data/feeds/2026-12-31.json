@@ -1,0 +1,933 @@
+{
+  "date": "2026-12-31",
+  "rss": {
+    "pitchfork_reviews": {
+      "label": "Pitchfork 리뷰",
+      "track": "T2-발견",
+      "count": 2,
+      "items": [
+        {
+          "title": "Year of the Rooster",
+          "url": "https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/",
+          "published": "2026-12-30",
+          "summary": "The final chapter of the Canadian punks’ Zodiac series contains the most anthemic, feral, and downright beautiful music they’ve ever made—a fitting grand finale to the extravagant, ambitious project."
+        },
+        {
+          "title": "Human Assholes",
+          "url": "https://pitchfork.com/reviews/personal-trainer-human-assholes/",
+          "published": "2026-12-29",
+          "summary": "The Amsterdam indie rockers’ third album packs jittery energy and extra musical flair into Willem Smit’s stories of everyman uncertainty and triumph."
+        }
+      ]
+    },
+    "pitchfork_news": {
+      "label": "Pitchfork 뉴스",
+      "track": "T1",
+      "count": 3,
+      "items": [
+        {
+          "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
+          "url": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
+          "published": "2026-12-30",
+          "summary": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”"
+        },
+        {
+          "title": "Mazzy Star’s Suki Ewers Dies at 66",
+          "url": "https://pitchfork.com/story/mazzy-stars-suki-ewers-dies-at-66/",
+          "published": "2026-12-29",
+          "summary": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member"
+        },
+        {
+          "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
+          "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+          "published": "2026-12-29",
+          "summary": "The SOS track has a new visual to close out 2026"
+        }
+      ]
+    },
+    "bandcamp_daily": {
+      "label": "Bandcamp Daily",
+      "track": "T2-발견",
+      "count": 0,
+      "items": []
+    },
+    "stereogum": {
+      "label": "Stereogum",
+      "track": "T2-발견",
+      "count": 11,
+      "items": [
+        {
+          "title": "The Darkness’ Justin Hawkins Readies Debut Solo Album",
+          "url": "https://stereogum.com/2668617/the-darkness-justin-hawkins-readies-debut-solo-album/news/",
+          "published": "2026-12-30",
+          "summary": "The post The Darkness’ Justin Hawkins Readies Debut Solo Album appeared first on Stereogum ."
+        },
+        {
+          "title": "Ty Segall Meets Dr. Demento",
+          "url": "https://stereogum.com/2675237/ty-segall-meets-dr-demento/news/",
+          "published": "2026-12-30",
+          "summary": "The post Ty Segall Meets Dr. Demento appeared first on Stereogum ."
+        },
+        {
+          "title": "Zach Bryan Teases New Song, Child",
+          "url": "https://stereogum.com/2675236/zach-bryan-teases-new-song-child/news/",
+          "published": "2026-12-30",
+          "summary": "The post Zach Bryan Teases New Song, Child appeared first on Stereogum ."
+        },
+        {
+          "title": "Coachella Drops Love Spells After Assault Allegations",
+          "url": "https://stereogum.com/2676401/coachella-drops-love-spells-after-assault-allegations/news/",
+          "published": "2026-12-30",
+          "summary": "The post Coachella Drops Love Spells After Assault Allegations appeared first on Stereogum ."
+        },
+        {
+          "title": "Journey Bandmates End Nine-Year Feud Thanks To Their Wives, God, And ChatGPT",
+          "url": "https://stereogum.com/2675842/journey-bandmates-end-nine-year-feud-thanks-to-their-wives-god-and-chatgpt/news/",
+          "published": "2026-12-30",
+          "summary": "The post Journey Bandmates End Nine-Year Feud Thanks To Their Wives, God, And ChatGPT appeared first on Stereogum ."
+        },
+        {
+          "title": "SZA Shares “Low” Video With Travis Scott",
+          "url": "https://stereogum.com/2668190/sza-shares-low-video-with-travis-scott/news/",
+          "published": "2026-12-29",
+          "summary": "The post SZA Shares “Low” Video With Travis Scott appeared first on Stereogum ."
+        },
+        {
+          "title": "Stream R.A.P. Ferreira’s New Album Playboy In Braille",
+          "url": "https://stereogum.com/2668138/stream-r-a-p-ferreiras-new-album-playboy-in-braille/music/",
+          "published": "2026-12-29",
+          "summary": "The post Stream R.A.P. Ferreira’s New Album <em>Playboy In Braille</em> appeared first on Stereogum ."
+        },
+        {
+          "title": "Troy Sanders Explains How Mastodon’s Livelihood Depends On “Cotton”",
+          "url": "https://stereogum.com/2659753/troy-sanders-mastodons-livelihood-depends-on-cotton-merch-sales/news/",
+          "published": "2026-12-29",
+          "summary": "The post Troy Sanders Explains How Mastodon’s Livelihood Depends On “Cotton” appeared first on Stereogum ."
+        },
+        {
+          "title": "Mazzy Star’s Suki Ewers Dead At 66",
+          "url": "https://stereogum.com/2659752/mazzy-stars-suki-ewers-dead-at-66/news/",
+          "published": "2026-12-29",
+          "summary": "The post Mazzy Star’s Suki Ewers Dead At 66 appeared first on Stereogum ."
+        },
+        {
+          "title": "The 200 Most Anticipated Albums Of 2027",
+          "url": "https://stereogum.com/2542264/the-200-most-anticipated-albums-of-2027/lists/year-in-review/2026-in-review/",
+          "published": "2026-12-29",
+          "summary": "The post The 200 Most Anticipated Albums Of 2027 appeared first on Stereogum ."
+        },
+        {
+          "title": "Dating – “kindofwhitetiger”",
+          "url": "https://stereogum.com/2659346/dating-kindofwhitetiger/music/",
+          "published": "2026-12-29",
+          "summary": "The post Dating – “kindofwhitetiger” appeared first on Stereogum ."
+        }
+      ]
+    },
+    "consequence": {
+      "label": "Consequence",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "St. Paul & The Broken Bones’ Paul Janeway on Onstage Danger, Proxy, and a Demanding Music Industry: Podcast",
+          "url": "https://consequence.net/2026/12/st-paul-the-broken-bones-proxy-ep-interview/",
+          "published": "2026-12-30",
+          "summary": "The soul singer checks in backstage at Bourbon & Beyond, where even the band’s ladder gets a workout. St. Paul & The Broken Bones’ Paul Janeway on Onstage Danger, Proxy, and a Demanding Music Industry: Podcast Kyle Meredith"
+        },
+        {
+          "title": "Beavis and Butt-head Do America Does 4K Ultra HD: Pre-order the New Restoration Now",
+          "url": "https://consequence.net/2026/12/beavis-and-butt-head-do-america-4k-ultra-hd/",
+          "published": "2026-12-30",
+          "summary": "Mike Judge's iconic characters are looking better than ever thanks to Vinegar Syndrome. Beavis and Butt-head Do America Does 4K Ultra HD: Pre-order the New Restoration Now Liz Shannon Miller"
+        },
+        {
+          "title": "Joyce Carol Oates Calls Seth Rogen “Thoroughly Unattractive,” Regrets It After Rogen’s Mom Speaks Out",
+          "url": "https://consequence.net/2026/12/joyce-carol-oates-seth-rogen-mom/",
+          "published": "2026-12-30",
+          "summary": "The author learned a valuable lesson on social media this week about criticism. Joyce Carol Oates Calls Seth Rogen “Thoroughly Unattractive,” Regrets It After Rogen’s Mom Speaks Out Liz Shannon Miller"
+        },
+        {
+          "title": "Neil Young Plots “Canada United Tour”",
+          "url": "https://consequence.net/2026/12/neil-young-plots-canada-united-tour/",
+          "published": "2026-12-30",
+          "summary": "In a post on Neil Young Archives, the 81-year-old Ontario native detailed the proposed trek, which is \"now under consideration.\" Neil Young Plots “Canada United Tour” Alex Young"
+        },
+        {
+          "title": "Patti Smith: Year of Horses Coming to Theaters in February 2027",
+          "url": "https://consequence.net/2026/12/patti-smith-year-of-horses-documentary-film/",
+          "published": "2026-12-30",
+          "summary": "The film includes a full performance of the album captured at Los Angeles' Wiltern Theater in January 2026. Patti Smith: Year of Horses Coming to Theaters in February 2027 Alex Young"
+        },
+        {
+          "title": "Spider-Man: Brand New Day Extended Cut Drops on Netflix",
+          "url": "https://consequence.net/2026/12/spider-man-brand-new-day-extended-cut-netflix/",
+          "published": "2026-12-29",
+          "summary": "It is streaming exclusively through a staggered global licensing deal with Sony. Spider-Man: Brand New Day Extended Cut Drops on Netflix Eddie Fu"
+        },
+        {
+          "title": "Disney Teases New Carousel of Progress Voiced By Bryan Cranston",
+          "url": "https://consequence.net/2026/12/disney-new-carousel-of-progress-bryan-cranston/",
+          "published": "2026-12-29",
+          "summary": "The updated attraction will open in spring 2027. Disney Teases New Carousel of Progress Voiced By Bryan Cranston Alex Young"
+        },
+        {
+          "title": "King Crimson Unveil New Mix of “The Court of the Crimson King” Combining 1969 Studio and 2018 Live Versions",
+          "url": "https://consequence.net/2026/12/king-crimson-the-court-of-the-crimson-king-2026-mix/",
+          "published": "2026-12-29",
+          "summary": "The mix comes courtesy of the ongoing \"Stormy Mondays\" series curated by Alex \"Stormy\" Mundy. King Crimson Unveil New Mix of “The Court of the Crimson King” Combining 1969 Studio and 2018 Live Versions Langdon Hickman"
+        },
+        {
+          "title": "MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated]",
+          "url": "https://consequence.net/2026/12/mtv-rewind-music-video-archive/",
+          "published": "2026-12-29",
+          "summary": "The archive includes content from Yo! MTV Raps and Headbangers Ball. MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated] Eddie Fu"
+        },
+        {
+          "title": "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
+          "url": "https://consequence.net/2026/12/suki-ewers-mazzy-star-dead/",
+          "published": "2026-12-29",
+          "summary": "Ewers was a core member of Mazzy Star during both their initial run from 1988 to 1997 and their reunion era from 2011 to 2020 Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died Alex Young"
+        }
+      ]
+    },
+    "nme": {
+      "label": "NME",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "Today’s Wordle answer and hints for #2021 on December 31",
+          "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+          "published": "2026-12-31",
+          "summary": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2021 on December 31 appeared first on NME ."
+        },
+        {
+          "title": "‘Connections’ answers and hints for today, December 31",
+          "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+          "published": "2026-12-31",
+          "summary": "Here are hints, groups and answers for 'Connections' #1299 The post ‘Connections’ answers and hints for today, December 31 appeared first on NME ."
+        },
+        {
+          "title": "Globle answer today – here’s the answer and hints for December 31",
+          "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+          "published": "2026-12-31",
+          "summary": "Where in the world? The post Globle answer today – here’s the answer and hints for December 31 appeared first on NME ."
+        },
+        {
+          "title": "Framed answer today – here’s the solution for December 31",
+          "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+          "published": "2026-12-31",
+          "summary": "You’ve been framed The post Framed answer today – here’s the solution for December 31 appeared first on NME ."
+        },
+        {
+          "title": "‘GTA 6’ star Dylan Rourke names Fat Dog’s ‘Cancel Me (I’m Tired)’ his album of the year",
+          "url": "https://www.nme.com/news/music/gta-6-dylan-rourke-names-fat-dogs-cancel-me-im-tired-album-of-year-3980050",
+          "published": "2026-12-30",
+          "summary": "“I fucking love these songs,” said the actor behind the game’s protagonist Jason Duval The post ‘GTA 6’ star Dylan Rourke names Fat Dog’s ‘Cancel Me (I’m Tired)’ his album of the year appeared first on NME ."
+        },
+        {
+          "title": "SZA shares long-awaited ‘Low’ video with Travis Scott as she closes ‘SOS’ era",
+          "url": "https://www.nme.com/news/music/sza-shares-long-awaited-low-video-with-travis-scott-as-she-closes-sos-era-3980045",
+          "published": "2026-12-30",
+          "summary": "“Let’s see what else we got on the hard drive” The post SZA shares long-awaited ‘Low’ video with Travis Scott as she closes ‘SOS’ era appeared first on NME ."
+        },
+        {
+          "title": "EXO’s Baekhyun, Chen and Xiumin to officially leave group",
+          "url": "https://www.nme.com/news/music/exos-baekhyun-chen-and-xiumin-to-officially-leave-group-3980041",
+          "published": "2026-12-30",
+          "summary": "The three founding members have been embroiled in a contractual dispute with the K-pop agency SM Entertainment since 2023 The post EXO’s Baekhyun, Chen and Xiumin to officially leave group appeared first on NME ."
+        },
+        {
+          "title": "Northern Soul legend and Wigan Casino DJ Russ Winstanley dies aged 74: “The heart of the casino”",
+          "url": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038",
+          "published": "2026-12-30",
+          "summary": "The DJ and promoter helped transform the Lancashire nightclub into an internationally renowned music venue in the ’70s The post Northern Soul legend and Wigan Casino DJ Russ Winstanley dies aged 74: “The heart of the casino” appeared first on NME ."
+        },
+        {
+          "title": "David Bowie’s son Duncan Jones shares interview showing what his father was really like in private",
+          "url": "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034",
+          "published": "2026-12-30",
+          "summary": "The filmmaker said the 2002 interview with Michael Parkinson was close to capturing “the guy I knew at the kitchen table” The post David Bowie’s son Duncan Jones shares interview showing what his father was really like in private appeared first on NME ."
+        },
+        {
+          "title": "PJ Harvey shares end-of-year playlist featuring Kim Gordon and Fontaines D.C. and gives update on new album",
+          "url": "https://www.nme.com/news/music/pj-harvey-shares-end-of-year-playlist-kim-gordon-fontaines-d-c-update-new-album-3980031",
+          "published": "2026-12-30",
+          "summary": "The musician has spent much of 2026 writing her next album and book, and has teased more collaborations for next year The post PJ Harvey shares end-of-year playlist featuring Kim Gordon and Fontaines D.C. and gives update on new album appeared first on NME ."
+        }
+      ]
+    },
+    "billboard": {
+      "label": "Billboard",
+      "track": "T1",
+      "count": 10,
+      "items": [
+        {
+          "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting",
+          "url": "https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/",
+          "published": "2026-12-31",
+          "summary": "The rapper faces three felony charges following his Tuesday (Dec. 29) arrest."
+        },
+        {
+          "title": "12 Latin Songs to Ring in the New Year",
+          "url": "https://www.billboard.com/lists/latin-songs-new-years/",
+          "published": "2026-12-30",
+          "summary": "From \"Dolce Vita\" by DANNA and Belinda to \"Superestrella\" by Aitana, here's a list of uplifting tracks to welcome 2027."
+        },
+        {
+          "title": "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
+          "url": "https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/",
+          "published": "2026-12-30",
+          "summary": "Ahead of headlining the annual Rose Parade’s Grand Finale, the singer discusses the sixth anniversary of her Apple Music show and writing a new book."
+        },
+        {
+          "title": "The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup)",
+          "url": "https://www.billboard.com/pro/biggest-music-business-stories-2026-labels-ai-streaming/",
+          "published": "2026-12-30",
+          "summary": "Check out this roundup of our year-end roundups — and a rundown of the big unresolved topics that will spill into next year."
+        },
+        {
+          "title": "ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’",
+          "url": "https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/",
+          "published": "2026-12-30",
+          "summary": "The rising star also described the ways she's felt \"dehumanized\" by pop stardom in a new essay."
+        },
+        {
+          "title": "Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Read the Full Lawsuit",
+          "url": "https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit/",
+          "published": "2026-12-30",
+          "summary": "Brittni Mealy claims the rapper abused her for years. Billboard has now obtained a public copy of the legal filing."
+        },
+        {
+          "title": "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
+          "url": "https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/",
+          "published": "2026-12-30",
+          "summary": "Warren’s smash took the baton from Miley Cyrus’ “Flowers.”"
+        },
+        {
+          "title": "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
+          "url": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
+          "published": "2026-12-30",
+          "summary": "\"Papa Swift got me a good one,\" the tight end shared."
+        },
+        {
+          "title": "The Red Clay Strays Face Copyright Lawsuit Claiming ‘Moments’ Took Melody From 2008 Song",
+          "url": "https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/",
+          "published": "2026-12-30",
+          "summary": "The rising country-rock ensemble is accused of copying a track by Nashville singer-songwriters Tony Lucca and Joe Firstman."
+        },
+        {
+          "title": "The Songs With the Most Weeks at No. 1 on Every Billboard Airplay Chart",
+          "url": "https://www.billboard.com/lists/songs-most-weeks-number-one-every-billboard-airplay-chart/",
+          "published": "2026-12-30",
+          "summary": "Here are the hits with the most time atop weekly Billboard radio rankings."
+        }
+      ]
+    },
+    "mbw": {
+      "label": "Music Business Worldwide",
+      "track": "T2-선점",
+      "count": 1,
+      "items": [
+        {
+          "title": "Judge enters final judgment against Kanye West over unlicensed ‘Donda’ listening party sample, with damages totaling $438,558",
+          "url": "https://www.musicbusinessworldwide.com/judge-enters-final-judgment-against-kanye-west-over-unlicensed-donda-listening-party-sample-with-damages-totaling-438558/",
+          "published": "2026-12-29",
+          "summary": "The total is below the $564,046 calculated by an expert for ARA at trial. That figure was based on ticket sales, Apple's payment to livestream the event, merchandise, and sales of a Yeezy x GAP jacket. Source"
+        }
+      ]
+    },
+    "starnews": {
+      "label": "스타뉴스",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "[오피셜] '롯데 새 홈구장' 부산 북항 돔구장, '무려 4만석' 규모로 짓는다... 2034년 준공 목표",
+          "url": "https://www.starnewskorea.com/sports/2026/12/31/2026123111141664316",
+          "published": null,
+          "summary": "부산 북항과 인천 문학경기장 일원에 스포츠 경기와 대형 공연을 사계절 내내 즐길 수 있는 '복합형 돔구장' 건립이 추진된다. 정부는 2031년 착공, 2034년 준공을 목표로 본격적인 사업 절차에 돌입한다. 문화체육관광부는 31일 '스포츠·공연 복합형 돔구장' 건립 후보지 공모 결과를 발표하고, 대규모 돔구장(4만 석 이상·5만 명 이상 수용) 후보지로 ..."
+        },
+        {
+          "title": "모레노 감독이 한국 축구 팬들에게 전한 새해 인사... \"한 가족처럼 모두가 하나로 뭉쳐 나아가길\"",
+          "url": "https://www.starnewskorea.com/sports/2026/12/31/2026123111130840477",
+          "published": null,
+          "summary": "한국 축구대표팀을 이끄는 로베르트 모레노(49) 감독이 2027년 새해를 앞두고 한국 축구 팬들에게 인사를 전했다. 모레노 감독은 31일 대한축구협회를 통해 \"새해에는 여러분 모두가 가족과 사랑하는 사람들과 함께 기쁨이 가득한 한 해를 시작하시기를 바란다\"고 전했다. 이어 \"모두가 건강하고, 각자의 일에서도 좋은 성과를 거두며..."
+        },
+        {
+          "title": "'64세' 서정희, 영하 날씨에 수영복 차림으로..나이 잊은 동안 미모",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123111162099530",
+          "published": null,
+          "summary": "방송인 서정희가 한겨울 제주에서 야외 수영을 즐기는 근황을 공개했다. 서정희는 지난 30일 자신의 인스타그램을 통해 \"한겨울의 수영. 오래전 배워둔 자유를 다시 헤엄쳤다. 제주에서의 하룻밤. 한겨울에 수영했다. 바깥 공기는 영하의 날씨 수영장 물은 따뜻했다\"라는 글과 함께 여러 장의 사진을 공개했다. 공개된 사진에는 영하의 날씨에도 야..."
+        },
+        {
+          "title": "'김국진♥' 강수지, 건강 이상 고백 \"친구들과 건강 얘기만..슬프기도\"",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110583124064",
+          "published": null,
+          "summary": "가수 강수지가 그간 건강이 좋지 않았다고 털어놓으며 근황을 전했다. 30일 유튜브 채널 '강수지tv 살며사랑하며배우며'에는 '강수지의 늦은 답장 EP.01ㅣ늦더라도 꼭 답장할게요'라는 제목의 영상이 공개됐다. 공개된 영상 속 강수지는 \"저는 그동안 여러분들이 걱정하셨던 것처럼 건강이 좋지 않았다. 아프기도 했다\"고 운을 뗐다. 이어..."
+        },
+        {
+          "title": "\"착잡한 심정\" 프로축구연맹, 파주 라이선스 취소에 공식 사과... 선수단 보호 최우선, FA 자격 부여 추진",
+          "url": "https://www.starnewskorea.com/sports/2026/12/31/2026123109452433781",
+          "published": null,
+          "summary": "한국프로축구연맹이 파주 프런티어 FC의 K리그 라이선스 취소 사태와 관련해 공식 사과하고 피해를 본 선수들을 보호하기 위한 후속 조치에 나선다. 조연상 프로축구연맹 사무총장은 30일 공식 입장 발표를 통해 \"먼저 K리그를 아끼고 사랑해 주시는 팬분들과 파주시민 여러분, 그리고 이번 일로 깊은 상실감과 어려움을 겪고 계신 파주FC 선수단 여러분께 ..."
+        },
+        {
+          "title": "이상민, 전처 이혜영과 빚 채무 공방 후 첫 등장..'SBS 연예대상'서 끝내 울컥 [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110274644929",
+          "published": null,
+          "summary": "방송인 이상민이 전처 이혜영과 채무 대위 변제 공방 이후 첫 공식 석상에 나선 가운데 울컥하는 모습을 보였다. 이상민은 지난 30일 서울 마포구 상암동에 위치한 SBS 프리즘타워에서 열린 '2026 SBS 연예대상' 시상식에 지난해 대상 수상자로서 시상에 나섰다. 이날 시상을 위해 무대 오른 이상민은 \"본가에 인사하러 가는 느낌이었다. 가족 같..."
+        },
+        {
+          "title": "'최시훈과 이혼' 에일리, 한 달 가까이 '집콕'하더니..오늘(31일) 새해 카운트다운 무대 [종합]",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110054737377",
+          "published": null,
+          "summary": "가수 에일리(37·본명 이예진)가 배우 출신 사업가 최시훈(34)과 이혼 후 첫 새해를 무대 위에서 맞는다. 이혼 발표 이후 크리스마스 연휴를 공연으로 보낸 데 이어 한 해의 마지막 순간도 관객들과 함께한다. 31일 스타뉴스 취재 결과, 에일리는 이날 오후 8시 30분부터 내년 1월 1일 오전 0시 30분까지 삼척해수욕장 특설무대와 백사장 일원에서 진행되..."
+        },
+        {
+          "title": "\"12구단 시대 연다\" 윤영달 PBA 총재 신년사, '상금 증액+해외 투어에 AI 도입'까지... 2027년 프로당구 청사진 제시",
+          "url": "https://www.starnewskorea.com/sports/2026/12/31/2026123111013034374",
+          "published": null,
+          "summary": "프로당구협회(PBA) 윤영달 총재가 2027년 정미년(丁未年) 새해를 맞아 팀리그 확대와 정예 심판 육성, 인공지능(AI) 도입을 통해 프로당구의 도약을 이끌겠다는 청사진을 제시했다. 윤 총재는 30일 발표한 신년사를 통해 \"지난 한 해 PBA는 팬 여러분 곁으로 한 걸음 더 다가갔다\"며 \"2027년은 이러한 성장의 바탕 위에 ..."
+        },
+        {
+          "title": "제로베이스원, 새해부터 또 매진..서울 콘서트 3회 전석 '완판'",
+          "url": "https://www.starnewskorea.com/music/2026/12/31/2026123110520333045",
+          "published": null,
+          "summary": "그룹 제로베이스원(ZEROBASEONE, 성한빈, 김지웅, 석매튜, 김태래, 박건욱)의 월드투어 서울 공연이 전석 매진됐다. 제로베이스원은 2027년 2월 5일부터 7일까지 서울 고려대학교 화정체육관에서 '2027 제로베이스원 월드투어 [인투 더 브이](2027 ZEROBASEONE WORLD TOUR [INTO THE V])'의 포문을 열고 팬들을 만난..."
+        },
+        {
+          "title": "정태순 한국기원 이사장 신년사 \"80년 영광 넘어 새로운 100년 도약... AI 접목·전 세대 보급에 총력\"",
+          "url": "https://www.starnewskorea.com/sports/2026/12/31/2026123110520383147",
+          "published": null,
+          "summary": "정태순 한국기원 이사장이 2027년 정미년(丁未年) 새해를 맞아 한국 바둑의 새로운 100년을 향한 도약과 르네상스 시대를 열어가겠다는 포부를 밝혔다. 정 이사장은 31일 발표한 2027년 신년사를 통해 \"국내외 주요 무대에서 냉정한 집중력을 발휘해 한국 바둑의 위상을 드높여 준 프로기사들과 현장에서 묵묵히 바둑 보급에 힘써주신 모든 관계자 여러..."
+        },
+        {
+          "title": "지승현 \"친가·처가서 내 직업 금기어..'굿파트너' 난리 나도 연락 無\"[스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110503870930",
+          "published": null,
+          "summary": "배우 지승현이 오랜 무명 시절을 돌아보며 가족들의 반응을 전했다. 30일 유튜브 채널 '집나간 정선희'에는 '굿파트너2 국민 불륜남 김지상의 은밀한 일기장(?) 작가로 돌아온 지승현 배우!! (ft. 정선희와의 내향인 케미 폭발)'이라는 제목의 영상이 공개됐다. 이날 지승현은 \"제가 (배우 생활을) 20년 했다면 15년은 무명이었다. 무명 시..."
+        },
+        {
+          "title": "최우성, 'MBC 연기대상' 신인상 수상 \"설렘 주셔서 감사\"",
+          "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/31/2026123110431856353",
+          "published": null,
+          "summary": "배우 최우성이 '2026 MBC 연기대상'에서 남자 신인상 트로피를 들어올렸다. 최우성은 지난 30일 열린 '2026 MBC 연기대상'에서 MBC 금토드라마 '유부녀 킬러'로 남자 신인상을 수상했다. 최우성은 수상 무대에 올라 \"신인상의 설렘을 주셔서 감사드린다\"고 운을 뗀 뒤 상을 받기까지 도움을 받은 이들에게 감사 인사를 전했다. ..."
+        },
+        {
+          "title": "남사친은 상간 패소..박지윤 \"소중한 사람과 귀한 하루, 후회 없도록\"[스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110424565804",
+          "published": null,
+          "summary": "KBS 아나운서 출신 방송인 박지윤이 최동석과 파경 이후 법적 갈등을 이어가고 있는 가운데 자신의 근황을 전했다. 박지윤은 31일 자신의 모습이 담긴 사진들과 함께 \"지난 한해를 돌아보니 저는 애들과 최선을 다해 살아보려고 나름 열심히 살았더라고요. 와 정말 쥐어짜냈다고 해도 과언이 아니게요. 수많은 영상을 보면서 그와중에 내가 나를 조금 ..."
+        },
+        {
+          "title": "키스오브라이프, 2026년 열일 마무리..오늘 '카운트다운 쇼' 무대",
+          "url": "https://www.starnewskorea.com/music/2026/12/31/2026123110203534238",
+          "published": null,
+          "summary": "그룹 KISS OF LIFE(키스오브라이프)가 2026년 마지막 밤을 장식한다. 키스오브라이프는 오늘(31일) 오후 11시 서울 중구 명동스퀘어에서 열리는 '2027 카운트다운 쇼 LIGHT NOW' 무대에 오른다. 이들은 이날 특유의 자유로운 에너지와 퍼포먼스로 연말 분위기를 달굴 예정이다. 2026년 한 해 동안 키스오브라이프는 'Who is s..."
+        },
+        {
+          "title": "'子 멱살 잡고 절연' 이혜정 \"아들과 연락 안 해, 너무 불행..반가운 마음도 아냐\"",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110261058041",
+          "published": null,
+          "summary": "요리연구가 이혜정이 절연한 아들을 언급하며 화해하고 싶다는 마음을 드러냈다. 지난 30일 유튜브 채널 '빅마마 이혜정'에는 '2027년 대박일까? 쪽박일까? 빅마마 이혜정의 신년 사주 대공개!'라는 제목의 영상이 올라왔다. 이날 이혜정은 2027년을 앞두고 신년운세를 확인하러 갔다. 이혜정은 명리학자에게 \"제가 아들 하나, 딸 하나 있는데 ..."
+        },
+        {
+          "title": "'사라졌던 SSG 베테랑' 김광현-최정-노경은, 이 갈았다... 무려 '15박' 美 재활 캠프 차린다",
+          "url": "https://www.starnewskorea.com/sports/2026/12/31/2026123110002985267",
+          "published": null,
+          "summary": "SSG 랜더스의 투타 핵심 베테랑 3인방 김광현(38), 노경은(42), 최정(39)이 2027시즌 정상 복귀를 향해 일찌감치 구슬땀을 흘린다. SSG는 김광현, 노경은, 최정이 내년 1월 3일 출국해 18일까지 15박 16일간 미국 플로리다주 브레이든턴에 위치한 IMG 아카데미에서 집중 재활 훈련을 진행한다고 31일 밝혔다. 이번 재활캠프는 2026시..."
+        },
+        {
+          "title": "방탄소년단, 올해 월드투어 483만 동원..30개 도시 77회 '전석 매진'",
+          "url": "https://www.starnewskorea.com/music/2026/12/31/2026123110351610057",
+          "published": null,
+          "summary": "아이돌그룹 방탄소년단이 30개 도시 77회 공연 전석 매진이라는 대기록을 세웠다. 방탄소년단은 지난 26일, 27일, 29일 인도네시아 자카르타에서 'BTS WORLD TOUR 'ARIRANG''의 2026년 마지막 공연을 열었다. 투어는 올 4월 고양에서 시작해 아시아, 북미, 유럽, 남미를 아우르며 483만 2000 관객을 동원했다. 내년에는 호주..."
+        },
+        {
+          "title": "[공식] 플라이투더스카이, 창원 공연 '날먹' 논란에..\"사전 공지된 내용\" 해명",
+          "url": "https://www.starnewskorea.com/music/2026/12/31/2026123110002245523",
+          "published": null,
+          "summary": "듀오 플라이 투 더 스카이(환희, 브라이언)의 창원 콘서트에 대한 비판이 제기된 가운데, 공연 기획사가 해명에 나섰다. 30일 플라이 투 더 스카이 공식 사회관계망서비스(SNS)에는 이들의 창원 크리스마스 스페셜 콘서트 관련 공식 입장이 게재됐다. 공연 기획사 루트59는 \"창원 공연은 기존 전국투어와는 차별화된 스페셜 콘서트로, 크리스마스를 맞..."
+        },
+        {
+          "title": "70세 이혜정, 양쪽 눈 백내장 수술 고백 \"나이 들어가..침침해지면서 안 보여\"",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110072553534",
+          "published": null,
+          "summary": "요리연구가 이혜정(70) 백내장 수술을 받았다고 고백했다. 지난 30일 유튜브 채널 '빅마마 이혜정'에는 '2027년 대박일까? 쪽박일까? 빅마마 이혜정의 신년 사주 대공개!'라는 제목의 영상이 올라왔다. 이날 이혜정은 2026년 한 해를 되돌아보며 \"늘 그렇듯이 다사다난했다. 좋은 일도, 나쁜 일도 있었다\"고 말했다. 이혜정은 ..."
+        },
+        {
+          "title": "키스오브라이프, 명동에 뜬다..'2027 카운트다운 쇼' 출격",
+          "url": "https://www.starnewskorea.com/music/2026/12/31/2026123110024926848",
+          "published": null,
+          "summary": "걸그룹 키스오브라이프(KISS OF LIFE)가 2026년 마지막 밤을 장식한다. 키스오브라이프는 31일 오후 11시 서울 중구 명동 스퀘어에서 열리는 '2027 카운트다운 쇼 LIGHT NOW' 무대에 오른다. 2026년을 마무리하고 새해를 맞이하는 이번 행사에 올 한 해 눈부신 활약을 펼친 이들이 합류해 공연의 열기를 더한다. 이날 무대에서 키스오브..."
+        },
+        {
+          "title": "만화 찢고 나왔다..스키즈 리노, '궁' 박소희 작가와 솔로 앨범 협업",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110123783631",
+          "published": null,
+          "summary": "세계적인 그룹 스트레이 키즈(Stray Kids) 리노가 첫 솔로 앨범의 추가 티저 이미지를 공개해 눈길을 끈다. 리노는 지난 30일 오후 공식 SNS 채널에 2027년 1월 19일 발매하는 첫 스페셜 솔로 미니 앨범 'KNOW'(노)의 두 번째 티저 이미지를 게재했다. 공개된 이미지에는 쓸쓸하고 아련한 분위기의 리노의 모습이 담겼다. 순정만화 주인..."
+        },
+        {
+          "title": "투어스 영재의 에드시런 'Photograph'..감성 보컬 진가",
+          "url": "https://www.starnewskorea.com/music/2026/12/31/2026123109580670789",
+          "published": null,
+          "summary": "그룹 TWS(투어스) 멤버 영재가 커버 콘텐츠를 공개했다. TWS(신유, 도훈, 영재, 한진, 지훈, 경민)는 지난 30일 공식 유튜브 채널에 'TWS:TUDIO' 영재 편을 게재했다. 'TWS:TUDIO'는 멤버들의 음악 작업실을 콘셉트로 한 커버 콘텐츠다. 영재는 영국 팝스타 에드 시런(Ed Sheeran)의 'Photograph'를 불렀다. 멀리..."
+        },
+        {
+          "title": "출소 후 1년 반..돈스파이크, 마약 중독 회복 중 \"평생 쌓아온 것들 허망하게 잃어\" [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123109342629501",
+          "published": null,
+          "summary": "필로폰 투약 혐의로 징역 2년을 선고받고 복역한 요식 사업가 겸 작곡가 돈 스파이크가 경북 경주 감포에 터를 잡은 이유를 밝혔다. 연말을 맞아 지난날의 과오를 돌아보며 일상 회복에 힘쓰고 있는 근황도 전했다. 돈 스파이크는 31일 자신의 인스타그램을 통해 \"어느덧 올 한 해도 저물어 간다. 많은 분들이 왜 이 먼 감포까지 내려와 인적도 드문 바..."
+        },
+        {
+          "title": "[공식]베스티 경사 또 터졌다..유튜브 월간 시청자 2억 돌파",
+          "url": "https://www.starnewskorea.com/music/2026/12/31/2026123110011292339",
+          "published": null,
+          "summary": "걸그룹 베스티(BESTie, 혜연 유지 다혜 해령)가 유튜브 월간 시청자 2억명을 돌파했다. 지난 30일 유튜브뮤직에 따르면 베스티의 월간 시청자 수는 2억 명을 넘어섰다. 유튜브 월간 시청자는 최근 28일간 아티스트의 공식 콘텐츠를 비롯해 해당 아티스트의 음원을 활용한 쇼츠 등 각종 콘텐츠를 시청하거나 청취한 전 세계 순 이용자 수를 집계한 지표다..."
+        },
+        {
+          "title": "'NC서만 10년 160억' 박건우, \"창원이 이젠 제2의 고향, 계약 기간 내에 꼭 우승하겠다\"",
+          "url": "https://www.starnewskorea.com/sports/2026/12/31/2026123108504435816",
+          "published": null,
+          "summary": "NC 다이노스와 장기 동행을 약속한 베테랑 외야수 박건우(36)가 창원 팬들과 구단을 향해 진심 어린 감사 인사와 함께 '계약 기간 내 우승'이라는 굵직한 약속을 전했다. 박건우는 NC와 4년 총액 60억원 규모의 비FA 다년계약을 체결한 직후 자신의 소셜네트워크서비스(SNS)를 통해 벅찬 소감과 향후 각오를 밝혔다. 2009년 두산 베어스에서 프로 생..."
+        }
+      ]
+    },
+    "khan_music": {
+      "label": "스포츠경향 음악",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "한한령 풀린다더니···중국 3사 새해 명단, 아이들 우기·세븐틴 디에잇만 [가요판]",
+          "url": "https://sports.khan.co.kr/article/202612311114003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-31",
+          "summary": "우기, 방송 2곳 출연, 디에잇 마카오 공연소연, 같은 날 밤 국내 ‘가요대제전’ 출연문체부, 29일 한중 문화 교류 협의체 출범그룹 아이들 우기(왼쪽)와 세븐틴 디에잇. 큐브엔터테인먼트·플레디스 엔터테인먼트 제공중국 위성방송 3사의 새해맞이 특집 출연 명단에 그룹 아이들(i-dle)과 세븐틴은 중국인 멤버 한 명씩만 이름을 올렸다.31일 오전 저장·둥팡····"
+        },
+        {
+          "title": "2026도 송가인이어라!",
+          "url": "https://sports.khan.co.kr/article/202612311031003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-31",
+          "summary": "제이지스타트로트 넘어 예능·광고·유튜브까지 접수 ‘무한 스펙트럼’가수 송가인이 2026년에도 음악, 예능, 광고 등 다양한 분야를 넘나드는 도전과 쉼 없는 활약으로 ‘트롯 여제’의 존재감을 빛냈다.송가인은 독보적인 가창력과 탄탄한 팬덤을 바탕으로 꾸준히 사랑받아 온 가운데, 2026년 음악적 변신부터 브랜드 모델 활동, 예능 프로그램 출연, 유튜브 콘텐츠까···"
+        },
+        {
+          "title": "학대받은 동물 살린다···플레이브, 5000만원 기부",
+          "url": "https://sports.khan.co.kr/article/202612311022003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-31",
+          "summary": "올해 마지막 날 동물 보호 단체에 기부금학대·방치 현장서 구한 동물 치료에 사용플레이브의 기부금은 학대·방치 현장에서 구조된 동물의 치료와 돌봄에 쓰인다. 동물자유연대 제공가상 아이돌 그룹 플레이브(PLAVE)가 학대받거나 방치됐다가 구조된 동물을 위해 5000만원을 내놨다.동물자유연대는 31일 플레이브에게서 동물 보호 기부금을 받았다고 밝혔다. 기부금은 ···"
+        },
+        {
+          "title": "엔하이픈, ‘THE SIN’ 시리즈 통했다!···외신 ‘2026년 최고의 K-팝’ 선정",
+          "url": "https://sports.khan.co.kr/article/202612311008003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-31",
+          "summary": "빌리프랩(하이브)아이돌그룹 엔하이픈(ENHYPEN)이 올해 발매한 ‘THE SIN’ 시리즈로 해외 유수 매체의 주목을 받으며 글로벌 음악 시장에서 존재감을 드러냈다.미국 빌보드는 ‘2026년 최고의 K-팝 앨범 25선: 스태프 선정’(The 25 Best K-Pop Albums of 2026: Staff Picks) 중 하나로 엔하이픈의 미니 8집 ‘THE···"
+        },
+        {
+          "title": "일본서 주름잡은 코르티스",
+          "url": "https://sports.khan.co.kr/article/202612310958003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-31",
+          "summary": "빅히트 뮤직(하이브)아이돌그룹 코르티스(CORTIS)가 일본에서 개성 있는 연말 무대를 잇달아 선보이며 상승세를 다시 한번 입증했다.코르티스(마틴, 제임스, 주훈, 성현, 건호)는 30일 일본 TBS의 ‘제68회 빛난다! 일본 레코드 대상’에 처음 출연했다. 이들은 특별국제음악상 수상자로 참석해 생방송에서 미니 2집 타이틀곡 ‘REDRED’ 공연을 선보였다···"
+        },
+        {
+          "title": "윤도현·체리필터·김기태 등 총출동···‘2026 마포 윈터 에디션(Mapo Winter Edition)’ 성료",
+          "url": "https://sports.khan.co.kr/article/202612310955003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-31",
+          "summary": "롤링홀롤링홀과 마포문화재단이 공동 주최한 연말 공연 시리즈 ‘2026 마포 윈터 에디션(Mapo Winter Edition)’이 12월 한 달간 이어진 공연을 성황리에 마무리했다.‘2026 마포 윈터 에디션’은 다양한 장르의 아티스트와 함께 연말을 풍성하게 채우기 위해 마련된 시리즈 공연으로 김기태, 윤도현, AxMxP, 김종현, 김동하, 체리필터 등 다채···"
+        },
+        {
+          "title": "‘뮤직뱅크 글로벌 페스티벌’ 아이브, 日 국립경기장 가득 채운 떼창···완전체 퍼포먼스→장원영 MC·리즈 스페셜 무대까지",
+          "url": "https://sports.khan.co.kr/article/202612310933003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-31",
+          "summary": "KBS 2 ‘2026 뮤직뱅크 글로벌 페스티벌 인 재팬’ 방송화면걸그룹 아이브(IVE: 안유진·가을·레이·장원영·리즈·이서)가 무대 안팎을 넘나드는 활약으로 연말 음악 축제에서 존재감을 빛냈다.아이브는 지난 30일 KBS 2TV를 통해 방송된 ‘2026 뮤직뱅크 글로벌 페스티벌 인 재팬’에서 ‘BANG BANG(뱅뱅)’과 ‘악성코드 (Stuck In You···"
+        },
+        {
+          "title": "누에라, 토스트 가게로 완성한 이색 콘셉트···‘TOAST’ 앨범 프리뷰 공개",
+          "url": "https://sports.khan.co.kr/article/202612310846003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "누아엔터테인먼트 제공아이돌그룹 누에라(NouerA)가 새 앨범의 다채로운 매력을 예고했다.누에라는 지난 30일 공식 SNS에 새 미니 앨범 ‘TOAST’(토스트)의 앨범 프리뷰 영상을 공개해 신보에 대한 궁금증을 증폭시켰다.‘TOAST’ 앨범 프리뷰 영상은 토스트 가게를 배경으로 레트로한 감성을 살린 감각적인 디자인이 눈길을 끌었다. 계산대, 주방 공간, ···"
+        },
+        {
+          "title": "멀라이언까지 빨갛게···방탄소년단, 싱가포르 한 달 물들였다",
+          "url": "https://sports.khan.co.kr/article/202612310802003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "멀라이언 등 싱가포르 명소 15곳에 붉은빛공항 폭포 조명쇼, 3분간 방탄소년단 노래2층 버스, 교통카드, 공유자전거까지 협업공연 네 차례 열고 불꽃놀이 새해 2일까지싱가포르 주얼 창이의 실내 폭포에 방탄소년단의 영문 이름이 비치고 있다. 하이브 제공그룹 방탄소년단이 싱가포르를 붉게 물들였다.하이브는 싱가포르 관광청과 함께 연 ‘더 시티 아리랑 싱가포르’(B···"
+        },
+        {
+          "title": "‘러브 다이브’ 혼자 아니었다···아이브 ‘애프터 라이크’도 5억회",
+          "url": "https://sports.khan.co.kr/article/202612310758003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "‘러브 다이브’ 이어 두 번째로 5억회 달성올해 낸 ‘뱅뱅’까지 억대 노래 모두 열 곡영국, 미국 연말 결산에 ‘뱅뱅’ 이름 올려내년 1월 서울, 7월 도쿄 국립경기장 공연‘애프터 라이크’로 스포티파이 재생 5억회를 넘긴 그룹 아이브. 스타쉽엔터테인먼트 제공그룹 아이브(IVE)가 4년 전 노래로 스포티파이 재생 5억회를 넘겼다.소속사 스타쉽엔터테인먼트는 3···"
+        },
+        {
+          "title": "‘한터뮤직어워즈’ 임영웅, 국내 인기상 독주…BTS·스키즈 본상 접전",
+          "url": "https://sports.khan.co.kr/article/202612310749003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "한터글로벌 제공1차 투표 결과…신인상은 양강구도방탄소년단이 ‘34주년 한터뮤직어워즈 2026(이하 HMA 2026)’ 1차 투표에서 본상과 글로벌 인기상 1위를 기록했다. 국내 인기상은 임영웅이 선두에 올랐고, 신인상에서는 알파드라이브원과 롱샷이 나란히 30%대 득표율로 양강 구도를 이뤘다.지난 18일 시작한 ‘HMA 2026’ 전 부문 1차 투표는 30일···"
+        },
+        {
+          "title": "란, 신곡 ‘언젠가 우리 다시 만나면’ 발매",
+          "url": "https://sports.khan.co.kr/article/202612301923003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "요구르트 스튜디오가수 란(RAN)이 서툴렀던 지난날의 사랑을 되돌아보며 가슴 시린 그리움을 노래한다.란은 30일 정오 각종 온라인 음원사이트를 통해 새 디지털 싱글 ‘언젠가 우리 다시 만나면’을 발매했다.‘언젠가 우리 다시 만나면’은 상처받는 것이 두려워 스스로 밀어냈던 사랑을 뒤늦게 후회하는 마음을 담은 정통 발라드다. 다시 만날 수 있다면 결코 놓치고 ···"
+        },
+        {
+          "title": "김재중, 내년 1월 23·24일 단독 콘서트 제이파티 ‘RE:AL’ 개최",
+          "url": "https://sports.khan.co.kr/article/202612301842003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "인코드엔터테인먼트김재중이 새해 생일을 맞아 팬들과 함께한다.김재중은 오는 1월 23일과 24일 ‘2027 KIM JAE JOONG J-Party Asia Tour Concert “RE:AL” in Seoul’(제이-파티 아시아 투어 “리얼”)로 팬들을 만난다.앞서 과거의 김재중과 지금의 김재중이 공존하는 포스터가 많은 화제를 모은 가운데, 29일(오늘) 공···"
+        },
+        {
+          "title": "피프티피프티, 44인조 오케스트라와 청아한 보컬의 하모니! ‘연말 분위기 제대로’",
+          "url": "https://sports.khan.co.kr/article/202612301801003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "어트랙트걸그룹 피프티피프티(FIFTY FIFTY)가 특별한 연말 선물을 전했다.피프티피프티는 지난 29일 ‘Genie Magic’을 오케스트라 버전으로 새롭게 선보이며 원곡과는 또 다른 매력을 전했다.앞서 공개되었던 ‘FIFTY FIFTY 2026 Christmas Medley(피프티피프티 2026 크리스마스 메들리)’가 큰 호응을 얻은 것에 힘입어 메들리···"
+        },
+        {
+          "title": "‘라포엠 심포니’ 새해 웅장한 울림",
+          "url": "https://sports.khan.co.kr/article/202612301746003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "라포엠. 드라마하우스스튜디오내년 1월 2-3일 세종문화회관 대극장 콘서트크로스오버 그룹 라포엠(LA POEM)이 오케스트라와 함께 새해 무대에 오른다.라포엠은 내년 1월 2일과 3일 서울 세종문화회관 대극장에서 단독 콘서트 ‘라포엠 심포니(LA POEM SYMPHONY)’를 개최한다.2022년 시작된 ‘라포엠 심포니’는 그룹의 음악적 정체성을 집약한 대표 ···"
+        },
+        {
+          "title": "아이브, 억!억!",
+          "url": "https://sports.khan.co.kr/article/202612301706003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "아이브. 스타쉽엔터테인먼트스포티파이 재생 수 ‘애프터 라이크’ 5억 ‘뱅뱅’ 1억 돌파그룹 아이브(IVE)가 대표곡 ‘애프터 라이크’(After LIKE)로 스포티파이 누적 스트리밍 5억 회를 돌파했다. 올해 발표한 신곡 ‘뱅뱅’(BANG BANG)도 1억 회를 넘어서며 글로벌 음원 시장에서 꾸준한 인기를 이어가고 있다.소속사 스타쉽엔터테인먼트에 따르면 아···"
+        },
+        {
+          "title": "[전문] KARD, 결별 수순",
+          "url": "https://sports.khan.co.kr/article/202612301542003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "혼성그룹 KARD. 사진 DSP미디어DSP미디어와 10년 동행 마침표그룹 KARD(비엠·제이셉·전소민·전지우)가 DSP미디어와 10여 년간 이어온 동행을 마무리한다.DSP미디어는 30일 공식 입장을 통해 KARD 멤버들과 전속계약을 종료하기로 했다고 밝혔다.DSP미디어는 “지난 10여 년간 이어온 동행을 마무리하기로 했다”며 “당사와 함께 KARD만의 음악···"
+        },
+        {
+          "title": "아홉 차웅기 ‘친한친구’ 출격…라디오 예능감 뿜뿜",
+          "url": "https://sports.khan.co.kr/article/202612301433003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "F&F엔터테인먼트그룹 아홉(AHOF) 차웅기가 라디오에 출연해 청취자들과 만난다.차웅기는 30일 오후 10시 방송되는 MBC FM4U ‘제로베이스원의 친한친구’에 게스트로 출연한다.앞서 차웅기는 ‘친한친구 방송반’의 스페셜 DJ로 참여해 재치 있는 입담과 안정적인 진행 능력을 선보였다. 이번에는 게스트로 출연해 DJ 김태래, 게스트 손동표와 이야기를 나눈다···"
+        },
+        {
+          "title": "더보이즈 에릭, 포수였나…야구 콘셉트 포토 공개",
+          "url": "https://sports.khan.co.kr/article/202612301430003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "그리드엔터테인먼트 제공그룹 더보이즈(THE BOYZ) 에릭이 첫 솔로 앨범에서 야구 선수 경험을 음악적 콘셉트로 내세웠다.에릭은 30일 0시 공식 사회관계망서비스(SNS)를 통해 첫 번째 미니앨범 ‘디 에너지 파트 원’(THE ENERGY PART.1)의 첫 번째 콘셉트 포토를 공개했다.공개된 사진에는 학창 시절 미국에서 야구 선수로 활동했던 에릭의 과거 ···"
+        },
+        {
+          "title": "MC몽 믿다 정산금 떼이고 보증 섰는데···첸백시, 엑소도 잃었다 [가요판]",
+          "url": "https://sports.khan.co.kr/article/202612301427003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "내년 1월 8일부터 엑소 멤버에서 모두 제외법원 “신뢰 관계가 깨졌다”, 전속계약 정지세 사람, 회사 투자금에 ‘연대보증’까지 서MC몽, 배후설 부인하고 정산 책임도 반박해내년 1월 8일부터 그룹 엑소에서 빠지는 첸백시(첸·백현·시우민). INB100 제공정산금을 받지 못해 회사와 다퉈 온 그룹 엑소(EXO)의 유닛 첸백시(첸·백현·시우민)가 엑소에서도 빠···"
+        },
+        {
+          "title": "따따블(DDB), ‘케이팝업 차트쇼’서 입증한 무대 장악력! 스페셜 MC까지 완벽 소화",
+          "url": "https://sports.khan.co.kr/article/202612301426003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "ENA ‘케이팝업 차트쇼’그룹 따따블(DDB)이 무대와 진행을 모두 아우르는 올라운더 매력을 뽐냈다.뉴텍뮤직 소속 따따블(김은결, 박민호, 고동재)은 지난 29일 오후 방송된 ENA ‘케이팝업 차트쇼’에 출연해 신곡 ‘UNSUNG HERO(Feat. 유세윤)’ 무대를 선보이며 강렬한 존재감을 각인시켰다.블랙 제복에 전술 조끼를 매치하고 ‘DDB’ 로고와 태···"
+        },
+        {
+          "title": "뉴진스 해린·혜인 둘인데···어도어, 내년 111억 ‘장전’ [가요판]",
+          "url": "https://sports.khan.co.kr/article/202612301359003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "내년 하이브와 거래할 예상 금액, 111억원다섯 멤버 활동 때는 실제 거래 약 93억원음반·음원 항목이 82억, 나머지 업무 지원해린·혜인 2인조로 새 앨범을 준비하는 그룹 뉴진스. 출처 확인 필요그룹 뉴진스(NewJeans) 해린과 혜인이 둘이서 새 앨범을 내는 내년, 소속사 어도어가 모회사 하이브와 111억원 규모의 거래를 계획했다.어도어는 내년 2~4···"
+        },
+        {
+          "title": "베스티 ‘연애의 조건’ 대만 1위 영상, 공식 유통사 아니었다 [가요판]",
+          "url": "https://sports.khan.co.kr/article/202612301344003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "공개된 지 이틀 만에 조회수 146만회 돌파설명란 ‘카카오’ 아닌 해외 업체 ‘루무라’‘핫 베이비’ 7곡 전부 같은 업체 이름으로카카오에 ‘차단’ 요청, 민·형사 대응 예고‘연애의 조건’ 음원의 해외 무단 유통 정황을 확인하고 법적 대응을 예고한 그룹 베스티. 베스티 제공그룹 베스티(BESTie)의 ‘연애의 조건’ 음원 영상이 유튜브 급상승 차트에서 대만 ···"
+        },
+        {
+          "title": "‘롱런 교과서’ 방탄소년단(BTS), 데뷔 13주년에도 현재진행형 전성기",
+          "url": "https://sports.khan.co.kr/article/202612301141003/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "빅히트 뮤직(하이브)세대교체와 트렌드 변화가 빠른 음악 시장에서 장기간 흥행을 이어가는 것은 쉽지 않은 일이다. 그러나 올해 데뷔 13주년을 맞은 방탄소년단(BTS)은 새로운 음악으로 또 한 번 세계 정상에 올랐다. 3년 9개월 만에 발표한 완전체 신보로 거둔 성과라는 점에서 의미가 크다.지난 3월 발매된 방탄소년단의 정규 5집 ‘아리랑’(ARIRANG)과···"
+        },
+        {
+          "title": "UDTT:L, ‘겨울이야기’ 첫 무대 공개",
+          "url": "https://sports.khan.co.kr/article/202612301122013/?utm_source=khan_rss&utm_medium=rss&utm_campaign=entertainment_music",
+          "published": "2026-12-30",
+          "summary": "UDTT:L. ENA걸그룹 우당탕탕 소녀단(UDTT)의 첫 유닛 UDTT:L(권예진·구한나·한채희)이 레트로 감성을 앞세워 컴백 무대를 선보였다.UDTT:L은 29일 방송된 ENA ‘K팝업 차트쇼’에 출연해 스페셜 싱글 타이틀곡 ‘겨울이야기’ 무대를 처음 공개했다. 음원 발매 당일 방송 무대에 올라 신곡 활동의 시작을 알렸다.세 멤버는 이날 흰색 의상에 방···"
+        }
+      ]
+    },
+    "isplus": {
+      "label": "일간스포츠",
+      "track": "T1",
+      "count": 25,
+      "items": [
+        {
+          "title": "'금·은·은·은·금' 최다 메달에 세계신기록까지, 김윤지가 열고 장민호가 빛낸 2026년 [장애인스포츠 결산]",
+          "url": "https://isplus.com/article/view/isp202612310046",
+          "published": "2026-12-31",
+          "summary": "한국 장애인스포츠가 2026년 새로운 역사를 썼다. 동계 패럴림픽에선 한국 스포츠 사상 최초로 단일 대회에서 메달 5개를 수확한 신예가 등장했고, 아시안패러게임에선 세계를 놀라게 한 한국인 스프린터가 탄생했다. 휠체어럭비는 세계 최강 일본을 꺾는 이변을 연출했고, 탁구는 중국을 제치고 세계 정상에 올랐다. 눈부신 성과 뒤엔 열악한 훈련 환경이라는 해묵은 과제도 남았다. 2026년 한국 장애인스포츠의 주요 이슈들을 돌아봤다.▶혼자서 메달 5개&hellip;한국 스포츠 역사 새로 쓴 '철인 소녀' 김윤지올해 한국 장애인스포츠 최고의 스타는 단연 김윤지(19&middot;BDH파라스)였다. 생애 첫 패럴림픽에서 무려 5개의 메달을 목에 걸며 한국 스포츠의 역사를 다시 썼다.김윤지는 지난 3월 열린 2026 밀라노"
+        },
+        {
+          "title": "방탄소년단, 올해만 483만 관객 홀렸다…월드투어 77회 전석 매진",
+          "url": "https://isplus.com/article/view/isp202612310044",
+          "published": "2026-12-31",
+          "summary": "그룹 방탄소년단이 올해 월드투어로만 483만 명이 넘는 관객을 동원했다.31일 소속사 빅히트 뮤직에 따르면 방탄소년단은 지난 26, 27, 29일 인도네시아 자카르타에서 &lsquo;방탄소년단 월드투어 &lsquo;아리랑&rsquo;&rsquo;의 2026년 마지막 공연을 펼쳤다. 지난 4월 경기도 고양에서 막을 올린 이번 투어는 아시아, 북미, 유럽, 남미를 아우르며 젖ㄴ 세계 30개 도시에서 총 77회 공연을 전석 매진시켰다. 누적관객수는 483만 2000명에 달한다. 내년까지 예정된 일정을 포함하면 총 35개 도시에서 97회 공연을 연다. 방탄소년단은 이달 태국 방콕을 시작으로 말레이시아 쿠알라룸푸르, 싱가포르, 인도네시아 자카르타를 차례로 방문했다. 쿠알라룸푸르에서는 회당 약 9만 2000명의 관객을"
+        },
+        {
+          "title": "‘4개 국어 능통’ 솔미·‘발리우드 배우’ 제일리, 맵지로 뭉쳤다…1월 1일 출격",
+          "url": "https://isplus.com/article/view/isp202612310042",
+          "published": "2026-12-31",
+          "summary": "그룹 맵시의 솔미와 제일리가 첫 유닛 맵지를 결성하고, 2027년 새해 첫날 가요계에 출사표를 던진다. 31일 소속사 GBK엔터테인먼트에 따르면 맵지는 오는 1월 1일 0시 첫 번째 싱글 1집 &lsquo;위 고&rsquo;를 발매하고 동명의 타이틀곡 뮤직비디오를 동시 공개한다. 튀니지 출신 솔미와 인도 출신 제일리로 구성된 맵지는 맵시가 지난해 12월 데뷔 후 약 1년여 만에 처음으로 선보이는 유닛이다. 유닛명 맵지는 &lsquo;GenZ&rsquo;처럼 새로운 세대를 상징하는 이미지와 맵시의 다음 에피소드라는 의미를 담고 있다. 튀니지 출신 솔미는 맵시의 리더이자 보컬로, 아랍어와 프랑스어, 영어, 한국어까지 무려4개 국어를 구사한다. 인도 출신 제일리는 맵시에서 댄서이자 래퍼로, 2021년 15세의 나"
+        },
+        {
+          "title": "‘네이마르 동료’ 산투스 GK 끝내 숨진 채 발견…어머니·생후 11개월 아들도 참변",
+          "url": "https://isplus.com/article/view/isp202612310036",
+          "published": "2026-12-31",
+          "summary": "브라질 축구계가 연말 비극에 깊은 슬픔에 잠겼다. 네이마르의 팀 동료인 산투스 골키퍼 디오제네스 비니시우스 다 시우바가 가족과 휴가를 보내던 중 보트 사고로 세상을 떠났다. 향년 25세.브라질 매체 글로부 에스포르치(GE)는 30일(현지시간) 브라질 리우데자네이루주 유명 휴양지 부지오스에서 보트 사고로 실종됐던 디오제네스가 숨진 채 발견됐다고 보도했다.디오제네스는 지난 29일 가족, 지인들과 함께 보트 두 척을 빌려 해상 관광에 나섰다. 그러나 오수스 해변 인근에서 이들이 탑승한 보트가 거센 파도와 바람에 중심을 잃고 기울면서 탑승객들이 바다로 내던져졌다.사고 직후 현지 소방 당국은 잠수부와 드론, 수상 오토바이 등을 동원해 밤샘 수색 작업을 벌였으나 디오제네스는 사고 이튿날 오전 숨진 채 발견됐다. 이번 "
+        },
+        {
+          "title": "플라이 투 더 스카이, 콘서트서 7곡뿐?…“차별화된 스페셜 콘서트” [공식]",
+          "url": "https://isplus.com/article/view/isp202612310041",
+          "published": "2026-12-31",
+          "summary": "듀오 플라이 투 더 스카이 창원 콘서트 호불호에 대해 공연 기획사가 입장을 밝혔다.공연 기획사 루트59는 30일 공식 입장을 통해 &ldquo;이번 창원 공연은 기존 전국투어와는 차별화된 스페셜 콘서트&rdquo;라며 &ldquo;크리스마스를 맞아 라이브 무대뿐만 아니라 다양한 코너 이벤트와 관객 참여형 이벤트 등 다채로운 프로그램으로 구성하여 미리 사전에 공지 후에 진행했다&rdquo;고 밝혔다.이어 &ldquo;해당 공연은 사전에 안내된 기획 방향과 콘셉트에 따라 진행되었으며, 공연의 구성과 세부 프로그램 역시 이에 맞춰 준비 됐음을 알려드린다&rdquo;고 덧붙였다.앞서 지난 24~25일 KBS 창원홀에서 열린 &lsquo;2026 플라이 투 더 스카이 스페셜 콘서트 &ndash; 창원&rsquo;을 "
+        },
+        {
+          "title": "홍진경, 주식 수익률 –97% 보도에 씁쓸…“내가 망하는 걸 보고 싶었나”",
+          "url": "https://isplus.com/article/view/isp202612310039",
+          "published": "2026-12-31",
+          "summary": "방송인 홍진경이 주식 수익률 마이너스 97% 보도가 쏟아진 데 대해 솔직한 심경을 밝혔다.30일 유튜브 채널 &lsquo;비보티비&rsquo;에는 &lsquo;600회 특집 홍진경 초대보장. 기자로 변신한 송은이&김숙! 근데 손가락에 그건 뭐죠!?&rsquo;라는 제목의 영상이 게재됐다. 이날 영상에는 홍진경이 게스트로 출연해 이야기를 나눴다.이날 홍진경은 &ldquo;주식 이야기를 잠깐 하자면 제가 이혼했을 때 이혼 기사만큼이나 많이 났다&rdquo;며 &ldquo;9000원짜리가 750원이 됐다. 망한 주식의 아이콘처럼 됐다&rdquo;고 털어놨다.그는 &ldquo;내가 잘되는 것보다 안되고 망하고, 엎어지고, 넘어지는 것을 보고 싶으셨나. 뉴스에까지 나오고, 온 세상이 마이너스 97%를 가지고 떠드는데"
+        },
+        {
+          "title": "바른수면연구소, ‘바른수면리포트 2026’ 발간… 매트리스 구매 상담객 4명 중 3명 “허리나 목·어깨 통증”",
+          "url": "https://isplus.com/article/view/isp202612310038",
+          "published": "2026-12-31",
+          "summary": "-통증 있는 응답자 63%가 결혼&middot;이사를 구매 이유로 꼽아&hellip; 건강 문제는 8%에 그쳐-경도 문항 응답자 47%는 사용 중인 매트리스와 다른 경도 원해 수면 컨설팅 전문기관 바른수면연구소(소장 서진원)가 매트리스 구매 상담객의 설문 응답을 분석한 &lsquo;바른수면리포트 2026&rsquo;을 처음 발간했다고 31일 밝혔다.바른수면연구소는 2026년 6월부터 12월까지 전국 베스트슬립 매장 50여 곳에서 받은 상담 설문을 개인을 식별할 수 없는 형태로 집계해 △통증 여부 △구매 목적 △매트리스 경도를 분석했다. 리포트에는 설문과 별도로 진행한 소규모 체압 측정 결과도 담았다.조사 결과, 통증 관련 문항에 응답한 상담객의 75%가 허리나 목&middot;어깨에 통증이 있다고 답했다. "
+        },
+        {
+          "title": "[공식발표] '롯데 초대박?' 부산 북항돔, 5만명 이상 초대형 돔구장 후보지 낙점",
+          "url": "https://isplus.com/article/view/isp202612310035",
+          "published": "2026-12-31",
+          "summary": "프로야구 롯데 자이언츠의 안방에도 큰 변화가 찾아올까. 부산 북항이 정부가 추진하는 대규모 돔구장 건립 후보지로 선정되면서 롯데의 홈구장 이전 가능성에도 관심이 쏠린다.문화체육관광부(문체부)는 31일 스포츠&middot;공연 복합형 돔구장 건립 후보지 공모 결과를 발표했다. 4만석 이상, 5만명 이상을 수용할 수 있는 대규모 돔구장 건립 후보지로 부산 동구 초량동 북항 재개발 1단계 사업지 일원이 선정됐다. 2만석 이상 4만석 미만의 중규모 돔구장 후보지로는 인천 문학경기장 일원이 낙점됐다.경기 광명시, 충남 아산시와 경쟁한 부산은 호텔과 상업시설, 오페라하우스 등이 들어서는 북항 재개발사업과 연계해 국제적인 문화관광 명소로 성장할 수 있다는 점에서 높은 평가를 받았다. KTX 부산역과 부산항국제여객터미널에"
+        },
+        {
+          "title": "이승우 2년 연속 K리그 국내 연봉킹, 체 연봉 1위는? '대구의 왕' 세징야",
+          "url": "https://isplus.com/article/view/isp202612310033",
+          "published": "2026-12-31",
+          "summary": "프로축구 전북 현대 이승우가 2년 연속 K리그 국내 선수 연봉킹에 올랐다. 하지만 외국인 선수를 포함한 전체 연봉 1위는 올 시즌 2부리그에서 뛴 세징야(대구FC)가 차지했다.한국프로축구연맹이 31일 발표한 2026시즌 K리그 구단별 연봉 현황에 따르면, 이승우는 올해 17억6000만원을 수령해 지난해에 이어 2년 연속 국내 선수 중 가장 많은 연봉을 받았다.이동경이 15억5000만원으로 이승우의 뒤를 이었고, 조현우(14억5000만원&middot;이상 울산 HD)와 주민규(대전하나시티즌&middot;12억6000만원), 송범근(전북&middot;12억1000만원)이 차례로 3~5위에 올랐다.국내외 선수를 통틀어 가장 많은 연봉을 받은 선수는 K리그2에서 나왔다. 대구의 간판 공격수 세징야가 20억5000만"
+        },
+        {
+          "title": "잘나가던 리센느, 해외 시상식 앞두고 돌발 상황…원이에게 무슨 일? (‘전참시’)",
+          "url": "https://isplus.com/article/view/isp202612310032",
+          "published": "2026-12-31",
+          "summary": "그룹 리센느가 &lsquo;전지적 참견 시점&rsquo;에 재출연한다. 내달 2일 오후 11시 10분 방송되는 MBC 예능 프로그램 &lsquo;전지적 참견 시점&rsquo;(이하 &lsquo;전참시&rsquo;) 431회에서는 리센느의 연말이 공개된다.지난 29일 열린 &lsquo;2026 MBC 방송연예대상&rsquo;에서 &lsquo;전참시&rsquo;는 올해의 예능인상(전현무), 프로듀서 MC상(송은이), 인기상(곽범), 여자 신인상(리센느), 베스트커플상(원이&middot;이선민&middot;유영우)까지 5관왕을 차지했다. 특히 &lsquo;전참시&rsquo;를 통해 예능 샛별로 떠오른 리센느는 멤버 미나미가 &lsquo;MBC 방송연예대상&rsquo; 최초의 외국인 MC로 활약한 데 이어, 신인상"
+        },
+        {
+          "title": "“사실 병우가 제일 고맙죠” 화려했던 삼성의 2026년, 잊지 말아야 할 이름 [IS 스타]",
+          "url": "https://isplus.com/article/view/isp202612310031",
+          "published": "2026-12-31",
+          "summary": "\"사실 (전)병우가 제일 고맙죠.\"삼성 라이온즈가 12년 만에 한국시리즈(KS) 우승을 차지한 올해, 내야수들의 활약을 돌아보던 손주인 삼성 수비코치가 유독 고마워한 선수가 있었다. 올겨울 자유계약선수(FA) 자격을 얻어 삼성에 잔류한 베테랑 내야수 전병우(34)다.삼성의 2026년 겨울은 유독 시끌벅적했다. 팀을 우승으로 이끈 투&middot;타의 핵심 원태인과 구자욱(SSG 랜더스)이 동시에 FA 시장에 나왔다. 구자욱을 떠나보낸 아쉬움과 원태인을 붙잡은 기쁨이 교차한 가운데, 또 한 명의 내부 FA 전병우도 삼성과의 동행을 이어가기로 했다. 삼성은 지난 8일 전병우와 계약기간 4년, 계약금 6억원, 연봉 1억5000만원, 인센티브 총액 2억원 등 최대 14억원에 FA 계약을 체결했다.두 프랜차이즈 스타"
+        },
+        {
+          "title": "모디세이, 시즌송 ‘겨울이라는 이름으로’ 발매…헝위 “더 좋은 음악 들려드릴 것”",
+          "url": "https://isplus.com/article/view/isp202612310030",
+          "published": "2026-12-31",
+          "summary": "그룹 모디세이가 시즌송으로 연말을 장식한다.모디세이는 지난 30일 오후 6시 각종 온라인 음원사이트를 통해 스페셜 디지털 싱글 &lsquo;겨울이라는 이름으로&rsquo;를 발매했다. &lsquo;겨울이라는 이름으로&rsquo;는 모디세이가 데뷔 후 처음 맞는 겨울을 팬들과 더욱 특별하게 기억하고자 만든 시즌송이다. 지난 4월 데뷔 후 수많은 무대와 새로운 도전의 순간마다 든든한 버팀목이 되어준 팬들에게 고마움을 전하고, 앞으로 함께할 시간에 대한 소망을 음악으로 담아냈다.직접 작사, 작곡에 참여한 헝위는 &ldquo;이렇게 꾸준히 곡을 발매할 수 있는 기회들이 앞으로 제가 더 열심히 달려갈 수 있는 원동력이 된다&rdquo;며 &ldquo;음악적으로도 더욱 성장하고 싶고, 앞으로 더 좋은 음악을 들려드리고"
+        },
+        {
+          "title": "예원예술대 류창수 교수, 만화·게임·영상 융합교육으로 K-콘텐츠 인재 양성… ‘2026 혁신한국인 파워코리아 대상’ 수상",
+          "url": "https://isplus.com/article/view/isp202612300055",
+          "published": "2026-12-31",
+          "summary": "예원예술대학교 만화게임영상학과 류창수 교수가 디지털 테크놀로지 시대가 요구하는 K-콘텐츠 인재 양성에 기여한 공로로 &lsquo;2026 연말 일간스포츠 선정 혁신한국인 파워코리아 대상&rsquo;(올해를 빛낸 인물 대상, 학술-만화게임영상학 부문)을 수상했다.최근 젊은 층을 중심으로 모바일 플랫폼 기반의 만화&middot;게임&middot;영상 소비 트렌드가 확대되면서 관련 산업의 패러다임이 빠르게 변화하고 있다. 이러한 흐름 속에서 게임 프로그래밍 전문가인 류 교수는 국내 4년제 대학 중 유일하게 만화학을 만화&middot;게임&middot;영상 세 가지 트랙으로 확장한 융&middot;복합형 커리큘럼을 구축하고 차별화된 교육을 이어오고 있다.만화게임영상학과에서는 콘텐츠가 유기적으로 연결되는 산업 경향에"
+        },
+        {
+          "title": "정승환, 데뷔 10주년에 겹경사…‘2026 SBS 연예대상’ 우수상 “과분해”",
+          "url": "https://isplus.com/article/view/isp202612310029",
+          "published": "2026-12-31",
+          "summary": "가수 정승환이 뜻깊은 연말을 장식했다.정승환은 지난 30일 서울 상암 SBS 프리즘타워에서 개최된 &lsquo;2026 SBS 연예대상&rsquo;에 참석해 &lsquo;쇼 버라이어티 우수상&rsquo;을 수상했다.정승환은 SBS 음악 오디션 프로그램 &lsquo;우리들의 발라드 2&rsquo;에서 심사 위원으로 활약했다. 오디션 프로그램 출신 가수로서 자신의 경험을 바탕으로 참가자들과 깊은 공감대를 형성했다.정승환은 &ldquo;지난해 처음으로 &lsquo;연예대상&rsquo;에 참석하고 올해도 &lsquo;우리들의 발라드&rsquo; 덕분에 함께하게 됐다. 편안한 마음으로 있다가 무대에 오르니 굉장히 떨린다. 제게는 과분한 상이라고 생각하는데 이렇게 좋은 상을 주셔서 감사드린다&rdquo;며 &ldquo"
+        },
+        {
+          "title": "영재상사 유재근 대표, 기업 성장 넘어 지역사회 나눔 실천… ‘2026 혁신한국인 파워코리아 대상’ 수상",
+          "url": "https://isplus.com/article/view/isp202612300054",
+          "published": "2026-12-31",
+          "summary": "경북 경주시에 위치한 영재상사의 유재근 대표가 꾸준한 사회공헌활동으로 지역사회에 온정을 전하고 있다. 최근 &lsquo;2026 연말 일간스포츠 선정 혁신한국인 파워코리아 대상&rsquo;을 수상한 유 대표는 기업 활동과 함께 다양한 나눔&middot;봉사활동을 이어가고 있다.유 대표는 울산공업고등학교를 졸업하고 현대자동차에 입사해 현장 기술 역량을 쌓았다. 이후 야간 대학을 졸업하고 독일계 공구 회사로 이직했으며, 1997년 금속 가공용 절삭 공구 및 공구 부품 유통 전문 기업인 영재상사를 설립했다.이를 바탕으로 세계적인 스웨덴 절삭 공구 기업 &lsquo;샌드빅 코로만트(Sandvik Coromant)&rsquo;의 공식 대리점 지위를 확보해 초정밀&middot;고성능 절삭 공구를 국내 산업 현장에 공급"
+        },
+        {
+          "title": "카디비(Cardi B)가 소개한 ‘진로(JINRO)’… 해외 SNS서 조회수 500만 회 돌파",
+          "url": "https://isplus.com/article/view/isp202612310028",
+          "published": "2026-12-31",
+          "summary": "-카디비(Cardi B), 글로벌 계정 팔로우 계기 감사 선물 언박싱 영상 공개-유쾌한 리액션&middot;패러디 확산&hellip; WorldStar&middot;Pubity&middot;GQ 등 해외 주요 매체도 주목 글로벌 팝스타 카디비(Cardi B)의 개인 SNS에 국내 대표 브랜드 &lsquo;진로(JINRO)&rsquo;가 등장하며 전 세계 팬들과 해외 미디어의 뜨거운 관심을 모으고 있다.이번 만남은 카디비(Cardi B)가 진로(JINRO) 글로벌 인스타그램 계정을 팔로우하면서 성사됐다. 이에 글로벌 SNS 담당팀은 감사의 뜻을 담아 브랜드 굿즈와 전용 잔, &lsquo;황금 소맥자격증&rsquo; 등을 구성한 선물을 전했다. 이후 카디비(Cardi B)가 자신의 인스타그램 스토리를 통해 선물"
+        },
+        {
+          "title": "‘징역 2년’ 돈 스파이크, 출소 후 뼈아픈 고백…“평생 쌓아온 것 허망하게 잃어” [전문]",
+          "url": "https://isplus.com/article/view/isp202612310027",
+          "published": "2026-12-31",
+          "summary": "가수 겸 작곡가 돈 스파이크가 새해를 앞두고 심경을 전했다.돈 스파이크는 31일 자신의 SNS를 통해 &ldquo;많은 분들이 왜 이 먼 감포까지 내려와 인적도 드문 바닷가에 뜬금없이 가게를 열었느냐고 묻곤 하신다&rdquo;고 말문을 열었다.그는 &ldquo;여러 가지 이유가 있지만, 지금의 저에게는 그 무엇보다도 제 자신의 건강과 회복이 중요하기 때문&rdquo;이라며 &ldquo;평생동안 쌓아온 많은 것들을 제 잘못으로 허망하게 잃고 나서야, 정작 삶에서 무엇이 소중한 것인지를 조금씩 알아가고 있다&rdquo;고 밝혔다.이어 &ldquo;같은 잘못을 반복하지 않기 위해, 모든 것이 조금은 느리고 여유로운 이곳에서 서두르지 않고 하루하루 일상을 회복해 나가고 있다&rdquo;며 &ldquo;빨리 무언가를"
+        },
+        {
+          "title": "인천 반려동물장례식장 더포에버, 1월 한 달간 수도권 펫택시 편도 무료 지원",
+          "url": "https://isplus.com/article/view/isp202612300107",
+          "published": "2026-12-31",
+          "summary": "-1월 1일부터 31일까지, 운전이 어렵거나 이동수단이 없는 보호자에게 차량 지원-수의 입히기부터 요람 준비까지 보호자가 함께하는 &lsquo;참여형 장례&rsquo;의 연장선 인천 반려동물장례식장 더포에버(THE FOREVER)가 새해 첫 달인 2027년 1월 1일부터 31일까지 수도권 보호자를 대상으로 펫택시 편도 무료 지원 서비스를 운영한다고 밝혔다.반려동물을 떠나보낸 보호자가 가장 먼저 마주하는 어려움 가운데 하나는 장례식장까지의 이동이다. 갑작스러운 이별에 무엇부터 해야 할지 막막한 데다, 슬픔 속에서 직접 운전대를 잡기 힘든 경우도 적지 않다. 자가용이 없는 보호자라면 아이를 데리고 이동할 방법부터 찾아야 한다.더포에버는 이러한 부담을 덜기 위해 보호자가 있는 곳으로 차량을 보내 장례식장까지의 길"
+        },
+        {
+          "title": "손대현 명장, 건칠로 전통 공예의 새 지평 열다",
+          "url": "https://isplus.com/article/view/isp202612300053",
+          "published": "2026-12-31",
+          "summary": "한국 전통 공예의 아름다움을 계승하며 현대미술의 영역으로 확장하는 장인이 있다. 대한민국 제1호 나전칠기 명장이자 서울시 무형유산 칠장 보유자인 수곡(守谷) 손대현 명장이다. 열다섯 살 무렵 나전칠기의 아름다움에 매료돼 수곡 민종태 장인의 문하에 입문한 그는 60여 년간 옻칠과 나전의 외길을 걸어왔다.수곡은 1대 전성규 장인에서 2대 민종태 장인을 거쳐 손대현 명장으로 이어진 장인 계보를 상징한다. 손 명장은 스승으로부터 기술과 함께 재료를 바르게 사용하고 공정을 지키며 작품에 책임을 다하는 장인정신을 물려받았다. 1991년 대한민국 제1호 나전칠기 명장에 선정됐으며, 1999년 서울시 무형유산 제1호 칠장으로 공인받았다.김대중 전 대통령의 유럽 순방 선물용 작품을 비롯해 BMW, 까르띠에, 바쉐론 콘스탄틴"
+        },
+        {
+          "title": "이상민, 이혜영과 ‘40억 빚 공방’ 후 첫 공식석상…“올해도 정말” 울컥 (‘2026 SBS 연예대상’)",
+          "url": "https://isplus.com/article/view/isp202612310026",
+          "published": "2026-12-31",
+          "summary": "가수 겸 방송인 이상민이 전처 이혜영과의 채무 대위변제 공방 이후 처음으로 공식석상에 모습을 드러냈다.지난 30일 서울 마포구 상암동 SBS 프리즘타워에서 &lsquo;2026 SBS 연예대상&rsquo;이 진행됐다. MC는 방송인 전현무, 배우 차태현, 모델 주우재가 맡았다.지난해 대상 수상자인 이상민은 이날 대상 시상자로 무대에 올랐다. 그는 &ldquo;시상을 하러 오면서 문득 본가에 인사하러 가는 것 같은 느낌이 들었다&rdquo;며 &ldquo;여기에 우리 가족들이 가장 많다&rdquo;고 반가움을 드러냈다. 이어 &ldquo;올해도 정말&rdquo;이라고 운을 뗀 그는 순간 울컥한 듯 말을 잇지 못했다.이내 감정을 추스른 이상민은 &ldquo;오늘 이 자리에 계신 모든 분이 시청자 여러분께 웃음을"
+        },
+        {
+          "title": "김민수의 '완벽한 피날레'! 상대 GK 퇴장 유도에 멀티골…4경기 연속골",
+          "url": "https://isplus.com/article/view/isp202612310025",
+          "published": "2026-12-31",
+          "summary": "김민수(20&middot;레인저스)가 2026년의 마지막을 화려하게 장식했다. 상대 골키퍼의 퇴장을 유도한 데 이어 직접 프리킥 득점과 환상적인 감아차기까지 선보이며 스코틀랜드 무대 입성 후 첫 멀티골을 터뜨렸다.레인저스는 31일(이하 한국시간) 스코틀랜드 글래스고의 아이브록스 스타디움에서 열린 2026~27시즌 스코틀랜드 프리미어십 21라운드 던디FC와의 홈 경기에서 3-0으로 승리했다.이로써 레인저스는 리그 9연승을 포함해 공식전 11연승 및 21경기 무패 행진을 이어갔다. 16승 3무 1패(승점 51)를 기록하며 2위 셀틱과 승점 4 차이를 유지했다.승리의 중심에는 김민수가 있었다. 공격형 미드필더로 선발 출전한 김민수는 전반 초반부터 상대의 치명적인 실수를 유도했다.던디 선수가 걷어낸 공이 주심에게 "
+        },
+        {
+          "title": "“40살에 혼자면 결혼하자고”…가인, 조권이 준 ‘우결’ 커플링 아직도 간직",
+          "url": "https://isplus.com/article/view/isp202612310024",
+          "published": "2026-12-31",
+          "summary": "그룹 브라운아이드걸스 가인이 MBC 예능 프로그램 &lsquo;우리 결혼했어요&rsquo;에서 가상 부부로 호흡을 맞춘 조권에게 청혼을 받았던 일화를 공개했다.30일 유튜브 채널 &lsquo;가족같은 브아걸&rsquo;을 통해 공개된 &lsquo;아담부부 가인&hearts;조권, 이제야 서로의 진실을 알게 된 처참한 재혼여행 &rsquo;라는 제목의 영상이 공개됐다.이날 가인과 조권은 &lsquo;우리 결혼했어요&rsquo; 촬영 당시 첫 데이트 장소였던 팔당을 찾았다.가인은 조권에게 과거 선물 받은 커플링을 보여주며 &ldquo;색이 좀 변하긴 했다. 너무 녹슬었다&rdquo;고 밝혔다. 조권은 &ldquo;첫 만남 당시 착용했던 원숭이 인형 탈을 집에 그대로 가지고 있다&rdquo;고 말했다.이어 가인은"
+        },
+        {
+          "title": "'200억원 사실상 포기→자유의 몸 됐다' 디섐보, 파산한 LIV 골프와 완전히 결별",
+          "url": "https://isplus.com/article/view/isp202612310023",
+          "published": "2026-12-31",
+          "summary": "브라이슨 디섐보(미국)가 파산 절차를 밟고 있는 LIV 골프로부터 받지 못한 약 200억원을 사실상 포기하고 자유의 몸이 됐다.로이터통신과 AP통신 등은 30일(한국시간) \"디섐보가 LIV 골프와 합의에 따라 1495만 달러(약 200억원) 규모의 채권을 후순위로 돌리기로 했다\"고 보도했다. 미국 뉴저지주 연방파산법원에 제출된 합의서에 따르면 디섐보는 LIV 골프에 대한 무담보 채권의 변제 순위를 다른 채권자들보다 뒤로 미루는 대신 LIV 골프와 맺었던 계약상의 모든 의무에서 벗어나게 됐다.미국 스포츠 경제 전문매체 프런트오피스스포츠는 \"디섐보는 기존 1495만 달러 규모의 채권을 1000만 달러의 후순위 채권으로 전환했다\"며 \"다른 무담보 채권자들이 돈을 전액 돌려받기 전까지 디섐보는 한 푼도 받을 수 없"
+        },
+        {
+          "title": "유재석, 통산 22번째 대상…예능 격변기에도 굳건한 ‘국민 MC’ [왓IS]",
+          "url": "https://isplus.com/article/view/isp202612310022",
+          "published": "2026-12-31",
+          "summary": "22개의 대상 트로피를 품에 안은 방송인 유재석은 여전히 매주 시청자에게 웃음을 선사하기 위해 고민한다.유재석은 지난 30일 서울 마포구 상암 SBS 프리즘타워에서 열린 &lsquo;2026 SBS 연예대상&rsquo;에서 &lsquo;런닝맨&rsquo;과 &lsquo;틈만 나면,&rsquo;으로 대상을 수상했다. SBS에서만 아홉 번째 대상이다. MBC 9회, KBS 2회, 백상예술대상 2회를 더하면 개인 통산 22번째 대상이라는 전무후무한 기록이다.1991년 데뷔한 유재석이 생애 첫 대상을 받은 것은 2005년 KBS 연예대상에서다. 이후 21년간 예능 프로그램의 형식과 시청자들의 취향은 크게 달라졌다. 지상파 중심이던 예능 시장은 OTT와 유튜브로 영역을 넓혔고 수많은 신예 예능인이 등장했다. 그 속에"
+        },
+        {
+          "title": "‘역시 유라인’ 이광수, 유재석 ‘SBS 연예대상’ 소감 듣더니…“더 감사하며 살게”",
+          "url": "https://isplus.com/article/view/isp202612310021",
+          "published": "2026-12-31",
+          "summary": "배우 이광수가 방송인 유재석의 &lsquo;2026 SBS 연예대상&rsquo; 대상 수상을 축하하며 팬들에게 감사한 마음을 전했다.이광수는 31일 팬 소통 플랫폼 버블을 통해 &ldquo;애들아. 재석이 형 대상&rdquo;이라며 기쁨을 드러냈다.이어 그는 &ldquo;형 수상소감. 감사하며 일했지만 더 감사하며 일해야겠다&rdquo;며 &ldquo;너희들에게도 감사했지만 더 감사하는 마음으로 살게&rdquo;라고 전했다.이광수는 지난 2010년부터 2021년까지 약 11년간 SBS 예능 &lsquo;런닝맨&rsquo;에서 유재석과 호흡을 맞춘 바 있다.앞서 유재석은 30일 서울 마포구 상암동 SBS 프리즘타워에서 생방송으로 진행된 &lsquo;2026 SBS 연예대상&rsquo;에서 영예의 대상을 거머쥐"
+        }
+      ]
+    },
+    "yt_waterbomb": {
+      "label": "워터밤 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_pentaport": {
+      "label": "펜타포트 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_gmf": {
+      "label": "GMF 공식",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_mintpaper": {
+      "label": "민트페이퍼",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    },
+    "yt_busanrock": {
+      "label": "부산국제록페스티벌",
+      "track": "신호-현장",
+      "count": 0,
+      "items": []
+    }
+  },
+  "titles": {
+    "izm": {
+      "label": "IZM",
+      "track": "T2-발견",
+      "total": 12,
+      "new": [
+        "모두가 아는 이야기 허클베리핀 by 안준용",
+        "The Ship Of Theseus 저스트뮤직 (Just Music) by 박승민"
+      ]
+    },
+    "indistreet": {
+      "label": "인디스트릿",
+      "track": "T2-선점",
+      "total": 40,
+      "new": [
+        "모든 링크홈 보기",
+        "아티스트 ATND ATND SNS 스트리밍 링크 8개 12월 18일 업데이트",
+        "아티스트 이디어츠 idiots 링크 모음 링크 0개 12월 13일 업데이트",
+        "아티스트 디아틱 / The ATIC 메인 링크 1개 10월 14일 업데이트",
+        "페스티벌 COUNTDOWN FANTASY 2026-2027 3개 공연 · 24팀 14:00 페스티벌",
+        "18:00 OPEN UR MIND : New Year Special 심심(XIMXIM) 공연",
+        "18:00 GOODBYE2026 NEW YEAR'S EVE CONCERT@FF Club FF 공연",
+        "18:00 Happy New Year Countdown Party 펫사운즈 공연",
+        "19:00 Project RAW: PYUNSUNGHYUN Live Session 구름아래소극장 공연",
+        "19:00 이영현 콘서트: 나의 노래가 필요한 너에게 - 울림 [부산] 소향씨어터 우리은행홀 공연",
+        "Today OPEN UR MIND : New Year Special 12월 31일 (목) 오후 6:00 심심(XIMXIM)",
+        "Today GOODBYE2026 NEW YEAR'S EVE CONCERT@FF 12월 31일 (목) 오후 6:00 Club FF 모우들 해티스 아디오스오디오 + 3",
+        "Today Happy New Year Countdown Party 12월 31일 (목) 오후 6:00 펫사운즈",
+        "Today Project RAW: PYUNSUNGHYUN Live Session 12월 31일 (목) 오후 7:00 구름아래소극장 편성현"
+      ]
+    },
+    "ebs_space": {
+      "label": "EBS 스페이스 공감",
+      "track": "T2-발견",
+      "total": 40,
+      "new": []
+    }
+  },
+  "failures": [
+    {
+      "key": "reddit_indieheads",
+      "kind": "rss",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "reddit_hiphopheads",
+      "kind": "rss",
+      "error": "HTTP 429"
+    },
+    {
+      "key": "khan_ent",
+      "kind": "rss",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphople",
+      "kind": "titles",
+      "error": "HTTP 403"
+    },
+    {
+      "key": "hiphopplaya",
+      "kind": "titles",
+      "error": "HTTP 429"
+    },
+    {
+      "key": "eyesmag",
+      "kind": "titles",
+      "error": "HTTP 404"
+    },
+    {
+      "key": "glowupmag",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "weiv",
+      "kind": "titles",
+      "error": "fetch failed"
+    },
+    {
+      "key": "visla",
+      "kind": "titles",
+      "error": "제목 0건 — 셀렉터 확인 필요"
+    },
+    {
+      "key": "rhythmer",
+      "kind": "titles",
+      "error": "fetch failed"
+    }
+  ]
+}
